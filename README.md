@@ -2,9 +2,30 @@
 
 Code for a BIOL 469 (University of Waterloo) project. A survey of bacterial chromosome
 rearrangement (D'Iorio and Dewar 2022) ranks *Pseudomonas putida* among the most rearranged
-species, using NCBI species labels. Those labels span many species. This analysis re-scores
-one true species (*P. alloputida*, as defined by GTDB) against the mixed NCBI set, using the
-survey's rule: same arrangement = at least 80% aligned and no inversion of 50 kb or more.
+species, using NCBI species labels. Those labels span many species. This analysis reruns the
+survey's method on the mixed NCBI set and on one true species (*P. alloputida*, as defined by
+GTDB release R11-RS232), and compares the two.
+
+## Method
+
+Replicates the survey's own code (github.com/mdiorio371/RASR, `RASR_functions.R` and
+`Clustering_script.R`):
+
+- **Collinear pair:** mean coverage of the two genomes at least 80%, and no inverted block over 50 kb.
+- **Clustering:** start from the genome most similar to all others; everything collinear with it forms a cluster; repeat on the rest.
+- **LOC:** a cluster split off by low coverage rather than an inversion (no inverted block over 10 kb between the closest members of the two clusters) is not counted.
+- **Score:** genoforms (clusters not labelled LOC) divided by genomes.
+
+### Deviations from the survey
+
+| Survey | Here | Why |
+| --- | --- | --- |
+| Genomes rotated onto *dnaA* before alignment | Strand with most aligned sequence taken as forward | Avoids 129 annotation downloads; controls show flipped and rotated genomes are handled |
+| Later starting genomes picked at random (`set.seed(1234)`) | Most central remaining genome | Deterministic; matches how the first one is picked |
+| All genomes of the species | Pools of 30 after removing near-identical copies (Mash distance ≤ 0.0002), scored on 100 subsets of 20 | Equal sample sizes for both sets; resequenced strains (e.g. KT2440) would otherwise count twice |
+| Identity from Mash | 1 − Mash distance | Their length-adjusted identity is not documented |
+
+Sensitivity check: scores are also reported under a stricter rule (80% of each genome covered).
 
 ## Run
 
@@ -12,12 +33,13 @@ Linux or WSL2 (Windows). Big files go to `~/work`, outside the repo.
 
 ```bash
 mamba env create -f environment.yml
-mamba activate putida-rasr
+conda activate putida-rasr
 # put the two GTDB exports in data/lists/ (see scripts/01_lists.py)
-bash run_all.sh
+CORES=$(nproc) bash run_all.sh 2>&1 | tee run_log.txt
 ```
 
-Set `CORES` in `scripts/config.sh` to your core count. The alignment step takes hours.
+Alignment takes about 20 min on 8 cores. Finished pairs are skipped on a rerun; delete
+`~/work/coords` after changing alignment settings.
 
 ## Steps
 
@@ -27,16 +49,16 @@ Set `CORES` in `scripts/config.sh` to your core count. The alignment step takes 
 | `02_download.sh` | Download genomes from NCBI, keep the chromosome |
 | `03_dedup_pools.py` | Remove near-identical genomes (Mash), draw two pools of 30 |
 | `04_controls.py` | Build test genomes with known answers from KT2440 |
-| `05_align.sh` | Align every pair with MUMmer |
-| `06_call_pairs.py` | Same or different arrangement per pair; check controls |
-| `07_score.py` | Scores on 100 subsets of 20; species checks |
+| `05_align.sh` | Align every pair with MUMmer (survey settings) |
+| `06_call_pairs.py` | Collinear, inverted or low coverage per pair; check controls |
+| `07_score.py` | Cluster into genoforms; score pools and 100 subsets of 20; species checks |
 | `08_figures.R` | Figures |
 
-Random seed: 469. Data accessed from GTDB and NCBI in October to November 2026.
+Random seed: 469. Data accessed from GTDB (R11-RS232) and NCBI in November 2026.
 
 ## References
 
-- D'Iorio M, Dewar K (2022). *Life Science Alliance* 6(1): e202201434. https://doi.org/10.26508/lsa.202201434. Data: https://github.com/mdiorio371/RASR
+- D'Iorio M, Dewar K (2022). *Life Science Alliance* 6(1): e202201434. https://doi.org/10.26508/lsa.202201434. Code and data: https://github.com/mdiorio371/RASR
 - Udaondo Z, Ramos JL, Abram K (2024). *FEMS Microbiology Reviews* 48(6): fuae025. https://doi.org/10.1093/femsre/fuae025
 - Keshavarz-Tohid V et al. (2019). *Systematic and Applied Microbiology* 42(4): 468–480. https://doi.org/10.1016/j.syapm.2019.04.004
 - Parks DH et al. (2022). GTDB. *Nucleic Acids Research* 50(D1): D785–D794. https://doi.org/10.1093/nar/gkab776

@@ -43,31 +43,37 @@ p2 <- ggplot(sc, aes(pool, score)) +
   geom_hline(data = bench, aes(yintercept = value), linetype = "dashed", colour = "grey60") +
   geom_text(data = bench, aes(x = 2.5, y = value, label = label),
             inherit.aes = FALSE, hjust = 1, vjust = -0.4, size = 2.8, colour = "grey40") +
-  labs(x = NULL, y = "Arrangements per genome",
+  labs(x = NULL, y = "Genoforms per genome",
        title = "Rearrangement score, 100 random subsets of 20 genomes")
 save(p2, "fig2_main_result")
 
 # Fig 3: does mixing in more species raise the score?
 p3 <- sc |> filter(grepl("Mixed", pool)) |>
   ggplot(aes(n_species, score)) + geom_jitter(width = 0.1, height = 0, alpha = 0.6) +
-  labs(x = "GTDB species in subset", y = "Arrangements per genome",
+  labs(x = "GTDB species in subset", y = "Genoforms per genome",
        title = "Mixed subsets: species count vs score")
 save(p3, "fig3_species_vs_score")
 
-# Fig 4: are flips concentrated between species?
-perm_file <- file.path(res, "flip_permutations.csv")
-if (file.exists(perm_file)) {
-  perm <- read_csv(perm_file, show_col_types = FALSE)
-  obs <- as.numeric(sub(".*= ([0-9.]+) \\(label.*", "\\1",
-          grep("'different' pairs", readLines(file.path(res, "summary.txt")), value = TRUE)))
-  p4 <- ggplot(perm, aes(shuffled_share_between)) +
-    geom_histogram(bins = 30, fill = "grey70") +
-    geom_vline(xintercept = obs, colour = "black", linewidth = 1) +
-    labs(x = "Share of rearranged pairs that are between species",
-         y = "Label shuffles", title = "Observed (line) vs 1,000 label shuffles")
-  save(p4, "fig4_where_flips_happen")
-}
-cat("Figures written to", figs, "\n")
+# Fig 4: what happens to pairs within vs between species (mixed pool)
+po <- read_csv(file.path(res, "pair_outcomes.csv"), show_col_types = FALSE) |>
+  filter(pool == "mixed") |>
+  mutate(between = ifelse(between, "Between species", "Within species"),
+         verdict = recode(verdict, collinear = "Collinear",
+                          inverted = "Inversion over 50 kb",
+                          low_coverage = "Under 80% aligned"),
+         verdict = factor(verdict, c("Collinear", "Inversion over 50 kb", "Under 80% aligned"))) |>
+  group_by(between) |> mutate(share = n / sum(n), total = sum(n)) |> ungroup()
+p4 <- ggplot(po, aes(between, share, fill = verdict)) +
+  geom_col(width = 0.6, colour = "white", linewidth = 0.3) +
+  geom_text(data = distinct(po, between, total), aes(between, 1.04, label = paste0("n = ", total)),
+            inherit.aes = FALSE, size = 3) +
+  scale_fill_manual(values = c("Collinear" = "grey80", "Inversion over 50 kb" = "grey45",
+                               "Under 80% aligned" = "#D85A30")) +
+  scale_y_continuous(labels = scales::percent, expand = expansion(mult = c(0, 0.06))) +
+  labs(x = NULL, y = "Share of genome pairs", fill = NULL,
+       title = "Mixed pool: outcome of each pairwise comparison")
+save(p4, "fig4_pair_outcomes", w = 6, h = 4)
+
 
 # Fig 5: how the two genome lists overlap. Counts come from the CSVs, not hardcoded.
 circle_xy <- function(cx, cy, r, n = 240) {
@@ -114,3 +120,4 @@ p5 <- ggplot() +
   scale_fill_manual(values = c("NCBI label" = "#D85A30", "GTDB species" = "#1D9E75")) +
   coord_equal(clip = "off") + theme_void() + theme(legend.position = "none")
 save(p5, "fig5_label_overlap", w = 6.5, h = 4)
+cat("Figures written to", figs, "\n")
