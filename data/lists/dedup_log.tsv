@@ -1,0 +1,193 @@
+set	accession	key	organism_name	ncbi_species	gtdb_species	file_accession	chromosome_bp	status	kept	reason
+mixed	GCF_000007565.2	000007565	Pseudomonas putida KT2440	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000007565.2	6181873	ok	True	kept
+mixed	GCF_000019125.1	000019125	Pseudomonas putida GB-1	Pseudomonas putida	Aquipseudomonas putida_P	GCF_000019125.1	6078430	ok	True	kept
+mixed	GCF_000183645.1	000183645	Pseudomonas putida BIRD-1	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000183645.1	5731541	ok	True	kept
+mixed	GCF_000219705.1	000219705	Pseudomonas putida S16	Pseudomonas putida	Aquipseudomonas asiatica	GCF_000219705.1	5984790	ok	True	kept
+mixed	GCF_000226035.2	000226035	Pseudomonas putida B6-2	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000226035.2	6377271	ok	True	kept
+mixed	GCF_000264665.3	000264665	Pseudomonas putida ND6	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000264665.3	6085449	ok	True	kept
+mixed	GCF_000271965.2	000271965	Pseudomonas putida SJTE-1	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000271965.2	6077201	ok	True	kept
+mixed	GCF_000281215.1	000281215	Pseudomonas putida DOT-T1E	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000281215.1	6260702	ok	True	kept
+mixed	GCF_000325725.1	000325725	Pseudomonas putida HB3267	Pseudomonas putida	Aquipseudomonas asiatica	GCF_000325725.1	5875750	ok	True	kept
+mixed	GCF_000410575.1	000410575	Pseudomonas putida H8234	Pseudomonas putida	Aquipseudomonas fortuita	GCF_000410575.1	6870827	ok	True	kept
+mixed	GCF_000412675.1	000412675	Pseudomonas putida NBRC 14164	Pseudomonas putida	Aquipseudomonas putida	GCF_000412675.1	6156701	ok	True	kept
+mixed	GCF_000495455.2	000495455	Pseudomonas putida S12	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000495455.2	5798534	ok	True	kept
+mixed	GCF_000498395.2	000498395	Pseudomonas putida S13.1.2	Pseudomonas putida	Aquipseudomonas putida_Q	GCF_000498395.2	6621848	ok	True	kept
+mixed	GCF_000691565.1	000691565	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas asiatica	GCF_000691565.1	6484062	ok	True	kept
+mixed	GCA_001515585.2	001515585	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas mosselii	GCA_001515585.2	5715815	ok	True	kept
+mixed	GCF_001630725.2	001630725	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida	GCF_001630725.2	6656695	ok	True	kept
+mixed	GCF_001636055.1	001636055	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas machongensis	GCF_001636055.1	5808624	ok	True	kept
+mixed	GCF_001767335.1	001767335	Pseudomonas putida JB	Pseudomonas putida	Aquipseudomonas alloputida	GCF_001767335.1	5846746	ok	True	kept
+mixed	GCF_001886975.1	001886975	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_P	GCF_001886975.1	6031212	ok	True	kept
+mixed	GCF_002025705.1	002025705	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_J	GCF_002025705.1	6137024	ok	True	kept
+mixed	GCF_002356095.1	002356095	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas fortuita	GCF_002356095.1	6583377	ok	True	kept
+mixed	GCA_002736045.1	002736045	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas kermanshahensis	GCA_002736045.1	6180967	ok	True	kept
+mixed	GCA_002736125.1	002736125	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas kermanshahensis	GCA_002736125.1	6093023	ok	True	kept
+mixed	GCF_002741075.1	002741075	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_T	GCF_002741075.1	5794410	ok	True	kept
+mixed	GCF_003228315.1	003228315	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_S	GCF_003228315.1	6845198	ok	True	kept
+mixed	GCF_003290365.1	003290365	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas machongensis	GCF_003290365.1	5848357	ok	True	kept
+mixed	GCF_003671955.1	003671955	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_003671955.1	6011680	ok	True	kept
+mixed	GCF_005080685.1	005080685	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_V	GCF_005080685.1	6495886	ok	True	kept
+mixed	GCF_007833495.1	007833495	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas fortuita	GCF_007833495.1	6368486	ok	True	kept
+mixed	GCA_008605605.1	008605605	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas juntendi	GCA_008605605.1	5413503	ok	True	kept
+mixed	GCF_009883635.2	009883635	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_W	GCF_009883635.2	6190190	ok	True	kept
+mixed	GCF_009938035.1	009938035	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas monteilii	GCF_009938035.1	5681150	ok	True	kept
+mixed	GCF_013305625.2	013305625	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_013305625.2	6165619	ok	True	kept
+mixed	GCF_013425825.1	013425825	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_013425825.1	6337358	ok	True	kept
+mixed	GCF_014076515.1	014076515	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_014076515.1	6045913	ok	True	kept
+mixed	GCF_014162535.1	014162535	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas guariconensis	GCF_014162535.1	5575079	ok	True	kept
+mixed	GCF_014169055.1	014169055	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas guariconensis	GCF_014169055.1	5467790	ok	True	kept
+mixed	GCF_014217705.1	014217705	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_014217705.1	5952420	ok	True	kept
+mixed	GCF_014764425.1	014764425	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas fortuita	GCF_014764425.1	6511858	ok	True	kept
+mixed	GCA_014854555.1	014854555	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas juntendi	GCA_014854555.1	5604657	ok	True	kept
+mixed	GCF_016406145.1	016406145	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_E	GCF_016406145.1	5774421	ok	True	kept
+mixed	GCA_016845885.1	016845885	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_Y	GCA_016845885.1	4713455	ok	True	kept
+mixed	GCF_018141045.1	018141045	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_018141045.1	6053381	ok	True	kept
+mixed	GCF_019355435.1	019355435	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_019355435.1	6181929	ok	False	near_identical_duplicate
+mixed	GCF_022354785.1	022354785	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_022354785.1	6259530	ok	True	kept
+mixed	GCA_023221695.1	023221695	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida	GCA_023221695.1	6375733	ok	True	kept
+mixed	GCF_024125675.1	024125675	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_024125675.1	6002785	ok	True	kept
+mixed	GCF_024266625.1	024266625	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_E	GCF_024266625.1	5568427	ok	True	kept
+mixed	GCF_024508115.1	024508115	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida	GCF_024508115.1	6179370	ok	False	near_identical_duplicate
+mixed	GCF_024662315.1	024662315	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_024662315.1	6181897	ok	False	near_identical_duplicate
+mixed	GCF_024662335.1	024662335	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_024662335.1	6181900	ok	False	near_identical_duplicate
+mixed	GCF_024662355.1	024662355	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_024662355.1	6181702	ok	False	near_identical_duplicate
+mixed	GCF_024749025.1	024749025	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida	GCF_024749025.1	6346720	ok	True	kept
+mixed	GCF_025905425.1	025905425	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_AF	GCF_025905425.1	6138339	ok	True	kept
+mixed	GCF_025905485.1	025905485	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_P	GCF_025905485.1	6321372	ok	True	kept
+mixed	GCF_025985505.1	025985505	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_025985505.1	6188267	ok	False	near_identical_duplicate
+mixed	GCF_026183455.1	026183455	Pseudomonas putida DOT-T1E	Pseudomonas putida	Aquipseudomonas alloputida	GCF_026183455.1	6373258	ok	True	kept
+mixed	GCF_026428315.1	026428315	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_026428315.1	5702045	ok	True	kept
+mixed	GCF_026625125.1	026625125	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_X	GCF_026625125.1	5861051	ok	True	kept
+mixed	GCF_027595085.1	027595085	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_027595085.1	6362490	ok	True	kept
+mixed	GCF_027886605.1	027886605	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_027886605.1	5912082	ok	True	kept
+mixed	GCF_027886645.1	027886645	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_027886645.1	5912475	ok	False	near_identical_duplicate
+mixed	GCF_027886665.1	027886665	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_027886665.1	5913415	ok	False	near_identical_duplicate
+mixed	GCF_029590515.1	029590515	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_029590515.1	6279264	ok	True	kept
+mixed	GCA_029953615.1	029953615	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas sp002113165	GCA_029953615.1	5764016	ok	True	kept
+mixed	GCF_030440385.1	030440385	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_030440385.1	6181897	ok	False	near_identical_duplicate
+mixed	GCF_030717425.1	030717425	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_030717425.1	6277483	ok	True	kept
+mixed	GCF_031844645.1	031844645	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_031844645.1	6302573	ok	True	kept
+mixed	GCF_032681205.1	032681205	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_032681205.1	6183439	ok	False	near_identical_duplicate
+mixed	GCF_033396375.1	033396375	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_033396375.1	6185269	ok	False	near_identical_duplicate
+mixed	GCF_033397055.1	033397055	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_033397055.1	6185268	ok	False	near_identical_duplicate
+mixed	GCF_033397795.1	033397795	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_033397795.1	6185285	ok	False	near_identical_duplicate
+mixed	GCF_033546995.1	033546995	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_033546995.1	5907349	ok	False	near_identical_duplicate
+mixed	GCF_033879595.1	033879595	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_033879595.1	5946927	ok	True	kept
+mixed	GCF_034424745.1	034424745	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida	GCF_034424745.1	6559726	ok	True	kept
+mixed	GCF_034661275.1	034661275	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_034661275.1	5850184	ok	True	kept
+mixed	GCF_035758525.1	035758525	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_Y	GCF_035758525.1	6513708	ok	True	kept
+mixed	GCF_036347735.1	036347735	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_Y	GCF_036347735.1	5857371	ok	True	kept
+mixed	GCF_037100255.1	037100255	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_Q	GCF_037100255.1	6286687	ok	True	kept
+mixed	GCF_037756035.1	037756035	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_037756035.1	6211848	ok	False	near_identical_duplicate
+mixed	GCF_037758665.1	037758665	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_037758665.1	6198829	ok	False	near_identical_duplicate
+mixed	GCF_038095575.1	038095575	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_038095575.1	6197691	ok	False	near_identical_duplicate
+mixed	GCF_039634515.1	039634515	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_039634515.1	6362594	ok	False	near_identical_duplicate
+mixed	GCF_040250365.1	040250365	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_040250365.1	5914547	ok	True	kept
+mixed	GCF_040516005.1	040516005	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_040516005.1	6185619	ok	False	near_identical_duplicate
+mixed	GCF_040516015.1	040516015	Pseudomonas putida DOT-T1E	Pseudomonas putida	Aquipseudomonas alloputida	GCF_040516015.1	6365278	ok	False	near_identical_duplicate
+mixed	GCA_041071465.1	041071465	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_P	GCA_041071465.1	6319294	ok	False	near_identical_duplicate
+mixed	GCF_041530405.1	041530405	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_041530405.1	5876267	ok	False	near_identical_duplicate
+mixed	GCF_041879055.1	041879055	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_041879055.1	6187336	ok	False	near_identical_duplicate
+mixed	GCF_041879285.1	041879285	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_041879285.1	6193118	ok	False	near_identical_duplicate
+mixed	GCF_041879295.1	041879295	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_Y	GCF_041879295.1	5789152	ok	True	kept
+mixed	GCF_042159195.1	042159195	Pseudomonas putida KT2440	Pseudomonas putida	Aquipseudomonas alloputida	GCF_042159195.1	6185132	ok	False	near_identical_duplicate
+mixed	GCF_045277175.1	045277175	Pseudomonas putida group bacterium ESBL64	Pseudomonas putida	Aquipseudomonas alloputida	GCF_045277175.1	5873281	ok	True	kept
+mixed	GCF_045571355.1	045571355	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_045571355.1	6189315	ok	False	near_identical_duplicate
+mixed	GCF_045571365.1	045571365	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_045571365.1	6180425	ok	False	near_identical_duplicate
+mixed	GCF_045571375.1	045571375	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_045571375.1	6191241	ok	False	near_identical_duplicate
+mixed	GCF_045571385.1	045571385	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_045571385.1	6190837	ok	False	near_identical_duplicate
+mixed	GCA_049486195.1	049486195	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCA_049486195.1	6188155	ok	True	kept
+mixed	GCA_049486205.1	049486205	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCA_049486205.1	6191652	ok	True	kept
+mixed	GCF_049486675.1	049486675	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_049486675.1	5827540	ok	True	kept
+mixed	GCF_050989985.1	050989985	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_AI	GCF_050989985.1	6768491	ok	True	kept
+mixed	GCF_050990305.1	050990305	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas putida_AH	GCF_050990305.1	6577063	ok	True	kept
+mixed	GCF_051246325.1	051246325	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_051246325.1	5844059	ok	True	kept
+mixed	GCF_051934435.1	051934435	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_051934435.1	5909934	ok	False	near_identical_duplicate
+mixed	GCF_051934905.1	051934905	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_051934905.1	5907346	ok	False	near_identical_duplicate
+mixed	GCF_051941265.1	051941265	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_051941265.1	5768295	ok	True	kept
+mixed	GCF_052075905.1	052075905	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_052075905.1	6032578	ok	True	kept
+mixed	GCF_900636645.1	900636645	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_900636645.1	6134366	ok	True	kept
+mixed	GCA_903815245.1	903815245	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas asiatica	GCA_903815245.1	5862847	ok	True	kept
+mixed	GCA_903815255.1	903815255	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas asiatica	GCA_903815255.1	5995929	ok	True	kept
+alloputida	GCF_000007565.2	000007565	Pseudomonas putida KT2440	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000007565.2	6181873	ok	True	kept
+alloputida	GCF_000183645.1	000183645	Pseudomonas putida BIRD-1	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000183645.1	5731541	ok	True	kept
+alloputida	GCF_000226035.2	000226035	Pseudomonas putida B6-2	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000226035.2	6377271	ok	True	kept
+alloputida	GCF_000264665.3	000264665	Pseudomonas putida ND6	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000264665.3	6085449	ok	True	kept
+alloputida	GCF_000271965.2	000271965	Pseudomonas putida SJTE-1	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000271965.2	6077201	ok	True	kept
+alloputida	GCF_000281215.1	000281215	Pseudomonas putida DOT-T1E	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000281215.1	6260702	ok	True	kept
+alloputida	GCF_000495455.2	000495455	Pseudomonas putida S12	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000495455.2	5798534	ok	True	kept
+alloputida	GCF_001655295.1	001655295	Pseudomonas sp. JY-Q		Aquipseudomonas alloputida	GCF_001655295.1	6178825	ok	True	kept
+alloputida	GCF_001767335.1	001767335	Pseudomonas putida JB	Pseudomonas putida	Aquipseudomonas alloputida	GCF_001767335.1	5846746	ok	True	kept
+alloputida	GCF_002948105.1	002948105	Pseudomonas sp. SWI36		Aquipseudomonas alloputida	GCF_002948105.1	6172256	ok	True	kept
+alloputida	GCF_002953115.1	002953115	Pseudomonas sp. XWY-1		Aquipseudomonas alloputida	GCF_002953115.1	5902716	ok	True	kept
+alloputida	GCF_003671955.1	003671955	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_003671955.1	6011680	ok	True	kept
+alloputida	GCF_005937845.2	005937845	Pseudomonas sp. KBS0802		Aquipseudomonas alloputida	GCF_005937845.2	6200328	ok	False	near_identical_duplicate
+alloputida	GCF_013305625.2	013305625	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_013305625.2	6165619	ok	True	kept
+alloputida	GCF_013425825.1	013425825	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_013425825.1	6337358	ok	True	kept
+alloputida	GCF_014076515.1	014076515	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_014076515.1	6045913	ok	True	kept
+alloputida	GCF_014217705.1	014217705	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_014217705.1	5952420	ok	True	kept
+alloputida	GCA_014706535.1	014706535	Pseudomonas sp. CFA		Aquipseudomonas alloputida	GCA_014706535.1	5935153	ok	True	kept
+alloputida	GCF_014883875.1	014883875	Pseudomonas taiwanensis	Pseudomonas taiwanensis	Aquipseudomonas alloputida	GCF_014883875.1	5851681	ok	True	kept
+alloputida	GCF_018141045.1	018141045	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_018141045.1	6053381	ok	True	kept
+alloputida	GCF_019355435.1	019355435	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_019355435.1	6181929	ok	False	near_identical_duplicate
+alloputida	GCF_020911845.1	020911845	Pseudomonas sp. CIP-10		Aquipseudomonas alloputida	GCF_020911845.1	6008804	ok	True	kept
+alloputida	GCF_021283075.2	021283075	Pseudomonas alloputida	Pseudomonas alloputida	Aquipseudomonas alloputida	GCF_021283075.2	6442698	ok	True	kept
+alloputida	GCF_021283545.2	021283545	Pseudomonas alloputida	Pseudomonas alloputida	Aquipseudomonas alloputida	GCF_021283545.2	6438596	ok	True	kept
+alloputida	GCF_022354785.1	022354785	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_022354785.1	6259530	ok	True	kept
+alloputida	GCF_024125675.1	024125675	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_024125675.1	6002785	ok	True	kept
+alloputida	GCF_024662315.1	024662315	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_024662315.1	6181897	ok	False	near_identical_duplicate
+alloputida	GCF_024662335.1	024662335	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_024662335.1	6181900	ok	False	near_identical_duplicate
+alloputida	GCF_024662355.1	024662355	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_024662355.1	6181702	ok	False	near_identical_duplicate
+alloputida	GCF_024971855.1	024971855	Pseudomonas sp. HD6515		Aquipseudomonas alloputida	GCF_024971855.1	6290791	ok	True	kept
+alloputida	GCF_025985505.1	025985505	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_025985505.1	6188267	ok	False	near_identical_duplicate
+alloputida	GCF_026183455.1	026183455	Pseudomonas putida DOT-T1E	Pseudomonas putida	Aquipseudomonas alloputida	GCF_026183455.1	6373258	ok	True	kept
+alloputida	GCF_026428315.1	026428315	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_026428315.1	5702045	ok	True	kept
+alloputida	GCF_027595085.1	027595085	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_027595085.1	6362490	ok	True	kept
+alloputida	GCF_027886605.1	027886605	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_027886605.1	5912082	ok	True	kept
+alloputida	GCF_027886645.1	027886645	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_027886645.1	5912475	ok	False	near_identical_duplicate
+alloputida	GCF_027886665.1	027886665	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_027886665.1	5913415	ok	False	near_identical_duplicate
+alloputida	GCF_029590515.1	029590515	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_029590515.1	6279264	ok	True	kept
+alloputida	GCF_030440385.1	030440385	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_030440385.1	6181897	ok	False	near_identical_duplicate
+alloputida	GCF_030717425.1	030717425	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_030717425.1	6277483	ok	True	kept
+alloputida	GCF_031844645.1	031844645	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_031844645.1	6302573	ok	True	kept
+alloputida	GCF_032681205.1	032681205	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_032681205.1	6183439	ok	False	near_identical_duplicate
+alloputida	GCF_033396375.1	033396375	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_033396375.1	6185269	ok	False	near_identical_duplicate
+alloputida	GCF_033397055.1	033397055	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_033397055.1	6185268	ok	False	near_identical_duplicate
+alloputida	GCF_033397795.1	033397795	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_033397795.1	6185285	ok	False	near_identical_duplicate
+alloputida	GCF_033546995.1	033546995	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_033546995.1	5907349	ok	False	near_identical_duplicate
+alloputida	GCA_033704915.1	033704915	Pseudomonas hunanensis	Pseudomonas hunanensis	Aquipseudomonas alloputida	GCA_033704915.1	6126154	ok	True	kept
+alloputida	GCF_033879595.1	033879595	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_033879595.1	5946927	ok	True	kept
+alloputida	GCF_034044115.1	034044115	Pseudomonas sp. BO3-4		Aquipseudomonas alloputida	GCF_034044115.1	6276196	ok	True	kept
+alloputida	GCF_034555355.1	034555355	Pseudomonas sp. B188		Aquipseudomonas alloputida	GCF_034555355.1	6191592	ok	False	near_identical_duplicate
+alloputida	GCF_034661275.1	034661275	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_034661275.1	5850184	ok	False	near_identical_duplicate
+alloputida	GCF_037756035.1	037756035	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_037756035.1	6211848	ok	False	near_identical_duplicate
+alloputida	GCF_037758665.1	037758665	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_037758665.1	6198829	ok	False	near_identical_duplicate
+alloputida	GCF_038095575.1	038095575	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_038095575.1	6197691	ok	False	near_identical_duplicate
+alloputida	GCF_039634515.1	039634515	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_039634515.1	6362594	ok	False	near_identical_duplicate
+alloputida	GCF_039880285.1	039880285	Pseudomonas kurunegalensis	Pseudomonas kurunegalensis	Aquipseudomonas alloputida	GCF_039880285.1	6216022	ok	True	kept
+alloputida	GCF_040235355.1	040235355	Pseudomonas alloputida	Pseudomonas alloputida	Aquipseudomonas alloputida	GCF_040235355.1	5823914	ok	True	kept
+alloputida	GCF_040250365.1	040250365	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_040250365.1	5914547	ok	True	kept
+alloputida	GCF_040516005.1	040516005	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_040516005.1	6185619	ok	False	near_identical_duplicate
+alloputida	GCF_040516015.1	040516015	Pseudomonas putida DOT-T1E	Pseudomonas putida	Aquipseudomonas alloputida	GCF_040516015.1	6365278	ok	False	near_identical_duplicate
+alloputida	GCF_041530405.1	041530405	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_041530405.1	5876267	ok	False	near_identical_duplicate
+alloputida	GCF_041879055.1	041879055	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_041879055.1	6187336	ok	False	near_identical_duplicate
+alloputida	GCF_041879285.1	041879285	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_041879285.1	6193118	ok	False	near_identical_duplicate
+alloputida	GCF_042159195.1	042159195	Pseudomonas putida KT2440	Pseudomonas putida	Aquipseudomonas alloputida	GCF_042159195.1	6185132	ok	False	near_identical_duplicate
+alloputida	GCF_045037975.1	045037975	Pseudomonas alloputida	Pseudomonas alloputida	Aquipseudomonas alloputida	GCF_045037975.1	6270975	ok	True	kept
+alloputida	GCF_045164175.1	045164175	Pseudomonas sp. 10(2024)		Aquipseudomonas alloputida	GCF_045164175.1	5977827	ok	True	kept
+alloputida	GCF_045277175.1	045277175	Pseudomonas putida group bacterium ESBL64	Pseudomonas putida	Aquipseudomonas alloputida	GCF_045277175.1	5873281	ok	True	kept
+alloputida	GCF_045571355.1	045571355	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_045571355.1	6189315	ok	False	near_identical_duplicate
+alloputida	GCF_045571365.1	045571365	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_045571365.1	6180425	ok	False	near_identical_duplicate
+alloputida	GCF_045571375.1	045571375	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_045571375.1	6191241	ok	False	near_identical_duplicate
+alloputida	GCF_045571385.1	045571385	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_045571385.1	6190837	ok	False	near_identical_duplicate
+alloputida	GCF_048595585.1	048595585	Pseudomonas alloputida	Pseudomonas alloputida	Aquipseudomonas alloputida	GCF_048595585.1	5880579	ok	True	kept
+alloputida	GCA_049486195.1	049486195	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCA_049486195.1	6188155	ok	True	kept
+alloputida	GCA_049486205.1	049486205	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCA_049486205.1	6191652	ok	True	kept
+alloputida	GCF_049486675.1	049486675	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_049486675.1	5827540	ok	True	kept
+alloputida	GCF_051246325.1	051246325	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_051246325.1	5844059	ok	True	kept
+alloputida	GCF_051934435.1	051934435	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_051934435.1	5909934	ok	False	near_identical_duplicate
+alloputida	GCF_051934905.1	051934905	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_051934905.1	5907346	ok	False	near_identical_duplicate
+alloputida	GCF_051941265.1	051941265	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_051941265.1	5768295	ok	True	kept
+alloputida	GCF_052075905.1	052075905	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_052075905.1	6032578	ok	True	kept
+alloputida	GCF_900636645.1	900636645	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_900636645.1	6134366	ok	True	kept
+alloputida	GCA_963676145.1	963676145	Pseudomonas hunanensis	Pseudomonas hunanensis	Aquipseudomonas alloputida	GCA_963676145.1	5915718	ok	True	kept

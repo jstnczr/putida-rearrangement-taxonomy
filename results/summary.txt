@@ -1,0 +1,13 @@
+mixed full pool: 13 arrangements / 20 placed genomes = 0.650  (30 genomes in pool)
+alloputida full pool: 6 arrangements / 30 placed genomes = 0.200  (30 genomes in pool)
+alloputida subsets of 20: median 0.250, middle 95% 0.200-0.300
+mixed subsets of 20: median 0.667, middle 95% 0.449-0.846
+mixed subsets: Spearman rho (species count vs score) = 0.367 (descriptive only; subsets overlap)
+mixed pairs by verdict (columns: between species False/True):
+between       False  True 
+verdict                   
+different        39      4
+low_coverage     10    360
+same             22      0
+mixed: share of all comparable pairs that are between species = 0.062
+mixed: share of 'different' pairs that are between species = 0.093 (label-shuffle p = 1.0000, 1000 shuffles)

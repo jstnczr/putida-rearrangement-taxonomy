@@ -1,0 +1,31 @@
+set	accession	key	organism_name	ncbi_species	gtdb_species	file_accession	chromosome_bp	status
+alloputida	GCA_014706535.1	014706535	Pseudomonas sp. CFA		Aquipseudomonas alloputida	GCA_014706535.1	5935153	ok
+alloputida	GCA_049486195.1	049486195	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCA_049486195.1	6188155	ok
+alloputida	GCA_049486205.1	049486205	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCA_049486205.1	6191652	ok
+alloputida	GCF_000183645.1	000183645	Pseudomonas putida BIRD-1	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000183645.1	5731541	ok
+alloputida	GCF_000281215.1	000281215	Pseudomonas putida DOT-T1E	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000281215.1	6260702	ok
+alloputida	GCF_000495455.2	000495455	Pseudomonas putida S12	Pseudomonas putida	Aquipseudomonas alloputida	GCF_000495455.2	5798534	ok
+alloputida	GCF_001655295.1	001655295	Pseudomonas sp. JY-Q		Aquipseudomonas alloputida	GCF_001655295.1	6178825	ok
+alloputida	GCF_001767335.1	001767335	Pseudomonas putida JB	Pseudomonas putida	Aquipseudomonas alloputida	GCF_001767335.1	5846746	ok
+alloputida	GCF_002948105.1	002948105	Pseudomonas sp. SWI36		Aquipseudomonas alloputida	GCF_002948105.1	6172256	ok
+alloputida	GCF_002953115.1	002953115	Pseudomonas sp. XWY-1		Aquipseudomonas alloputida	GCF_002953115.1	5902716	ok
+alloputida	GCF_003671955.1	003671955	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_003671955.1	6011680	ok
+alloputida	GCF_013305625.2	013305625	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_013305625.2	6165619	ok
+alloputida	GCF_014076515.1	014076515	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_014076515.1	6045913	ok
+alloputida	GCF_014217705.1	014217705	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_014217705.1	5952420	ok
+alloputida	GCF_018141045.1	018141045	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_018141045.1	6053381	ok
+alloputida	GCF_021283075.2	021283075	Pseudomonas alloputida	Pseudomonas alloputida	Aquipseudomonas alloputida	GCF_021283075.2	6442698	ok
+alloputida	GCF_022354785.1	022354785	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_022354785.1	6259530	ok
+alloputida	GCF_024125675.1	024125675	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_024125675.1	6002785	ok
+alloputida	GCF_026183455.1	026183455	Pseudomonas putida DOT-T1E	Pseudomonas putida	Aquipseudomonas alloputida	GCF_026183455.1	6373258	ok
+alloputida	GCF_027595085.1	027595085	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_027595085.1	6362490	ok
+alloputida	GCF_029590515.1	029590515	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_029590515.1	6279264	ok
+alloputida	GCF_034044115.1	034044115	Pseudomonas sp. BO3-4		Aquipseudomonas alloputida	GCF_034044115.1	6276196	ok
+alloputida	GCF_040250365.1	040250365	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_040250365.1	5914547	ok
+alloputida	GCF_045037975.1	045037975	Pseudomonas alloputida	Pseudomonas alloputida	Aquipseudomonas alloputida	GCF_045037975.1	6270975	ok
+alloputida	GCF_045164175.1	045164175	Pseudomonas sp. 10(2024)		Aquipseudomonas alloputida	GCF_045164175.1	5977827	ok
+alloputida	GCF_048595585.1	048595585	Pseudomonas alloputida	Pseudomonas alloputida	Aquipseudomonas alloputida	GCF_048595585.1	5880579	ok
+alloputida	GCF_049486675.1	049486675	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_049486675.1	5827540	ok
+alloputida	GCF_051246325.1	051246325	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_051246325.1	5844059	ok
+alloputida	GCF_051941265.1	051941265	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_051941265.1	5768295	ok
+alloputida	GCF_900636645.1	900636645	Pseudomonas putida	Pseudomonas putida	Aquipseudomonas alloputida	GCF_900636645.1	6134366	ok

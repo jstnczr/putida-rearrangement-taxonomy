@@ -1,0 +1,6 @@
+control	file	expected
+ctrl_self	/home/justin/work/controls/ctrl_self.fna	same
+ctrl_inv500k	/home/justin/work/controls/ctrl_inv500k.fna	different
+ctrl_inv30k	/home/justin/work/controls/ctrl_inv30k.fna	same
+ctrl_revcomp	/home/justin/work/controls/ctrl_revcomp.fna	same
+ctrl_shift	/home/justin/work/controls/ctrl_shift.fna	same
