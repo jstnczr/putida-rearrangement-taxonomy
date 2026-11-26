@@ -68,3 +68,49 @@ if (file.exists(perm_file)) {
   save(p4, "fig4_where_flips_happen")
 }
 cat("Figures written to", figs, "\n")
+
+# Fig 5: how the two genome lists overlap. Counts come from the CSVs, not hardcoded.
+circle_xy <- function(cx, cy, r, n = 240) {
+  a <- seq(0, 2 * pi, length.out = n)
+  data.frame(x = cx + r * cos(a), y = cy + r * sin(a))
+}
+acc_key <- function(acc) sub("\\..*$", "", sub("^[^_]+_", "", acc))
+read_set <- function(f) {
+  read_csv(file.path(repo, "data/lists", f), show_col_types = FALSE) |>
+    filter(`Assembly Level` == "Complete Genome") |>
+    mutate(k = acc_key(Accession), gcf = grepl("^GCF_", Accession)) |>
+    arrange(k, desc(gcf)) |>
+    distinct(k, .keep_all = TRUE)
+}
+mix <- read_set("mixed_gtdb.csv")
+allo <- read_set("alloputida_gtdb.csv")
+n_both <- length(intersect(mix$k, allo$k))
+n_sp <- n_distinct(sub(".*s__", "", mix$`GTDB Taxonomy`))
+
+circles <- bind_rows(
+  mutate(circle_xy(-0.5, 0, 1), set = "NCBI label"),
+  mutate(circle_xy( 0.5, 0, 1), set = "GTDB species")
+)
+counts <- data.frame(
+  x = c(-1.0, 0, 1.0), y = 0.12,
+  lab = c(nrow(mix) - n_both, n_both, nrow(allo) - n_both)
+)
+notes <- data.frame(
+  x = c(-1.0, 0, 1.0), y = -0.16,
+  lab = c("other species,\nwrong label", "both agree", "right species,\nfiled elsewhere")
+)
+heads <- data.frame(
+  x = c(-1.1, 1.1), y = 1.3,
+  lab = c(paste0("NCBI says P. putida\n", nrow(mix), " genomes, ", n_sp, " species"),
+          paste0("GTDB says P. alloputida\n", nrow(allo), " genomes, 1 species"))
+)
+p5 <- ggplot() +
+  geom_polygon(data = circles, aes(x, y, group = set, fill = set),
+               alpha = 0.45, colour = "grey30", linewidth = 0.3) +
+  geom_text(data = counts, aes(x, y, label = lab), size = 6) +
+  geom_text(data = notes, aes(x, y, label = lab), size = 2.9,
+            colour = "grey25", lineheight = 1.05, vjust = 1) +
+  geom_text(data = heads, aes(x, y, label = lab), size = 3.2, lineheight = 1.1) +
+  scale_fill_manual(values = c("NCBI label" = "#D85A30", "GTDB species" = "#1D9E75")) +
+  coord_equal(clip = "off") + theme_void() + theme(legend.position = "none")
+save(p5, "fig5_label_overlap", w = 6.5, h = 4)
