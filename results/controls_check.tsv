@@ -1,6 +1,6 @@
-control	expected	verdict	longest_flip	cov_a	cov_b	pass
-ctrl_self	same	same	0	1.0	1.0	True
-ctrl_inv500k	different	different	500000	1.0	1.0	True
-ctrl_inv30k	same	same	30004	1.0	1.0	True
-ctrl_revcomp	same	same	0	1.0	1.0	True
-ctrl_shift	same	same	0	1.0	1.0	True
+control	expected_verdict	verdict	longest_inv	cov	flipped	pass
+ctrl_self	collinear	collinear	0	1.0	False	True
+ctrl_inv500k	inverted	inverted	499999	1.0	False	True
+ctrl_inv30k	collinear	collinear	0	1.0	False	True
+ctrl_revcomp	collinear	collinear	0	1.0	True	True
+ctrl_shift	collinear	collinear	0	1.0	False	True

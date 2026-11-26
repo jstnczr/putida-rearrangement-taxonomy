@@ -1,13 +1,22 @@
-mixed full pool: 13 arrangements / 20 placed genomes = 0.650  (30 genomes in pool)
-alloputida full pool: 6 arrangements / 30 placed genomes = 0.200  (30 genomes in pool)
+mixed full pool: 21 genoforms / 30 genomes = 0.700  (22 clusters, 1 labelled LOC holding 1 genomes)
+mixed: 0.680 of comparable pairs are inverted (51 of 75)
+alloputida full pool: 6 genoforms / 30 genomes = 0.200  (6 clusters, 0 labelled LOC holding 0 genomes)
+alloputida: 0.734 of comparable pairs are inverted (317 of 432)
+mixed subsets of 20: median 0.750, middle 95% 0.650-0.850
 alloputida subsets of 20: median 0.250, middle 95% 0.200-0.300
-mixed subsets of 20: median 0.667, middle 95% 0.449-0.846
-mixed subsets: Spearman rho (species count vs score) = 0.367 (descriptive only; subsets overlap)
+mixed subsets: Spearman rho (species count vs score) = 0.700 (descriptive only; subsets overlap)
 mixed pairs by verdict (columns: between species False/True):
 between       False  True 
 verdict                   
-different        39      4
-low_coverage     10    360
-same             22      0
-mixed: share of all comparable pairs that are between species = 0.062
-mixed: share of 'different' pairs that are between species = 0.093 (label-shuffle p = 1.0000, 1000 shuffles)
+collinear        24      0
+inverted         45      6
+low_coverage      2    358
+mixed: share of all pairs that are between species = 0.837
+mixed: share of 'low_coverage' pairs that are between species = 0.994 (label-shuffle p = 0.0010, one-sided, 1000 shuffles)
+mixed: share of 'inverted' pairs that are between species = 0.118 (label-shuffle p = 1.0000, one-sided, 1000 shuffles)
+
+Sensitivity check (80% of each genome covered):
+mixed full pool, strict coverage rule: 0.700
+alloputida full pool, strict coverage rule: 0.200
+mixed subsets, strict coverage rule: median 0.750, middle 95% 0.650-0.850
+alloputida subsets, strict coverage rule: median 0.250, middle 95% 0.200-0.300

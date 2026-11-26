@@ -1,0 +1,9 @@
+pool,verdict,between,n
+mixed,collinear,False,24
+mixed,inverted,False,45
+mixed,inverted,True,6
+mixed,low_coverage,False,2
+mixed,low_coverage,True,358
+alloputida,collinear,False,115
+alloputida,inverted,False,317
+alloputida,low_coverage,False,3

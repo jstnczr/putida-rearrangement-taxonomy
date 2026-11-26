@@ -1,436 +1,436 @@
-pool	A	B	species_A	species_B	same_species	cov_a	cov_b	longest_flip	verdict
-mixed	GCA_002736045.1	GCA_016845885.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_Y	False	0.5393	0.706	445422	low_coverage
-mixed	GCA_002736045.1	GCA_023221695.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida	False	0.6996	0.6792	194333	low_coverage
-mixed	GCA_002736045.1	GCA_029953615.1	Aquipseudomonas kermanshahensis	Aquipseudomonas sp002113165	False	0.6585	0.7069	354835	low_coverage
-mixed	GCA_002736045.1	GCF_000007565.2	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.65	0.6512	397007	low_coverage
-mixed	GCA_002736045.1	GCF_000019125.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_P	False	0.6951	0.7058	219355	low_coverage
-mixed	GCA_002736045.1	GCF_000264665.3	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.652	0.6622	254823	low_coverage
-mixed	GCA_002736045.1	GCF_000325725.1	Aquipseudomonas kermanshahensis	Aquipseudomonas asiatica	False	0.6629	0.6985	345417	low_coverage
-mixed	GCA_002736045.1	GCF_000412675.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida	False	0.7045	0.7081	522407	low_coverage
-mixed	GCA_002736045.1	GCF_000495455.2	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.6425	0.6859	255088	low_coverage
-mixed	GCA_002736045.1	GCF_000498395.2	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_Q	False	0.7152	0.6679	195246	low_coverage
-mixed	GCA_002736045.1	GCF_000691565.1	Aquipseudomonas kermanshahensis	Aquipseudomonas asiatica	False	0.6628	0.6373	270234	low_coverage
-mixed	GCA_002736045.1	GCF_001636055.1	Aquipseudomonas kermanshahensis	Aquipseudomonas machongensis	False	0.5129	0.5459	136756	low_coverage
-mixed	GCA_002736045.1	GCF_001767335.1	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.6452	0.6815	255654	low_coverage
-mixed	GCA_002736045.1	GCF_002025705.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_J	False	0.6395	0.6444	209139	low_coverage
-mixed	GCA_002736045.1	GCF_002741075.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_T	False	0.5101	0.5447	179845	low_coverage
-mixed	GCA_002736045.1	GCF_003228315.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_S	False	0.233	0.2109	60145	low_coverage
-mixed	GCA_002736045.1	GCF_003671955.1	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.6465	0.6661	253427	low_coverage
-mixed	GCA_002736045.1	GCF_009883635.2	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_W	False	0.6425	0.6403	211892	low_coverage
-mixed	GCA_002736045.1	GCF_013305625.2	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.6473	0.6502	248069	low_coverage
-mixed	GCA_002736045.1	GCF_014169055.1	Aquipseudomonas kermanshahensis	Aquipseudomonas guariconensis	False	0.5105	0.5769	166718	low_coverage
-mixed	GCA_002736045.1	GCF_018141045.1	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.6407	0.655	248020	low_coverage
-mixed	GCA_002736045.1	GCF_024749025.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida	False	0.7108	0.6928	277795	low_coverage
-mixed	GCA_002736045.1	GCF_025905425.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_AF	False	0.785	0.7901	288517	low_coverage
-mixed	GCA_002736045.1	GCF_026183455.1	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.6578	0.639	254921	low_coverage
-mixed	GCA_002736045.1	GCF_027595085.1	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.6429	0.6248	249415	low_coverage
-mixed	GCA_002736045.1	GCF_035758525.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_Y	False	0.6296	0.5975	251654	low_coverage
-mixed	GCA_002736045.1	GCF_040250365.1	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.6415	0.6716	252810	low_coverage
-mixed	GCA_002736045.1	GCF_045277175.1	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.6496	0.6839	250861	low_coverage
-mixed	GCA_002736045.1	GCF_051941265.1	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.6457	0.6923	253094	low_coverage
-mixed	GCA_016845885.1	GCA_023221695.1	Aquipseudomonas putida_Y	Aquipseudomonas putida	False	0.791	0.5865	324168	low_coverage
-mixed	GCA_016845885.1	GCA_029953615.1	Aquipseudomonas putida_Y	Aquipseudomonas sp002113165	False	0.7585	0.6206	252861	low_coverage
-mixed	GCA_016845885.1	GCF_000007565.2	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.8647	0.6607	913687	low_coverage
-mixed	GCA_016845885.1	GCF_000019125.1	Aquipseudomonas putida_Y	Aquipseudomonas putida_P	False	0.7824	0.605	324696	low_coverage
-mixed	GCA_016845885.1	GCF_000264665.3	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.8574	0.6652	698538	low_coverage
-mixed	GCA_016845885.1	GCF_000325725.1	Aquipseudomonas putida_Y	Aquipseudomonas asiatica	False	0.7701	0.6189	398250	low_coverage
-mixed	GCA_016845885.1	GCF_000412675.1	Aquipseudomonas putida_Y	Aquipseudomonas putida	False	0.7833	0.6007	333974	low_coverage
-mixed	GCA_016845885.1	GCF_000495455.2	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.8281	0.6739	687647	low_coverage
-mixed	GCA_016845885.1	GCF_000498395.2	Aquipseudomonas putida_Y	Aquipseudomonas putida_Q	False	0.7769	0.5546	324896	low_coverage
-mixed	GCA_016845885.1	GCF_000691565.1	Aquipseudomonas putida_Y	Aquipseudomonas asiatica	False	0.7596	0.5657	315376	low_coverage
-mixed	GCA_016845885.1	GCF_001636055.1	Aquipseudomonas putida_Y	Aquipseudomonas machongensis	False	0.5566	0.4518	168247	low_coverage
-mixed	GCA_016845885.1	GCF_001767335.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.8341	0.674	690320	low_coverage
-mixed	GCA_016845885.1	GCF_002025705.1	Aquipseudomonas putida_Y	Aquipseudomonas putida_J	False	0.6785	0.5222	330028	low_coverage
-mixed	GCA_016845885.1	GCF_002741075.1	Aquipseudomonas putida_Y	Aquipseudomonas putida_T	False	0.5536	0.4507	177617	low_coverage
-mixed	GCA_016845885.1	GCF_003228315.1	Aquipseudomonas putida_Y	Aquipseudomonas putida_S	False	0.2527	0.1743	47062	low_coverage
-mixed	GCA_016845885.1	GCF_003671955.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.8545	0.6717	733343	low_coverage
-mixed	GCA_016845885.1	GCF_009883635.2	Aquipseudomonas putida_Y	Aquipseudomonas putida_W	False	0.6902	0.5245	327194	low_coverage
-mixed	GCA_016845885.1	GCF_013305625.2	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.8557	0.6547	727803	low_coverage
-mixed	GCA_016845885.1	GCF_014169055.1	Aquipseudomonas putida_Y	Aquipseudomonas guariconensis	False	0.5518	0.476	120956	low_coverage
-mixed	GCA_016845885.1	GCF_018141045.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.8534	0.6651	731738	low_coverage
-mixed	GCA_016845885.1	GCF_024749025.1	Aquipseudomonas putida_Y	Aquipseudomonas putida	False	0.7782	0.5789	325516	low_coverage
-mixed	GCA_016845885.1	GCF_025905425.1	Aquipseudomonas putida_Y	Aquipseudomonas putida_AF	False	0.696	0.5357	242287	low_coverage
-mixed	GCA_016845885.1	GCF_026183455.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.8628	0.6395	732114	low_coverage
-mixed	GCA_016845885.1	GCF_027595085.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.8514	0.6316	695778	low_coverage
-mixed	GCA_016845885.1	GCF_035758525.1	Aquipseudomonas putida_Y	Aquipseudomonas putida_Y	True	0.9152	0.6625	710641	low_coverage
-mixed	GCA_016845885.1	GCF_040250365.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.8401	0.6716	691287	low_coverage
-mixed	GCA_016845885.1	GCF_045277175.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.8479	0.6813	693857	low_coverage
-mixed	GCA_016845885.1	GCF_051941265.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.8501	0.696	696282	low_coverage
-mixed	GCA_023221695.1	GCA_029953615.1	Aquipseudomonas putida	Aquipseudomonas sp002113165	False	0.6858	0.7598	110784	low_coverage
-mixed	GCA_023221695.1	GCF_000007565.2	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7325	0.7552	437710	low_coverage
-mixed	GCA_023221695.1	GCF_000019125.1	Aquipseudomonas putida	Aquipseudomonas putida_P	False	0.763	0.7968	124341	low_coverage
-mixed	GCA_023221695.1	GCF_000264665.3	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7334	0.7683	362750	low_coverage
-mixed	GCA_023221695.1	GCF_000325725.1	Aquipseudomonas putida	Aquipseudomonas asiatica	False	0.693	0.7519	155175	low_coverage
-mixed	GCA_023221695.1	GCF_000412675.1	Aquipseudomonas putida	Aquipseudomonas putida	True	0.8542	0.8843	518860	different
-mixed	GCA_023221695.1	GCF_000495455.2	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7105	0.7812	507335	low_coverage
-mixed	GCA_023221695.1	GCF_000498395.2	Aquipseudomonas putida	Aquipseudomonas putida_Q	False	0.8345	0.8055	272497	different
-mixed	GCA_023221695.1	GCF_000691565.1	Aquipseudomonas putida	Aquipseudomonas asiatica	False	0.699	0.698	158921	low_coverage
-mixed	GCA_023221695.1	GCF_001636055.1	Aquipseudomonas putida	Aquipseudomonas machongensis	False	0.5036	0.5527	115623	low_coverage
-mixed	GCA_023221695.1	GCF_001767335.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7155	0.7789	514130	low_coverage
-mixed	GCA_023221695.1	GCF_002025705.1	Aquipseudomonas putida	Aquipseudomonas putida_J	False	0.6268	0.6502	349084	low_coverage
-mixed	GCA_023221695.1	GCF_002741075.1	Aquipseudomonas putida	Aquipseudomonas putida_T	False	0.5031	0.5535	220096	low_coverage
-mixed	GCA_023221695.1	GCF_003228315.1	Aquipseudomonas putida	Aquipseudomonas putida_S	False	0.2235	0.2091	74859	low_coverage
-mixed	GCA_023221695.1	GCF_003671955.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7231	0.7675	506709	low_coverage
-mixed	GCA_023221695.1	GCF_009883635.2	Aquipseudomonas putida	Aquipseudomonas putida_W	False	0.6364	0.6532	359273	low_coverage
-mixed	GCA_023221695.1	GCF_013305625.2	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7349	0.7583	513684	low_coverage
-mixed	GCA_023221695.1	GCF_014169055.1	Aquipseudomonas putida	Aquipseudomonas guariconensis	False	0.4856	0.5665	236763	low_coverage
-mixed	GCA_023221695.1	GCF_018141045.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7201	0.7572	509227	low_coverage
-mixed	GCA_023221695.1	GCF_024749025.1	Aquipseudomonas putida	Aquipseudomonas putida	True	0.8271	0.8322	368767	different
-mixed	GCA_023221695.1	GCF_025905425.1	Aquipseudomonas putida	Aquipseudomonas putida_AF	False	0.6533	0.6785	97023	low_coverage
-mixed	GCA_023221695.1	GCF_026183455.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7431	0.7424	507022	low_coverage
-mixed	GCA_023221695.1	GCF_027595085.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.727	0.7276	514343	low_coverage
-mixed	GCA_023221695.1	GCF_035758525.1	Aquipseudomonas putida	Aquipseudomonas putida_Y	False	0.693	0.6787	509722	low_coverage
-mixed	GCA_023221695.1	GCF_040250365.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7173	0.7729	511058	low_coverage
-mixed	GCA_023221695.1	GCF_045277175.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7254	0.7868	505580	low_coverage
-mixed	GCA_023221695.1	GCF_051941265.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7209	0.7964	512352	low_coverage
-mixed	GCA_029953615.1	GCF_000007565.2	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.7588	0.7071	231761	low_coverage
-mixed	GCA_029953615.1	GCF_000019125.1	Aquipseudomonas sp002113165	Aquipseudomonas putida_P	False	0.7712	0.7284	51643	low_coverage
-mixed	GCA_029953615.1	GCF_000264665.3	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.76	0.7185	379619	low_coverage
-mixed	GCA_029953615.1	GCF_000325725.1	Aquipseudomonas sp002113165	Aquipseudomonas asiatica	False	0.8255	0.8098	108272	different
-mixed	GCA_029953615.1	GCF_000412675.1	Aquipseudomonas sp002113165	Aquipseudomonas putida	False	0.7632	0.7142	638197	low_coverage
-mixed	GCA_029953615.1	GCF_000495455.2	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.7561	0.7496	388493	low_coverage
-mixed	GCA_029953615.1	GCF_000498395.2	Aquipseudomonas sp002113165	Aquipseudomonas putida_Q	False	0.762	0.664	133384	low_coverage
-mixed	GCA_029953615.1	GCF_000691565.1	Aquipseudomonas sp002113165	Aquipseudomonas asiatica	False	0.8102	0.7303	109802	low_coverage
-mixed	GCA_029953615.1	GCF_001636055.1	Aquipseudomonas sp002113165	Aquipseudomonas machongensis	False	0.5549	0.5489	111255	low_coverage
-mixed	GCA_029953615.1	GCF_001767335.1	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.7594	0.7475	391784	low_coverage
-mixed	GCA_029953615.1	GCF_002025705.1	Aquipseudomonas sp002113165	Aquipseudomonas putida_J	False	0.6722	0.6312	331605	low_coverage
-mixed	GCA_029953615.1	GCF_002741075.1	Aquipseudomonas sp002113165	Aquipseudomonas putida_T	False	0.5515	0.5472	335140	low_coverage
-mixed	GCA_029953615.1	GCF_003228315.1	Aquipseudomonas sp002113165	Aquipseudomonas putida_S	False	0.2558	0.216	56893	low_coverage
-mixed	GCA_029953615.1	GCF_003671955.1	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.7557	0.725	378140	low_coverage
-mixed	GCA_029953615.1	GCF_009883635.2	Aquipseudomonas sp002113165	Aquipseudomonas putida_W	False	0.687	0.6379	329356	low_coverage
-mixed	GCA_029953615.1	GCF_013305625.2	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.7431	0.6938	383019	low_coverage
-mixed	GCA_029953615.1	GCF_014169055.1	Aquipseudomonas sp002113165	Aquipseudomonas guariconensis	False	0.5489	0.5782	312012	low_coverage
-mixed	GCA_029953615.1	GCF_018141045.1	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.7481	0.7114	387201	low_coverage
-mixed	GCA_029953615.1	GCF_024749025.1	Aquipseudomonas sp002113165	Aquipseudomonas putida	False	0.7642	0.6945	143042	low_coverage
-mixed	GCA_029953615.1	GCF_025905425.1	Aquipseudomonas sp002113165	Aquipseudomonas putida_AF	False	0.7012	0.6569	179542	low_coverage
-mixed	GCA_029953615.1	GCF_026183455.1	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.7574	0.6844	379300	low_coverage
-mixed	GCA_029953615.1	GCF_027595085.1	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.7458	0.6739	388854	low_coverage
-mixed	GCA_029953615.1	GCF_035758525.1	Aquipseudomonas sp002113165	Aquipseudomonas putida_Y	False	0.7337	0.6482	383659	low_coverage
-mixed	GCA_029953615.1	GCF_040250365.1	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.7571	0.7371	394133	low_coverage
-mixed	GCA_029953615.1	GCF_045277175.1	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.7552	0.7393	376297	low_coverage
-mixed	GCA_029953615.1	GCF_051941265.1	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.7572	0.7554	387625	low_coverage
-mixed	GCF_000007565.2	GCF_000019125.1	Aquipseudomonas alloputida	Aquipseudomonas putida_P	False	0.7461	0.7562	407671	low_coverage
-mixed	GCF_000007565.2	GCF_000264665.3	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8259	0.8394	341787	different
-mixed	GCF_000007565.2	GCF_000325725.1	Aquipseudomonas alloputida	Aquipseudomonas asiatica	False	0.7197	0.7591	385606	low_coverage
-mixed	GCF_000007565.2	GCF_000412675.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.7409	0.7442	660081	low_coverage
-mixed	GCF_000007565.2	GCF_000495455.2	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.811	0.8648	337634	different
-mixed	GCF_000007565.2	GCF_000498395.2	Aquipseudomonas alloputida	Aquipseudomonas putida_Q	False	0.7432	0.6962	397999	low_coverage
-mixed	GCF_000007565.2	GCF_000691565.1	Aquipseudomonas alloputida	Aquipseudomonas asiatica	False	0.7185	0.6944	383949	low_coverage
-mixed	GCF_000007565.2	GCF_001636055.1	Aquipseudomonas alloputida	Aquipseudomonas machongensis	False	0.493	0.5244	131842	low_coverage
-mixed	GCF_000007565.2	GCF_001767335.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8133	0.8598	337219	different
-mixed	GCF_000007565.2	GCF_002025705.1	Aquipseudomonas alloputida	Aquipseudomonas putida_J	False	0.6214	0.6262	143238	low_coverage
-mixed	GCF_000007565.2	GCF_002741075.1	Aquipseudomonas alloputida	Aquipseudomonas putida_T	False	0.4964	0.5301	351091	low_coverage
-mixed	GCF_000007565.2	GCF_003228315.1	Aquipseudomonas alloputida	Aquipseudomonas putida_S	False	0.2224	0.2008	75182	low_coverage
-mixed	GCF_000007565.2	GCF_003671955.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8265	0.8543	304087	different
-mixed	GCF_000007565.2	GCF_009883635.2	Aquipseudomonas alloputida	Aquipseudomonas putida_W	False	0.6325	0.6294	142780	low_coverage
-mixed	GCF_000007565.2	GCF_013305625.2	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8321	0.8361	303226	different
-mixed	GCF_000007565.2	GCF_014169055.1	Aquipseudomonas alloputida	Aquipseudomonas guariconensis	False	0.4868	0.5508	306994	low_coverage
-mixed	GCF_000007565.2	GCF_018141045.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8097	0.8298	290789	different
-mixed	GCF_000007565.2	GCF_024749025.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.7337	0.7162	397412	low_coverage
-mixed	GCF_000007565.2	GCF_025905425.1	Aquipseudomonas alloputida	Aquipseudomonas putida_AF	False	0.6337	0.6385	361308	low_coverage
-mixed	GCF_000007565.2	GCF_026183455.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8339	0.8116	341970	different
-mixed	GCF_000007565.2	GCF_027595085.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8144	0.7936	290681	low_coverage
-mixed	GCF_000007565.2	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.7821	0.7428	326742	low_coverage
-mixed	GCF_000007565.2	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8725	0.9124	693631	different
-mixed	GCF_000007565.2	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8094	0.8536	290443	different
-mixed	GCF_000007565.2	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8164	0.8787	344302	different
-mixed	GCF_000019125.1	GCF_000264665.3	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.7567	0.7573	511976	low_coverage
-mixed	GCF_000019125.1	GCF_000325725.1	Aquipseudomonas putida_P	Aquipseudomonas asiatica	False	0.7417	0.7704	133932	low_coverage
-mixed	GCF_000019125.1	GCF_000412675.1	Aquipseudomonas putida_P	Aquipseudomonas putida	False	0.8028	0.7966	624246	low_coverage
-mixed	GCF_000019125.1	GCF_000495455.2	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.7485	0.7868	522173	low_coverage
-mixed	GCF_000019125.1	GCF_000498395.2	Aquipseudomonas putida_P	Aquipseudomonas putida_Q	False	0.7972	0.7357	239172	low_coverage
-mixed	GCF_000019125.1	GCF_000691565.1	Aquipseudomonas putida_P	Aquipseudomonas asiatica	False	0.7295	0.6907	130151	low_coverage
-mixed	GCF_000019125.1	GCF_001636055.1	Aquipseudomonas putida_P	Aquipseudomonas machongensis	False	0.5238	0.5482	98146	low_coverage
-mixed	GCF_000019125.1	GCF_001767335.1	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.7552	0.7881	523913	low_coverage
-mixed	GCF_000019125.1	GCF_002025705.1	Aquipseudomonas putida_P	Aquipseudomonas putida_J	False	0.6718	0.667	484404	low_coverage
-mixed	GCF_000019125.1	GCF_002741075.1	Aquipseudomonas putida_P	Aquipseudomonas putida_T	False	0.5235	0.5497	242051	low_coverage
-mixed	GCF_000019125.1	GCF_003228315.1	Aquipseudomonas putida_P	Aquipseudomonas putida_S	False	0.2343	0.2092	38288	low_coverage
-mixed	GCF_000019125.1	GCF_003671955.1	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.7472	0.7585	513643	low_coverage
-mixed	GCF_000019125.1	GCF_009883635.2	Aquipseudomonas putida_P	Aquipseudomonas putida_W	False	0.6691	0.6573	499399	low_coverage
-mixed	GCF_000019125.1	GCF_013305625.2	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.7535	0.7461	519167	low_coverage
-mixed	GCF_000019125.1	GCF_014169055.1	Aquipseudomonas putida_P	Aquipseudomonas guariconensis	False	0.5147	0.5727	220143	low_coverage
-mixed	GCF_000019125.1	GCF_018141045.1	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.7462	0.7523	524478	low_coverage
-mixed	GCF_000019125.1	GCF_024749025.1	Aquipseudomonas putida_P	Aquipseudomonas putida	False	0.8061	0.776	277944	low_coverage
-mixed	GCF_000019125.1	GCF_025905425.1	Aquipseudomonas putida_P	Aquipseudomonas putida_AF	False	0.6936	0.6874	113544	low_coverage
-mixed	GCF_000019125.1	GCF_026183455.1	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.7563	0.724	512464	low_coverage
-mixed	GCF_000019125.1	GCF_027595085.1	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.7559	0.7254	524240	low_coverage
-mixed	GCF_000019125.1	GCF_035758525.1	Aquipseudomonas putida_P	Aquipseudomonas putida_Y	False	0.7247	0.6785	471398	low_coverage
-mixed	GCF_000019125.1	GCF_040250365.1	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.7432	0.7662	524575	low_coverage
-mixed	GCF_000019125.1	GCF_045277175.1	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.7495	0.7786	510522	low_coverage
-mixed	GCF_000019125.1	GCF_051941265.1	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.7504	0.7944	526027	low_coverage
-mixed	GCF_000264665.3	GCF_000325725.1	Aquipseudomonas alloputida	Aquipseudomonas asiatica	False	0.7246	0.7525	317603	low_coverage
-mixed	GCF_000264665.3	GCF_000412675.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.7484	0.7401	283015	low_coverage
-mixed	GCF_000264665.3	GCF_000495455.2	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8223	0.8621	74424	different
-mixed	GCF_000264665.3	GCF_000498395.2	Aquipseudomonas alloputida	Aquipseudomonas putida_Q	False	0.7564	0.6975	371168	low_coverage
-mixed	GCF_000264665.3	GCF_000691565.1	Aquipseudomonas alloputida	Aquipseudomonas asiatica	False	0.7208	0.6887	315252	low_coverage
-mixed	GCF_000264665.3	GCF_001636055.1	Aquipseudomonas alloputida	Aquipseudomonas machongensis	False	0.5048	0.5288	82801	low_coverage
-mixed	GCF_000264665.3	GCF_001767335.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8317	0.8653	74571	different
-mixed	GCF_000264665.3	GCF_002025705.1	Aquipseudomonas alloputida	Aquipseudomonas putida_J	False	0.634	0.6296	350310	low_coverage
-mixed	GCF_000264665.3	GCF_002741075.1	Aquipseudomonas alloputida	Aquipseudomonas putida_T	False	0.5031	0.5286	327406	low_coverage
-mixed	GCF_000264665.3	GCF_003228315.1	Aquipseudomonas alloputida	Aquipseudomonas putida_S	False	0.2166	0.1926	33044	low_coverage
-mixed	GCF_000264665.3	GCF_003671955.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8637	0.8767	235905	different
-mixed	GCF_000264665.3	GCF_009883635.2	Aquipseudomonas alloputida	Aquipseudomonas putida_W	False	0.6392	0.6269	399376	low_coverage
-mixed	GCF_000264665.3	GCF_013305625.2	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8581	0.8485	261489	different
-mixed	GCF_000264665.3	GCF_014169055.1	Aquipseudomonas alloputida	Aquipseudomonas guariconensis	False	0.496	0.5517	115864	low_coverage
-mixed	GCF_000264665.3	GCF_018141045.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8475	0.8539	234950	different
-mixed	GCF_000264665.3	GCF_024749025.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.7473	0.7184	403705	low_coverage
-mixed	GCF_000264665.3	GCF_025905425.1	Aquipseudomonas alloputida	Aquipseudomonas putida_AF	False	0.6463	0.6402	244471	low_coverage
-mixed	GCF_000264665.3	GCF_026183455.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8862	0.8479	232605	different
-mixed	GCF_000264665.3	GCF_027595085.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8471	0.8114	234708	different
-mixed	GCF_000264665.3	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.8017	0.7495	304324	low_coverage
-mixed	GCF_000264665.3	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8257	0.8498	293877	different
-mixed	GCF_000264665.3	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8567	0.8896	178559	different
-mixed	GCF_000264665.3	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.858	0.9065	232311	different
-mixed	GCF_000325725.1	GCF_000412675.1	Aquipseudomonas asiatica	Aquipseudomonas putida	False	0.7577	0.7212	635965	low_coverage
-mixed	GCF_000325725.1	GCF_000495455.2	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.7425	0.7515	290665	low_coverage
-mixed	GCF_000325725.1	GCF_000498395.2	Aquipseudomonas asiatica	Aquipseudomonas putida_Q	False	0.7563	0.671	119780	low_coverage
-mixed	GCF_000325725.1	GCF_000691565.1	Aquipseudomonas asiatica	Aquipseudomonas asiatica	True	0.8412	0.7664	5537	low_coverage
-mixed	GCF_000325725.1	GCF_001636055.1	Aquipseudomonas asiatica	Aquipseudomonas machongensis	False	0.5441	0.5493	105071	low_coverage
-mixed	GCF_000325725.1	GCF_001767335.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.7496	0.7525	296750	low_coverage
-mixed	GCF_000325725.1	GCF_002025705.1	Aquipseudomonas asiatica	Aquipseudomonas putida_J	False	0.6776	0.6485	407322	low_coverage
-mixed	GCF_000325725.1	GCF_002741075.1	Aquipseudomonas asiatica	Aquipseudomonas putida_T	False	0.5744	0.582	285155	low_coverage
-mixed	GCF_000325725.1	GCF_003228315.1	Aquipseudomonas asiatica	Aquipseudomonas putida_S	False	0.2527	0.2176	37570	low_coverage
-mixed	GCF_000325725.1	GCF_003671955.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.7422	0.7251	260407	low_coverage
-mixed	GCF_000325725.1	GCF_009883635.2	Aquipseudomonas asiatica	Aquipseudomonas putida_W	False	0.6885	0.6517	405928	low_coverage
-mixed	GCF_000325725.1	GCF_013305625.2	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.7492	0.7127	260931	low_coverage
-mixed	GCF_000325725.1	GCF_014169055.1	Aquipseudomonas asiatica	Aquipseudomonas guariconensis	False	0.5597	0.6	191127	low_coverage
-mixed	GCF_000325725.1	GCF_018141045.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.7386	0.716	260966	low_coverage
-mixed	GCF_000325725.1	GCF_024749025.1	Aquipseudomonas asiatica	Aquipseudomonas putida	False	0.757	0.7007	61074	low_coverage
-mixed	GCF_000325725.1	GCF_025905425.1	Aquipseudomonas asiatica	Aquipseudomonas putida_AF	False	0.6897	0.6579	150457	low_coverage
-mixed	GCF_000325725.1	GCF_026183455.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.7478	0.6883	288053	low_coverage
-mixed	GCF_000325725.1	GCF_027595085.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.7546	0.6956	260981	low_coverage
-mixed	GCF_000325725.1	GCF_035758525.1	Aquipseudomonas asiatica	Aquipseudomonas putida_Y	False	0.7342	0.6615	293454	low_coverage
-mixed	GCF_000325725.1	GCF_040250365.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.754	0.7475	297670	low_coverage
-mixed	GCF_000325725.1	GCF_045277175.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.7459	0.7459	260832	low_coverage
-mixed	GCF_000325725.1	GCF_051941265.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.7411	0.7548	297191	low_coverage
-mixed	GCF_000412675.1	GCF_000495455.2	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7377	0.7832	393806	low_coverage
-mixed	GCF_000412675.1	GCF_000498395.2	Aquipseudomonas putida	Aquipseudomonas putida_Q	False	0.8534	0.7948	655494	low_coverage
-mixed	GCF_000412675.1	GCF_000691565.1	Aquipseudomonas putida	Aquipseudomonas asiatica	False	0.7184	0.685	641682	low_coverage
-mixed	GCF_000412675.1	GCF_001636055.1	Aquipseudomonas putida	Aquipseudomonas machongensis	False	0.5218	0.5522	178003	low_coverage
-mixed	GCF_000412675.1	GCF_001767335.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7381	0.7767	394220	low_coverage
-mixed	GCF_000412675.1	GCF_002025705.1	Aquipseudomonas putida	Aquipseudomonas putida_J	False	0.6578	0.6588	248661	low_coverage
-mixed	GCF_000412675.1	GCF_002741075.1	Aquipseudomonas putida	Aquipseudomonas putida_T	False	0.5228	0.5552	676938	low_coverage
-mixed	GCF_000412675.1	GCF_003228315.1	Aquipseudomonas putida	Aquipseudomonas putida_S	False	0.2287	0.2072	26371	low_coverage
-mixed	GCF_000412675.1	GCF_003671955.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.745	0.7644	404376	low_coverage
-mixed	GCF_000412675.1	GCF_009883635.2	Aquipseudomonas putida	Aquipseudomonas putida_W	False	0.6519	0.6466	245164	low_coverage
-mixed	GCF_000412675.1	GCF_013305625.2	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7498	0.7506	371784	low_coverage
-mixed	GCF_000412675.1	GCF_014169055.1	Aquipseudomonas putida	Aquipseudomonas guariconensis	False	0.5047	0.5675	276786	low_coverage
-mixed	GCF_000412675.1	GCF_018141045.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7445	0.7589	370580	low_coverage
-mixed	GCF_000412675.1	GCF_024749025.1	Aquipseudomonas putida	Aquipseudomonas putida	True	0.8637	0.8385	659585	different
-mixed	GCF_000412675.1	GCF_025905425.1	Aquipseudomonas putida	Aquipseudomonas putida_AF	False	0.684	0.6846	627480	low_coverage
-mixed	GCF_000412675.1	GCF_026183455.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7455	0.721	402666	low_coverage
-mixed	GCF_000412675.1	GCF_027595085.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7544	0.7314	403015	low_coverage
-mixed	GCF_000412675.1	GCF_035758525.1	Aquipseudomonas putida	Aquipseudomonas putida_Y	False	0.7236	0.6839	389302	low_coverage
-mixed	GCF_000412675.1	GCF_040250365.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7401	0.7699	391868	low_coverage
-mixed	GCF_000412675.1	GCF_045277175.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7433	0.7807	402665	low_coverage
-mixed	GCF_000412675.1	GCF_051941265.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7444	0.7963	399574	low_coverage
-mixed	GCF_000495455.2	GCF_000498395.2	Aquipseudomonas alloputida	Aquipseudomonas putida_Q	False	0.7908	0.6928	531203	low_coverage
-mixed	GCF_000495455.2	GCF_000691565.1	Aquipseudomonas alloputida	Aquipseudomonas asiatica	False	0.7486	0.6797	337155	low_coverage
-mixed	GCF_000495455.2	GCF_001636055.1	Aquipseudomonas alloputida	Aquipseudomonas machongensis	False	0.5236	0.5231	83588	low_coverage
-mixed	GCF_000495455.2	GCF_001767335.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.9372	0.9299	1438	same
-mixed	GCF_000495455.2	GCF_002025705.1	Aquipseudomonas alloputida	Aquipseudomonas putida_J	False	0.656	0.6203	272633	low_coverage
-mixed	GCF_000495455.2	GCF_002741075.1	Aquipseudomonas alloputida	Aquipseudomonas putida_T	False	0.5181	0.5184	392358	low_coverage
-mixed	GCF_000495455.2	GCF_003228315.1	Aquipseudomonas alloputida	Aquipseudomonas putida_S	False	0.2315	0.1966	47328	low_coverage
-mixed	GCF_000495455.2	GCF_003671955.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8548	0.8263	232729	different
-mixed	GCF_000495455.2	GCF_009883635.2	Aquipseudomonas alloputida	Aquipseudomonas putida_W	False	0.6563	0.6147	264642	low_coverage
-mixed	GCF_000495455.2	GCF_013305625.2	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8453	0.796	122035	low_coverage
-mixed	GCF_000495455.2	GCF_014169055.1	Aquipseudomonas alloputida	Aquipseudomonas guariconensis	False	0.5175	0.549	281038	low_coverage
-mixed	GCF_000495455.2	GCF_018141045.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8395	0.805	122030	different
-mixed	GCF_000495455.2	GCF_024749025.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.7796	0.7135	529491	low_coverage
-mixed	GCF_000495455.2	GCF_025905425.1	Aquipseudomonas alloputida	Aquipseudomonas putida_AF	False	0.6691	0.6318	318023	low_coverage
-mixed	GCF_000495455.2	GCF_026183455.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8594	0.7833	323100	low_coverage
-mixed	GCF_000495455.2	GCF_027595085.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.853	0.7789	122151	low_coverage
-mixed	GCF_000495455.2	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.8077	0.7209	276210	low_coverage
-mixed	GCF_000495455.2	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8618	0.8453	311641	different
-mixed	GCF_000495455.2	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8467	0.8363	151450	different
-mixed	GCF_000495455.2	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.853	0.8596	122645	different
-mixed	GCF_000498395.2	GCF_000691565.1	Aquipseudomonas putida_Q	Aquipseudomonas asiatica	False	0.6621	0.6792	127449	low_coverage
-mixed	GCF_000498395.2	GCF_001636055.1	Aquipseudomonas putida_Q	Aquipseudomonas machongensis	False	0.4846	0.5521	111909	low_coverage
-mixed	GCF_000498395.2	GCF_001767335.1	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.7007	0.793	299673	low_coverage
-mixed	GCF_000498395.2	GCF_002025705.1	Aquipseudomonas putida_Q	Aquipseudomonas putida_J	False	0.6132	0.6621	493128	low_coverage
-mixed	GCF_000498395.2	GCF_002741075.1	Aquipseudomonas putida_Q	Aquipseudomonas putida_T	False	0.4799	0.5481	171148	low_coverage
-mixed	GCF_000498395.2	GCF_003228315.1	Aquipseudomonas putida_Q	Aquipseudomonas putida_S	False	0.2191	0.213	46197	low_coverage
-mixed	GCF_000498395.2	GCF_003671955.1	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.6995	0.7695	253380	low_coverage
-mixed	GCF_000498395.2	GCF_009883635.2	Aquipseudomonas putida_Q	Aquipseudomonas putida_W	False	0.6158	0.6574	501971	low_coverage
-mixed	GCF_000498395.2	GCF_013305625.2	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.6915	0.7413	255186	low_coverage
-mixed	GCF_000498395.2	GCF_014169055.1	Aquipseudomonas putida_Q	Aquipseudomonas guariconensis	False	0.4693	0.5667	122127	low_coverage
-mixed	GCF_000498395.2	GCF_018141045.1	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.6909	0.7543	255404	low_coverage
-mixed	GCF_000498395.2	GCF_024749025.1	Aquipseudomonas putida_Q	Aquipseudomonas putida	False	0.8401	0.8751	295299	different
-mixed	GCF_000498395.2	GCF_025905425.1	Aquipseudomonas putida_Q	Aquipseudomonas putida_AF	False	0.6342	0.6831	166624	low_coverage
-mixed	GCF_000498395.2	GCF_026183455.1	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.6943	0.7211	255325	low_coverage
-mixed	GCF_000498395.2	GCF_027595085.1	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.6906	0.7175	253891	low_coverage
-mixed	GCF_000498395.2	GCF_035758525.1	Aquipseudomonas putida_Q	Aquipseudomonas putida_Y	False	0.6614	0.6706	255187	low_coverage
-mixed	GCF_000498395.2	GCF_040250365.1	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.6989	0.7808	639027	low_coverage
-mixed	GCF_000498395.2	GCF_045277175.1	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.7037	0.7925	254785	low_coverage
-mixed	GCF_000498395.2	GCF_051941265.1	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.7001	0.8034	255924	low_coverage
-mixed	GCF_000691565.1	GCF_001636055.1	Aquipseudomonas asiatica	Aquipseudomonas machongensis	False	0.4505	0.5038	114244	low_coverage
-mixed	GCF_000691565.1	GCF_001767335.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.6359	0.7003	224823	low_coverage
-mixed	GCF_000691565.1	GCF_002025705.1	Aquipseudomonas asiatica	Aquipseudomonas putida_J	False	0.5688	0.6	529148	low_coverage
-mixed	GCF_000691565.1	GCF_002741075.1	Aquipseudomonas asiatica	Aquipseudomonas putida_T	False	0.4695	0.5257	393201	low_coverage
-mixed	GCF_000691565.1	GCF_003228315.1	Aquipseudomonas asiatica	Aquipseudomonas putida_S	False	0.214	0.2034	42496	low_coverage
-mixed	GCF_000691565.1	GCF_003671955.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.6368	0.6846	228457	low_coverage
-mixed	GCF_000691565.1	GCF_009883635.2	Aquipseudomonas asiatica	Aquipseudomonas putida_W	False	0.5775	0.6029	533957	low_coverage
-mixed	GCF_000691565.1	GCF_013305625.2	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.6408	0.6737	228073	low_coverage
-mixed	GCF_000691565.1	GCF_014169055.1	Aquipseudomonas asiatica	Aquipseudomonas guariconensis	False	0.4575	0.543	120492	low_coverage
-mixed	GCF_000691565.1	GCF_018141045.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.6313	0.6757	230659	low_coverage
-mixed	GCF_000691565.1	GCF_024749025.1	Aquipseudomonas asiatica	Aquipseudomonas putida	False	0.6475	0.6591	58019	low_coverage
-mixed	GCF_000691565.1	GCF_025905425.1	Aquipseudomonas asiatica	Aquipseudomonas putida_AF	False	0.5782	0.6103	132091	low_coverage
-mixed	GCF_000691565.1	GCF_026183455.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.6426	0.6514	227915	low_coverage
-mixed	GCF_000691565.1	GCF_027595085.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.64	0.65	229268	low_coverage
-mixed	GCF_000691565.1	GCF_035758525.1	Aquipseudomonas asiatica	Aquipseudomonas putida_Y	False	0.6258	0.6222	334219	low_coverage
-mixed	GCF_000691565.1	GCF_040250365.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.6386	0.6945	228994	low_coverage
-mixed	GCF_000691565.1	GCF_045277175.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.64	0.7022	226664	low_coverage
-mixed	GCF_000691565.1	GCF_051941265.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.6285	0.7055	228721	low_coverage
-mixed	GCF_001636055.1	GCF_001767335.1	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.5212	0.5184	94547	low_coverage
-mixed	GCF_001636055.1	GCF_002025705.1	Aquipseudomonas machongensis	Aquipseudomonas putida_J	False	0.5631	0.5346	175441	low_coverage
-mixed	GCF_001636055.1	GCF_002741075.1	Aquipseudomonas machongensis	Aquipseudomonas putida_T	False	0.5174	0.5199	154735	low_coverage
-mixed	GCF_001636055.1	GCF_003228315.1	Aquipseudomonas machongensis	Aquipseudomonas putida_S	False	0.2411	0.2051	57319	low_coverage
-mixed	GCF_001636055.1	GCF_003671955.1	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.5232	0.5064	94223	low_coverage
-mixed	GCF_001636055.1	GCF_009883635.2	Aquipseudomonas machongensis	Aquipseudomonas putida_W	False	0.5738	0.5384	171345	low_coverage
-mixed	GCF_001636055.1	GCF_013305625.2	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.5265	0.4964	94619	low_coverage
-mixed	GCF_001636055.1	GCF_014169055.1	Aquipseudomonas machongensis	Aquipseudomonas guariconensis	False	0.5114	0.5437	172061	low_coverage
-mixed	GCF_001636055.1	GCF_018141045.1	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.5235	0.5027	94633	low_coverage
-mixed	GCF_001636055.1	GCF_024749025.1	Aquipseudomonas machongensis	Aquipseudomonas putida	False	0.553	0.5066	138982	low_coverage
-mixed	GCF_001636055.1	GCF_025905425.1	Aquipseudomonas machongensis	Aquipseudomonas putida_AF	False	0.5416	0.5132	109960	low_coverage
-mixed	GCF_001636055.1	GCF_026183455.1	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.5237	0.4785	93097	low_coverage
-mixed	GCF_001636055.1	GCF_027595085.1	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.5241	0.4795	94205	low_coverage
-mixed	GCF_001636055.1	GCF_035758525.1	Aquipseudomonas machongensis	Aquipseudomonas putida_Y	False	0.5032	0.4493	92691	low_coverage
-mixed	GCF_001636055.1	GCF_040250365.1	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.525	0.5171	94533	low_coverage
-mixed	GCF_001636055.1	GCF_045277175.1	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.5227	0.5181	93901	low_coverage
-mixed	GCF_001636055.1	GCF_051941265.1	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.5269	0.5309	95353	low_coverage
-mixed	GCF_001767335.1	GCF_002025705.1	Aquipseudomonas alloputida	Aquipseudomonas putida_J	False	0.6494	0.619	403826	low_coverage
-mixed	GCF_001767335.1	GCF_002741075.1	Aquipseudomonas alloputida	Aquipseudomonas putida_T	False	0.5218	0.5256	512920	low_coverage
-mixed	GCF_001767335.1	GCF_003228315.1	Aquipseudomonas alloputida	Aquipseudomonas putida_S	False	0.2284	0.1949	49423	low_coverage
-mixed	GCF_001767335.1	GCF_003671955.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8579	0.8371	213951	different
-mixed	GCF_001767335.1	GCF_009883635.2	Aquipseudomonas alloputida	Aquipseudomonas putida_W	False	0.653	0.6153	400870	low_coverage
-mixed	GCF_001767335.1	GCF_013305625.2	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8441	0.8015	181200	different
-mixed	GCF_001767335.1	GCF_014169055.1	Aquipseudomonas alloputida	Aquipseudomonas guariconensis	False	0.5168	0.5519	179874	low_coverage
-mixed	GCF_001767335.1	GCF_018141045.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8389	0.8118	181175	different
-mixed	GCF_001767335.1	GCF_024749025.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.7798	0.7204	531512	low_coverage
-mixed	GCF_001767335.1	GCF_025905425.1	Aquipseudomonas alloputida	Aquipseudomonas putida_AF	False	0.6647	0.6335	323248	low_coverage
-mixed	GCF_001767335.1	GCF_026183455.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8613	0.7934	304614	low_coverage
-mixed	GCF_001767335.1	GCF_027595085.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8511	0.7835	178285	low_coverage
-mixed	GCF_001767335.1	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.8013	0.7188	282601	low_coverage
-mixed	GCF_001767335.1	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.858	0.8483	294699	different
-mixed	GCF_001767335.1	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8513	0.8492	210621	different
-mixed	GCF_001767335.1	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8577	0.8725	178067	different
-mixed	GCF_002025705.1	GCF_002741075.1	Aquipseudomonas putida_J	Aquipseudomonas putida_T	False	0.5251	0.5576	276886	low_coverage
-mixed	GCF_002025705.1	GCF_003228315.1	Aquipseudomonas putida_J	Aquipseudomonas putida_S	False	0.2409	0.2167	33464	low_coverage
-mixed	GCF_002025705.1	GCF_003671955.1	Aquipseudomonas putida_J	Aquipseudomonas alloputida	False	0.6283	0.6414	400012	low_coverage
-mixed	GCF_002025705.1	GCF_009883635.2	Aquipseudomonas putida_J	Aquipseudomonas putida_W	False	0.7809	0.7727	92936	low_coverage
-mixed	GCF_002025705.1	GCF_013305625.2	Aquipseudomonas putida_J	Aquipseudomonas alloputida	False	0.6213	0.6181	399062	low_coverage
-mixed	GCF_002025705.1	GCF_014169055.1	Aquipseudomonas putida_J	Aquipseudomonas guariconensis	False	0.5168	0.58	428842	low_coverage
-mixed	GCF_002025705.1	GCF_018141045.1	Aquipseudomonas putida_J	Aquipseudomonas alloputida	False	0.6225	0.6305	399556	low_coverage
-mixed	GCF_002025705.1	GCF_024749025.1	Aquipseudomonas putida_J	Aquipseudomonas putida	False	0.6604	0.64	522957	low_coverage
-mixed	GCF_002025705.1	GCF_025905425.1	Aquipseudomonas putida_J	Aquipseudomonas putida_AF	False	0.628	0.6274	350884	low_coverage
-mixed	GCF_002025705.1	GCF_026183455.1	Aquipseudomonas putida_J	Aquipseudomonas alloputida	False	0.6275	0.6049	399450	low_coverage
-mixed	GCF_002025705.1	GCF_027595085.1	Aquipseudomonas putida_J	Aquipseudomonas alloputida	False	0.6211	0.5987	399110	low_coverage
-mixed	GCF_002025705.1	GCF_035758525.1	Aquipseudomonas putida_J	Aquipseudomonas putida_Y	False	0.605	0.5693	393126	low_coverage
-mixed	GCF_002025705.1	GCF_040250365.1	Aquipseudomonas putida_J	Aquipseudomonas alloputida	False	0.6263	0.6498	402380	low_coverage
-mixed	GCF_002025705.1	GCF_045277175.1	Aquipseudomonas putida_J	Aquipseudomonas alloputida	False	0.6238	0.6511	400861	low_coverage
-mixed	GCF_002025705.1	GCF_051941265.1	Aquipseudomonas putida_J	Aquipseudomonas alloputida	False	0.6206	0.6599	399704	low_coverage
-mixed	GCF_002741075.1	GCF_003228315.1	Aquipseudomonas putida_T	Aquipseudomonas putida_S	False	0.2389	0.2039	55086	low_coverage
-mixed	GCF_002741075.1	GCF_003671955.1	Aquipseudomonas putida_T	Aquipseudomonas alloputida	False	0.5225	0.5044	181030	low_coverage
-mixed	GCF_002741075.1	GCF_009883635.2	Aquipseudomonas putida_T	Aquipseudomonas putida_W	False	0.5596	0.5233	362061	low_coverage
-mixed	GCF_002741075.1	GCF_013305625.2	Aquipseudomonas putida_T	Aquipseudomonas alloputida	False	0.5312	0.5009	181930	low_coverage
-mixed	GCF_002741075.1	GCF_014169055.1	Aquipseudomonas putida_T	Aquipseudomonas guariconensis	False	0.8155	0.8638	424684	different
-mixed	GCF_002741075.1	GCF_018141045.1	Aquipseudomonas putida_T	Aquipseudomonas alloputida	False	0.5156	0.4944	178829	low_coverage
-mixed	GCF_002741075.1	GCF_024749025.1	Aquipseudomonas putida_T	Aquipseudomonas putida	False	0.551	0.5034	330246	low_coverage
-mixed	GCF_002741075.1	GCF_025905425.1	Aquipseudomonas putida_T	Aquipseudomonas putida_AF	False	0.5348	0.505	331780	low_coverage
-mixed	GCF_002741075.1	GCF_026183455.1	Aquipseudomonas putida_T	Aquipseudomonas alloputida	False	0.5331	0.486	179746	low_coverage
-mixed	GCF_002741075.1	GCF_027595085.1	Aquipseudomonas putida_T	Aquipseudomonas alloputida	False	0.5378	0.4905	181053	low_coverage
-mixed	GCF_002741075.1	GCF_035758525.1	Aquipseudomonas putida_T	Aquipseudomonas putida_Y	False	0.5206	0.4643	181979	low_coverage
-mixed	GCF_002741075.1	GCF_040250365.1	Aquipseudomonas putida_T	Aquipseudomonas alloputida	False	0.52	0.5101	184970	low_coverage
-mixed	GCF_002741075.1	GCF_045277175.1	Aquipseudomonas putida_T	Aquipseudomonas alloputida	False	0.5217	0.5149	182159	low_coverage
-mixed	GCF_002741075.1	GCF_051941265.1	Aquipseudomonas putida_T	Aquipseudomonas alloputida	False	0.519	0.5214	182756	low_coverage
-mixed	GCF_003228315.1	GCF_003671955.1	Aquipseudomonas putida_S	Aquipseudomonas alloputida	False	0.1918	0.2183	39412	low_coverage
-mixed	GCF_003228315.1	GCF_009883635.2	Aquipseudomonas putida_S	Aquipseudomonas putida_W	False	0.2224	0.2453	72108	low_coverage
-mixed	GCF_003228315.1	GCF_013305625.2	Aquipseudomonas putida_S	Aquipseudomonas alloputida	False	0.1929	0.2145	38260	low_coverage
-mixed	GCF_003228315.1	GCF_014169055.1	Aquipseudomonas putida_S	Aquipseudomonas guariconensis	False	0.1951	0.2448	39552	low_coverage
-mixed	GCF_003228315.1	GCF_018141045.1	Aquipseudomonas putida_S	Aquipseudomonas alloputida	False	0.1898	0.2147	39581	low_coverage
-mixed	GCF_003228315.1	GCF_024749025.1	Aquipseudomonas putida_S	Aquipseudomonas putida	False	0.2134	0.2292	58559	low_coverage
-mixed	GCF_003228315.1	GCF_025905425.1	Aquipseudomonas putida_S	Aquipseudomonas putida_AF	False	0.2075	0.2308	100598	low_coverage
-mixed	GCF_003228315.1	GCF_026183455.1	Aquipseudomonas putida_S	Aquipseudomonas alloputida	False	0.1934	0.2076	38120	low_coverage
-mixed	GCF_003228315.1	GCF_027595085.1	Aquipseudomonas putida_S	Aquipseudomonas alloputida	False	0.1936	0.2083	38310	low_coverage
-mixed	GCF_003228315.1	GCF_035758525.1	Aquipseudomonas putida_S	Aquipseudomonas putida_Y	False	0.1932	0.2028	40488	low_coverage
-mixed	GCF_003228315.1	GCF_040250365.1	Aquipseudomonas putida_S	Aquipseudomonas alloputida	False	0.1988	0.2294	39792	low_coverage
-mixed	GCF_003228315.1	GCF_045277175.1	Aquipseudomonas putida_S	Aquipseudomonas alloputida	False	0.1924	0.2241	37811	low_coverage
-mixed	GCF_003228315.1	GCF_051941265.1	Aquipseudomonas putida_S	Aquipseudomonas alloputida	False	0.1917	0.2277	38540	low_coverage
-mixed	GCF_003671955.1	GCF_009883635.2	Aquipseudomonas alloputida	Aquipseudomonas putida_W	False	0.644	0.6234	352535	low_coverage
-mixed	GCF_003671955.1	GCF_013305625.2	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8703	0.8477	4910	same
-mixed	GCF_003671955.1	GCF_014169055.1	Aquipseudomonas alloputida	Aquipseudomonas guariconensis	False	0.4949	0.5437	213845	low_coverage
-mixed	GCF_003671955.1	GCF_018141045.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8714	0.8655	4727	same
-mixed	GCF_003671955.1	GCF_024749025.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.761	0.721	236936	low_coverage
-mixed	GCF_003671955.1	GCF_025905425.1	Aquipseudomonas alloputida	Aquipseudomonas putida_AF	False	0.652	0.6387	167402	low_coverage
-mixed	GCF_003671955.1	GCF_026183455.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.9334	0.8805	1530	same
-mixed	GCF_003671955.1	GCF_027595085.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.871	0.8222	4179	same
-mixed	GCF_003671955.1	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.8042	0.74	260500	low_coverage
-mixed	GCF_003671955.1	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8437	0.8533	179978	different
-mixed	GCF_003671955.1	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8906	0.9111	5606	same
-mixed	GCF_003671955.1	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8775	0.9144	906	same
-mixed	GCF_009883635.2	GCF_013305625.2	Aquipseudomonas putida_W	Aquipseudomonas alloputida	False	0.6261	0.6295	264290	low_coverage
-mixed	GCF_009883635.2	GCF_014169055.1	Aquipseudomonas putida_W	Aquipseudomonas guariconensis	False	0.5185	0.588	281770	low_coverage
-mixed	GCF_009883635.2	GCF_018141045.1	Aquipseudomonas putida_W	Aquipseudomonas alloputida	False	0.6163	0.6307	262466	low_coverage
-mixed	GCF_009883635.2	GCF_024749025.1	Aquipseudomonas putida_W	Aquipseudomonas putida	False	0.6497	0.6363	566597	low_coverage
-mixed	GCF_009883635.2	GCF_025905425.1	Aquipseudomonas putida_W	Aquipseudomonas putida_AF	False	0.6199	0.6265	544199	low_coverage
-mixed	GCF_009883635.2	GCF_026183455.1	Aquipseudomonas putida_W	Aquipseudomonas alloputida	False	0.6304	0.614	265509	low_coverage
-mixed	GCF_009883635.2	GCF_027595085.1	Aquipseudomonas putida_W	Aquipseudomonas alloputida	False	0.6201	0.6047	263285	low_coverage
-mixed	GCF_009883635.2	GCF_035758525.1	Aquipseudomonas putida_W	Aquipseudomonas putida_Y	False	0.6126	0.5831	402838	low_coverage
-mixed	GCF_009883635.2	GCF_040250365.1	Aquipseudomonas putida_W	Aquipseudomonas alloputida	False	0.6275	0.6571	265596	low_coverage
-mixed	GCF_009883635.2	GCF_045277175.1	Aquipseudomonas putida_W	Aquipseudomonas alloputida	False	0.6221	0.6562	404210	low_coverage
-mixed	GCF_009883635.2	GCF_051941265.1	Aquipseudomonas putida_W	Aquipseudomonas alloputida	False	0.6153	0.6611	261701	low_coverage
-mixed	GCF_013305625.2	GCF_014169055.1	Aquipseudomonas alloputida	Aquipseudomonas guariconensis	False	0.4875	0.5506	189748	low_coverage
-mixed	GCF_013305625.2	GCF_018141045.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8848	0.9021	3828	same
-mixed	GCF_013305625.2	GCF_024749025.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.7349	0.714	361774	low_coverage
-mixed	GCF_013305625.2	GCF_025905425.1	Aquipseudomonas alloputida	Aquipseudomonas putida_AF	False	0.6327	0.6356	321627	low_coverage
-mixed	GCF_013305625.2	GCF_026183455.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8579	0.8306	3909	same
-mixed	GCF_013305625.2	GCF_027595085.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8988	0.8715	28041	same
-mixed	GCF_013305625.2	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.7892	0.7469	160207	low_coverage
-mixed	GCF_013305625.2	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8042	0.8371	178760	different
-mixed	GCF_013305625.2	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8542	0.8974	1932	same
-mixed	GCF_013305625.2	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.854	0.9144	3837	same
-mixed	GCF_014169055.1	GCF_018141045.1	Aquipseudomonas guariconensis	Aquipseudomonas alloputida	False	0.5431	0.4908	112188	low_coverage
-mixed	GCF_014169055.1	GCF_024749025.1	Aquipseudomonas guariconensis	Aquipseudomonas putida	False	0.5696	0.4909	216952	low_coverage
-mixed	GCF_014169055.1	GCF_025905425.1	Aquipseudomonas guariconensis	Aquipseudomonas putida_AF	False	0.5674	0.5064	179507	low_coverage
-mixed	GCF_014169055.1	GCF_026183455.1	Aquipseudomonas guariconensis	Aquipseudomonas alloputida	False	0.5534	0.4749	109455	low_coverage
-mixed	GCF_014169055.1	GCF_027595085.1	Aquipseudomonas guariconensis	Aquipseudomonas alloputida	False	0.5588	0.4805	123256	low_coverage
-mixed	GCF_014169055.1	GCF_035758525.1	Aquipseudomonas guariconensis	Aquipseudomonas putida_Y	False	0.5454	0.4586	112187	low_coverage
-mixed	GCF_014169055.1	GCF_040250365.1	Aquipseudomonas guariconensis	Aquipseudomonas alloputida	False	0.5392	0.4992	113088	low_coverage
-mixed	GCF_014169055.1	GCF_045277175.1	Aquipseudomonas guariconensis	Aquipseudomonas alloputida	False	0.5394	0.5025	109320	low_coverage
-mixed	GCF_014169055.1	GCF_051941265.1	Aquipseudomonas guariconensis	Aquipseudomonas alloputida	False	0.5372	0.5095	111999	low_coverage
-mixed	GCF_018141045.1	GCF_024749025.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.7503	0.7171	351115	low_coverage
-mixed	GCF_018141045.1	GCF_025905425.1	Aquipseudomonas alloputida	Aquipseudomonas putida_AF	False	0.6474	0.6392	321856	low_coverage
-mixed	GCF_018141045.1	GCF_026183455.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8645	0.8215	27954	same
-mixed	GCF_018141045.1	GCF_027595085.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.9113	0.8669	33806	same
-mixed	GCF_018141045.1	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.7911	0.735	160441	low_coverage
-mixed	GCF_018141045.1	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8253	0.8425	205464	different
-mixed	GCF_018141045.1	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8722	0.8996	8861	same
-mixed	GCF_018141045.1	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8722	0.916	3753	same
-mixed	GCF_024749025.1	GCF_025905425.1	Aquipseudomonas putida	Aquipseudomonas putida_AF	False	0.6763	0.6985	110399	low_coverage
-mixed	GCF_024749025.1	GCF_026183455.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7199	0.7171	259428	low_coverage
-mixed	GCF_024749025.1	GCF_027595085.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7173	0.7146	261693	low_coverage
-mixed	GCF_024749025.1	GCF_035758525.1	Aquipseudomonas putida	Aquipseudomonas putida_Y	False	0.6892	0.6715	257971	low_coverage
-mixed	GCF_024749025.1	GCF_040250365.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7211	0.7732	262628	low_coverage
-mixed	GCF_024749025.1	GCF_045277175.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7251	0.7837	259409	low_coverage
-mixed	GCF_024749025.1	GCF_051941265.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.7199	0.794	262346	low_coverage
-mixed	GCF_025905425.1	GCF_026183455.1	Aquipseudomonas putida_AF	Aquipseudomonas alloputida	False	0.6521	0.6281	316094	low_coverage
-mixed	GCF_025905425.1	GCF_027595085.1	Aquipseudomonas putida_AF	Aquipseudomonas alloputida	False	0.6418	0.619	243334	low_coverage
-mixed	GCF_025905425.1	GCF_035758525.1	Aquipseudomonas putida_AF	Aquipseudomonas putida_Y	False	0.6237	0.5895	259976	low_coverage
-mixed	GCF_025905425.1	GCF_040250365.1	Aquipseudomonas putida_AF	Aquipseudomonas alloputida	False	0.6387	0.6637	244819	low_coverage
-mixed	GCF_025905425.1	GCF_045277175.1	Aquipseudomonas putida_AF	Aquipseudomonas alloputida	False	0.6433	0.673	315722	low_coverage
-mixed	GCF_025905425.1	GCF_051941265.1	Aquipseudomonas putida_AF	Aquipseudomonas alloputida	False	0.6414	0.6823	244698	low_coverage
-mixed	GCF_026183455.1	GCF_027595085.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8249	0.826	4744	same
-mixed	GCF_026183455.1	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.7706	0.7528	257898	low_coverage
-mixed	GCF_026183455.1	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.7919	0.8517	181017	low_coverage
-mixed	GCF_026183455.1	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8294	0.9004	5606	same
-mixed	GCF_026183455.1	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8219	0.9074	1476	same
-mixed	GCF_027595085.1	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.7658	0.7477	159539	low_coverage
-mixed	GCF_027595085.1	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.7848	0.8426	178687	low_coverage
-mixed	GCF_027595085.1	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8309	0.9004	5425	same
-mixed	GCF_027595085.1	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8303	0.9175	5185	same
-mixed	GCF_035758525.1	GCF_040250365.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.7251	0.7992	115267	low_coverage
-mixed	GCF_035758525.1	GCF_045277175.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.7297	0.8105	196631	low_coverage
-mixed	GCF_035758525.1	GCF_051941265.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.7358	0.8319	199074	low_coverage
-mixed	GCF_040250365.1	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8445	0.8535	175313	different
-mixed	GCF_040250365.1	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8583	0.8826	181597	different
-mixed	GCF_045277175.1	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.8979	0.9148	3765	same
+pool	A	B	species_A	species_B	same_species	cov	cov_ref	cov_qry	cov_min	flipped	longest_inv	inv50	inv10	verdict	verdict_strict
+mixed	GCA_002736045.1	GCA_016845885.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_Y	False	0.631	0.5566	0.729	0.5566	False	257149	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCA_023221695.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida	False	0.715	0.7258	0.7039	0.7039	False	158405	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCA_029953615.1	Aquipseudomonas kermanshahensis	Aquipseudomonas sp002113165	False	0.704	0.6804	0.7301	0.6804	False	271833	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_000007565.2	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.68	0.68	0.6806	0.68	False	153450	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_000019125.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_P	False	0.733	0.7272	0.7384	0.7272	False	224989	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_000264665.3	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.689	0.6831	0.6941	0.6831	False	259121	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_000325725.1	Aquipseudomonas kermanshahensis	Aquipseudomonas asiatica	False	0.701	0.6834	0.7194	0.6834	False	217687	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_000412675.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida	False	0.73	0.7287	0.7323	0.7287	False	345889	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_000495455.2	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.698	0.6766	0.7211	0.6766	True	258812	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_000498395.2	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_Q	False	0.717	0.7435	0.6932	0.6932	True	144397	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_000691565.1	Aquipseudomonas kermanshahensis	Aquipseudomonas asiatica	False	0.62	0.6346	0.6054	0.6054	False	191907	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_001636055.1	Aquipseudomonas kermanshahensis	Aquipseudomonas machongensis	False	0.583	0.5655	0.6011	0.5655	False	134466	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_001767335.1	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.694	0.6757	0.7138	0.6757	False	214581	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_002025705.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_J	False	0.674	0.6715	0.6755	0.6715	True	214624	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_002741075.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_T	False	0.577	0.5584	0.596	0.5584	False	172739	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_003228315.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_S	False	0.294	0.3092	0.2803	0.2803	True	56983	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_003671955.1	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.69	0.6802	0.7004	0.6802	False	170391	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_009883635.2	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_W	False	0.67	0.671	0.6692	0.6692	True	217987	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_013305625.2	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.682	0.681	0.6839	0.681	False	253411	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_014169055.1	Aquipseudomonas kermanshahensis	Aquipseudomonas guariconensis	False	0.593	0.559	0.6318	0.559	True	111252	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_018141045.1	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.682	0.6744	0.6898	0.6744	False	130722	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_024749025.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida	False	0.732	0.7418	0.7224	0.7224	False	259938	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_025905425.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_AF	False	0.791	0.7887	0.7935	0.7887	True	275998	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_026183455.1	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.682	0.6916	0.6722	0.6722	False	211679	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_027595085.1	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.667	0.6769	0.6577	0.6577	False	252829	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_035758525.1	Aquipseudomonas kermanshahensis	Aquipseudomonas putida_Y	False	0.643	0.6594	0.6264	0.6264	False	257730	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_040250365.1	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.688	0.6731	0.7036	0.6731	True	180974	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_045277175.1	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.699	0.6815	0.7173	0.6815	True	253348	True	True	low_coverage	low_coverage
+mixed	GCA_002736045.1	GCF_051941265.1	Aquipseudomonas kermanshahensis	Aquipseudomonas alloputida	False	0.703	0.679	0.7281	0.679	False	258281	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCA_023221695.1	Aquipseudomonas putida_Y	Aquipseudomonas putida	False	0.678	0.7979	0.5897	0.5897	False	161246	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCA_029953615.1	Aquipseudomonas putida_Y	Aquipseudomonas sp002113165	False	0.687	0.7627	0.6246	0.6246	False	255001	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_000007565.2	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.749	0.8649	0.66	0.66	False	290418	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_000019125.1	Aquipseudomonas putida_Y	Aquipseudomonas putida_P	False	0.685	0.7851	0.6071	0.6071	False	165748	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_000264665.3	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.748	0.857	0.6641	0.6641	False	330136	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_000325725.1	Aquipseudomonas putida_Y	Aquipseudomonas asiatica	False	0.691	0.7765	0.6231	0.6231	False	265906	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_000412675.1	Aquipseudomonas putida_Y	Aquipseudomonas putida	False	0.685	0.7893	0.6051	0.6051	False	171847	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_000495455.2	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.743	0.8288	0.6739	0.6739	True	316621	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_000498395.2	Aquipseudomonas putida_Y	Aquipseudomonas putida_Q	False	0.651	0.7811	0.5576	0.5576	True	253315	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_000691565.1	Aquipseudomonas putida_Y	Aquipseudomonas asiatica	False	0.592	0.7015	0.5121	0.5121	False	107745	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_001636055.1	Aquipseudomonas putida_Y	Aquipseudomonas machongensis	False	0.558	0.6229	0.5045	0.5045	False	114232	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_001767335.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.744	0.834	0.6719	0.6719	False	651549	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_002025705.1	Aquipseudomonas putida_Y	Aquipseudomonas putida_J	False	0.619	0.7131	0.5476	0.5476	False	132782	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_002741075.1	Aquipseudomonas putida_Y	Aquipseudomonas putida_T	False	0.553	0.6162	0.5011	0.5011	False	140457	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_003228315.1	Aquipseudomonas putida_Y	Aquipseudomonas putida_S	False	0.27	0.3313	0.2285	0.2285	True	0	False	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_003671955.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.752	0.8543	0.6712	0.6712	False	437618	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_009883635.2	Aquipseudomonas putida_Y	Aquipseudomonas putida_W	False	0.618	0.7162	0.5435	0.5435	False	169974	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_013305625.2	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.741	0.8555	0.654	0.654	False	434187	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_014169055.1	Aquipseudomonas putida_Y	Aquipseudomonas guariconensis	False	0.566	0.6117	0.5274	0.5274	True	111769	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_018141045.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.747	0.8529	0.6642	0.6642	False	231764	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_024749025.1	Aquipseudomonas putida_Y	Aquipseudomonas putida	False	0.669	0.7845	0.5833	0.5833	False	188601	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_025905425.1	Aquipseudomonas putida_Y	Aquipseudomonas putida_AF	False	0.623	0.7167	0.5513	0.5513	True	248737	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_026183455.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.733	0.8612	0.6382	0.6382	False	436297	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_027595085.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.724	0.8505	0.6304	0.6304	False	324605	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_035758525.1	Aquipseudomonas putida_Y	Aquipseudomonas putida_Y	True	0.768	0.9146	0.662	0.662	False	334040	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_040250365.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.745	0.8393	0.6701	0.6701	True	226564	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_045277175.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.755	0.8475	0.6801	0.6801	True	376356	True	True	low_coverage	low_coverage
+mixed	GCA_016845885.1	GCF_051941265.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.763	0.8476	0.6934	0.6934	False	378393	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCA_029953615.1	Aquipseudomonas putida	Aquipseudomonas sp002113165	False	0.727	0.6914	0.7653	0.6914	False	94585	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_000007565.2	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.751	0.7399	0.7625	0.7399	False	218929	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_000019125.1	Aquipseudomonas putida	Aquipseudomonas putida_P	False	0.783	0.7668	0.801	0.7668	False	115927	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_000264665.3	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.756	0.7398	0.7736	0.7398	False	192489	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_000325725.1	Aquipseudomonas putida	Aquipseudomonas asiatica	False	0.728	0.6985	0.7591	0.6985	False	145825	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_000412675.1	Aquipseudomonas putida	Aquipseudomonas putida	True	0.868	0.8532	0.8836	0.8532	True	511981	True	True	inverted	inverted
+mixed	GCA_023221695.1	GCF_000495455.2	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.751	0.7174	0.7875	0.7174	True	368225	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_000498395.2	Aquipseudomonas putida	Aquipseudomonas putida_Q	False	0.82	0.8349	0.8057	0.8057	True	168284	True	True	inverted	inverted
+mixed	GCA_023221695.1	GCF_000691565.1	Aquipseudomonas putida	Aquipseudomonas asiatica	False	0.662	0.6677	0.6563	0.6563	False	144099	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_001636055.1	Aquipseudomonas putida	Aquipseudomonas machongensis	False	0.579	0.5533	0.6071	0.5533	False	134613	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_001767335.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.754	0.7234	0.7871	0.7234	False	370544	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_002025705.1	Aquipseudomonas putida	Aquipseudomonas putida_J	False	0.666	0.654	0.6791	0.654	False	371550	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_002741075.1	Aquipseudomonas putida	Aquipseudomonas putida_T	False	0.582	0.556	0.6111	0.556	False	160014	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_003228315.1	Aquipseudomonas putida	Aquipseudomonas putida_S	False	0.29	0.3003	0.2805	0.2805	False	52955	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_003671955.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.75	0.7291	0.7732	0.7291	False	194218	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_009883635.2	Aquipseudomonas putida	Aquipseudomonas putida_W	False	0.675	0.6666	0.6842	0.6666	False	367293	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_013305625.2	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.754	0.7422	0.7661	0.7422	False	323496	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_014169055.1	Aquipseudomonas putida	Aquipseudomonas guariconensis	False	0.585	0.5438	0.6337	0.5438	True	91211	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_018141045.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.746	0.7279	0.7652	0.7279	False	319468	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_024749025.1	Aquipseudomonas putida	Aquipseudomonas putida	True	0.829	0.8269	0.8314	0.8269	False	202058	True	True	inverted	inverted
+mixed	GCA_023221695.1	GCF_025905425.1	Aquipseudomonas putida	Aquipseudomonas putida_AF	False	0.691	0.6781	0.7035	0.6781	True	80157	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_026183455.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.746	0.7469	0.7455	0.7455	False	365467	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_027595085.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.735	0.7343	0.7352	0.7343	False	212938	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_035758525.1	Aquipseudomonas putida	Aquipseudomonas putida_Y	False	0.691	0.6992	0.6832	0.6832	False	457976	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_040250365.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.754	0.7275	0.7831	0.7275	True	200042	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_045277175.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.762	0.7319	0.7942	0.7319	True	364298	True	True	low_coverage	low_coverage
+mixed	GCA_023221695.1	GCF_051941265.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.764	0.7275	0.8034	0.7275	False	514818	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_000007565.2	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.74	0.7668	0.7141	0.7141	False	139973	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_000019125.1	Aquipseudomonas sp002113165	Aquipseudomonas putida_P	False	0.754	0.7759	0.7327	0.7327	False	0	False	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_000264665.3	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.747	0.7687	0.7271	0.7271	False	158412	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_000325725.1	Aquipseudomonas sp002113165	Aquipseudomonas asiatica	False	0.82	0.8282	0.8126	0.8126	False	91571	True	True	inverted	inverted
+mixed	GCA_029953615.1	GCF_000412675.1	Aquipseudomonas sp002113165	Aquipseudomonas putida	False	0.746	0.7718	0.7213	0.7213	True	437717	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_000495455.2	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.759	0.7623	0.756	0.756	True	254128	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_000498395.2	Aquipseudomonas sp002113165	Aquipseudomonas putida_Q	False	0.714	0.7675	0.668	0.668	True	96938	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_000691565.1	Aquipseudomonas sp002113165	Aquipseudomonas asiatica	False	0.739	0.7818	0.7009	0.7009	False	93025	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_001636055.1	Aquipseudomonas sp002113165	Aquipseudomonas machongensis	False	0.603	0.6064	0.6003	0.6003	False	124320	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_001767335.1	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.763	0.7691	0.7566	0.7566	False	195344	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_002025705.1	Aquipseudomonas sp002113165	Aquipseudomonas putida_J	False	0.674	0.6958	0.6527	0.6527	False	299115	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_002741075.1	Aquipseudomonas sp002113165	Aquipseudomonas putida_T	False	0.607	0.6089	0.6046	0.6046	False	233109	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_003228315.1	Aquipseudomonas sp002113165	Aquipseudomonas putida_S	False	0.313	0.3424	0.2889	0.2889	False	86161	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_003671955.1	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.746	0.7616	0.7302	0.7302	False	156720	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_009883635.2	Aquipseudomonas sp002113165	Aquipseudomonas putida_W	False	0.685	0.7111	0.6601	0.6601	False	340488	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_013305625.2	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.726	0.7516	0.7019	0.7019	False	175021	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_014169055.1	Aquipseudomonas sp002113165	Aquipseudomonas guariconensis	False	0.628	0.6117	0.6449	0.6117	True	118428	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_018141045.1	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.735	0.754	0.7174	0.7174	False	179079	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_024749025.1	Aquipseudomonas sp002113165	Aquipseudomonas putida	False	0.737	0.7745	0.7028	0.7028	False	146214	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_025905425.1	Aquipseudomonas sp002113165	Aquipseudomonas putida_AF	False	0.699	0.7223	0.6768	0.6768	True	149970	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_026183455.1	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.727	0.7652	0.6921	0.6921	False	208021	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_027595085.1	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.714	0.7518	0.6798	0.6798	False	161748	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_035758525.1	Aquipseudomonas sp002113165	Aquipseudomonas putida_Y	False	0.694	0.7393	0.6541	0.6541	False	266953	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_040250365.1	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.754	0.7651	0.7439	0.7439	True	156475	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_045277175.1	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.756	0.7637	0.748	0.748	True	170231	True	True	low_coverage	low_coverage
+mixed	GCA_029953615.1	GCF_051941265.1	Aquipseudomonas sp002113165	Aquipseudomonas alloputida	False	0.764	0.7655	0.7633	0.7633	False	273299	True	True	low_coverage	low_coverage
+mixed	GCF_000007565.2	GCF_000019125.1	Aquipseudomonas alloputida	Aquipseudomonas putida_P	False	0.753	0.7483	0.7581	0.7483	False	193283	True	True	low_coverage	low_coverage
+mixed	GCF_000007565.2	GCF_000264665.3	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.833	0.8268	0.8401	0.8268	False	292414	True	True	inverted	inverted
+mixed	GCF_000007565.2	GCF_000325725.1	Aquipseudomonas alloputida	Aquipseudomonas asiatica	False	0.746	0.7264	0.766	0.7264	False	104027	True	True	low_coverage	low_coverage
+mixed	GCF_000007565.2	GCF_000412675.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.751	0.7488	0.7527	0.7488	True	465087	True	True	low_coverage	low_coverage
+mixed	GCF_000007565.2	GCF_000495455.2	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.837	0.8105	0.8648	0.8105	True	293647	True	True	inverted	inverted
+mixed	GCF_000007565.2	GCF_000498395.2	Aquipseudomonas alloputida	Aquipseudomonas putida_Q	False	0.725	0.7489	0.7019	0.7019	True	195891	True	True	low_coverage	low_coverage
+mixed	GCF_000007565.2	GCF_000691565.1	Aquipseudomonas alloputida	Aquipseudomonas asiatica	False	0.665	0.6792	0.6516	0.6516	False	110878	True	True	low_coverage	low_coverage
+mixed	GCF_000007565.2	GCF_001636055.1	Aquipseudomonas alloputida	Aquipseudomonas machongensis	False	0.567	0.5509	0.585	0.5509	False	100308	True	True	low_coverage	low_coverage
+mixed	GCF_000007565.2	GCF_001767335.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.836	0.8139	0.8603	0.8139	False	286191	True	True	inverted	inverted
+mixed	GCF_000007565.2	GCF_002025705.1	Aquipseudomonas alloputida	Aquipseudomonas putida_J	False	0.652	0.6499	0.6539	0.6499	False	121925	True	True	low_coverage	low_coverage
+mixed	GCF_000007565.2	GCF_002741075.1	Aquipseudomonas alloputida	Aquipseudomonas putida_T	False	0.569	0.5507	0.5877	0.5507	False	240354	True	True	low_coverage	low_coverage
+mixed	GCF_000007565.2	GCF_003228315.1	Aquipseudomonas alloputida	Aquipseudomonas putida_S	False	0.279	0.2938	0.2657	0.2657	False	70223	True	True	low_coverage	low_coverage
+mixed	GCF_000007565.2	GCF_003671955.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.839	0.8264	0.8528	0.8264	False	292814	True	True	inverted	inverted
+mixed	GCF_000007565.2	GCF_009883635.2	Aquipseudomonas alloputida	Aquipseudomonas putida_W	False	0.667	0.6684	0.6655	0.6655	False	215753	True	True	low_coverage	low_coverage
+mixed	GCF_000007565.2	GCF_013305625.2	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.835	0.8331	0.8368	0.8331	False	286214	True	True	inverted	inverted
+mixed	GCF_000007565.2	GCF_014169055.1	Aquipseudomonas alloputida	Aquipseudomonas guariconensis	False	0.581	0.547	0.6189	0.547	False	285949	True	True	low_coverage	low_coverage
+mixed	GCF_000007565.2	GCF_018141045.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.82	0.8103	0.8298	0.8103	False	290996	True	True	inverted	inverted
+mixed	GCF_000007565.2	GCF_024749025.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.735	0.7434	0.7264	0.7264	False	200362	True	True	low_coverage	low_coverage
+mixed	GCF_000007565.2	GCF_025905425.1	Aquipseudomonas alloputida	Aquipseudomonas putida_AF	False	0.658	0.6568	0.6603	0.6568	True	170929	True	True	low_coverage	low_coverage
+mixed	GCF_000007565.2	GCF_026183455.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.823	0.834	0.8119	0.8119	False	264282	True	True	inverted	inverted
+mixed	GCF_000007565.2	GCF_027595085.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.805	0.8158	0.7943	0.7943	False	290897	True	True	inverted	low_coverage
+mixed	GCF_000007565.2	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.758	0.7784	0.7395	0.7395	False	197206	True	True	low_coverage	low_coverage
+mixed	GCF_000007565.2	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.892	0.872	0.912	0.872	False	525880	True	True	inverted	inverted
+mixed	GCF_000007565.2	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.831	0.8091	0.8543	0.8091	True	290817	True	True	inverted	inverted
+mixed	GCF_000007565.2	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.847	0.8168	0.8783	0.8168	False	315580	True	True	inverted	inverted
+mixed	GCF_000019125.1	GCF_000264665.3	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.761	0.7611	0.7618	0.7611	False	200037	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_000325725.1	Aquipseudomonas putida_P	Aquipseudomonas asiatica	False	0.761	0.7469	0.7756	0.7469	False	132885	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_000412675.1	Aquipseudomonas putida_P	Aquipseudomonas putida	False	0.804	0.8075	0.8012	0.8012	True	627258	True	True	inverted	inverted
+mixed	GCF_000019125.1	GCF_000495455.2	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.771	0.7521	0.7909	0.7521	False	311595	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_000498395.2	Aquipseudomonas putida_P	Aquipseudomonas putida_Q	False	0.766	0.7988	0.7366	0.7366	True	112493	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_000691565.1	Aquipseudomonas putida_P	Aquipseudomonas asiatica	False	0.673	0.6934	0.6531	0.6531	False	100055	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_001636055.1	Aquipseudomonas putida_P	Aquipseudomonas machongensis	False	0.593	0.5794	0.6065	0.5794	False	128659	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_001767335.1	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.776	0.7605	0.7923	0.7605	True	610492	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_002025705.1	Aquipseudomonas putida_P	Aquipseudomonas putida_J	False	0.697	0.6996	0.6939	0.6939	False	367859	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_002741075.1	Aquipseudomonas putida_P	Aquipseudomonas putida_T	False	0.597	0.5827	0.6124	0.5827	False	199620	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_003228315.1	Aquipseudomonas putida_P	Aquipseudomonas putida_S	False	0.297	0.315	0.2804	0.2804	False	0	False	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_003671955.1	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.756	0.7505	0.7611	0.7505	False	199822	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_009883635.2	Aquipseudomonas putida_P	Aquipseudomonas putida_W	False	0.691	0.6981	0.6848	0.6848	False	516800	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_013305625.2	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.754	0.758	0.75	0.75	False	308402	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_014169055.1	Aquipseudomonas putida_P	Aquipseudomonas guariconensis	False	0.609	0.5784	0.6435	0.5784	True	123596	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_018141045.1	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.752	0.7493	0.7548	0.7493	False	314073	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_024749025.1	Aquipseudomonas putida_P	Aquipseudomonas putida	False	0.794	0.809	0.7787	0.7787	False	172709	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_025905425.1	Aquipseudomonas putida_P	Aquipseudomonas putida_AF	False	0.718	0.721	0.7147	0.7147	True	81512	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_026183455.1	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.743	0.76	0.7271	0.7271	False	200104	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_027595085.1	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.744	0.7596	0.7285	0.7285	False	208466	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_035758525.1	Aquipseudomonas putida_P	Aquipseudomonas putida_Y	False	0.705	0.7292	0.6829	0.6829	False	267485	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_040250365.1	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.76	0.7484	0.7715	0.7484	True	202946	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_045277175.1	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.768	0.7539	0.7826	0.7539	True	186297	True	True	low_coverage	low_coverage
+mixed	GCF_000019125.1	GCF_051941265.1	Aquipseudomonas putida_P	Aquipseudomonas alloputida	False	0.775	0.754	0.7974	0.754	False	315358	True	True	low_coverage	low_coverage
+mixed	GCF_000264665.3	GCF_000325725.1	Aquipseudomonas alloputida	Aquipseudomonas asiatica	False	0.747	0.7336	0.7604	0.7336	False	261255	True	True	low_coverage	low_coverage
+mixed	GCF_000264665.3	GCF_000412675.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.751	0.7548	0.7465	0.7465	False	244109	True	True	low_coverage	low_coverage
+mixed	GCF_000264665.3	GCF_000495455.2	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.842	0.8229	0.8628	0.8229	True	0	False	True	collinear	collinear
+mixed	GCF_000264665.3	GCF_000498395.2	Aquipseudomonas alloputida	Aquipseudomonas putida_Q	False	0.728	0.7597	0.6992	0.6992	True	253471	True	True	low_coverage	low_coverage
+mixed	GCF_000264665.3	GCF_000691565.1	Aquipseudomonas alloputida	Aquipseudomonas asiatica	False	0.664	0.685	0.6444	0.6444	False	203572	True	True	low_coverage	low_coverage
+mixed	GCF_000264665.3	GCF_001636055.1	Aquipseudomonas alloputida	Aquipseudomonas machongensis	False	0.572	0.5599	0.5855	0.5599	False	71680	True	True	low_coverage	low_coverage
+mixed	GCF_000264665.3	GCF_001767335.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.85	0.8331	0.8667	0.8331	False	0	False	True	collinear	collinear
+mixed	GCF_000264665.3	GCF_002025705.1	Aquipseudomonas alloputida	Aquipseudomonas putida_J	False	0.658	0.6606	0.6552	0.6552	True	260187	True	True	low_coverage	low_coverage
+mixed	GCF_000264665.3	GCF_002741075.1	Aquipseudomonas alloputida	Aquipseudomonas putida_T	False	0.576	0.5626	0.5904	0.5626	True	158313	True	True	low_coverage	low_coverage
+mixed	GCF_000264665.3	GCF_003228315.1	Aquipseudomonas alloputida	Aquipseudomonas putida_S	False	0.278	0.2949	0.2624	0.2624	True	0	False	True	low_coverage	low_coverage
+mixed	GCF_000264665.3	GCF_003671955.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.869	0.8629	0.8754	0.8629	False	127518	True	True	inverted	inverted
+mixed	GCF_000264665.3	GCF_009883635.2	Aquipseudomonas alloputida	Aquipseudomonas putida_W	False	0.669	0.6753	0.6626	0.6626	True	407476	True	True	low_coverage	low_coverage
+mixed	GCF_000264665.3	GCF_013305625.2	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.854	0.8593	0.8488	0.8488	False	120206	True	True	inverted	inverted
+mixed	GCF_000264665.3	GCF_014169055.1	Aquipseudomonas alloputida	Aquipseudomonas guariconensis	False	0.596	0.565	0.6295	0.565	True	111963	True	True	low_coverage	low_coverage
+mixed	GCF_000264665.3	GCF_018141045.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.851	0.8481	0.8549	0.8481	False	120178	True	True	inverted	inverted
+mixed	GCF_000264665.3	GCF_024749025.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.739	0.7539	0.7238	0.7238	False	191767	True	True	low_coverage	low_coverage
+mixed	GCF_000264665.3	GCF_025905425.1	Aquipseudomonas alloputida	Aquipseudomonas putida_AF	False	0.67	0.6734	0.6666	0.6666	True	249294	True	True	low_coverage	low_coverage
+mixed	GCF_000264665.3	GCF_026183455.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.866	0.8862	0.8467	0.8467	False	159375	True	True	inverted	inverted
+mixed	GCF_000264665.3	GCF_027595085.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.83	0.8482	0.8124	0.8124	False	164015	True	True	inverted	inverted
+mixed	GCF_000264665.3	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.773	0.8004	0.748	0.748	False	142541	True	True	low_coverage	low_coverage
+mixed	GCF_000264665.3	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.839	0.8269	0.8507	0.8269	True	154036	True	True	inverted	inverted
+mixed	GCF_000264665.3	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.873	0.8569	0.889	0.8569	True	126918	True	True	inverted	inverted
+mixed	GCF_000264665.3	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.882	0.8578	0.9065	0.8578	False	163178	True	True	inverted	inverted
+mixed	GCF_000325725.1	GCF_000412675.1	Aquipseudomonas asiatica	Aquipseudomonas putida	False	0.745	0.763	0.7276	0.7276	True	495408	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_000495455.2	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.756	0.7514	0.7607	0.7514	True	260806	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_000498395.2	Aquipseudomonas asiatica	Aquipseudomonas putida_Q	False	0.717	0.7622	0.6767	0.6767	True	123313	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_000691565.1	Aquipseudomonas asiatica	Aquipseudomonas asiatica	True	0.785	0.8237	0.7493	0.7493	False	0	False	False	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_001636055.1	Aquipseudomonas asiatica	Aquipseudomonas machongensis	False	0.595	0.5927	0.5983	0.5927	False	119930	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_001767335.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.76	0.7582	0.761	0.7582	False	171023	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_002025705.1	Aquipseudomonas asiatica	Aquipseudomonas putida_J	False	0.687	0.7027	0.6714	0.6714	False	323304	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_002741075.1	Aquipseudomonas asiatica	Aquipseudomonas putida_T	False	0.626	0.6229	0.6301	0.6229	False	244462	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_003228315.1	Aquipseudomonas asiatica	Aquipseudomonas putida_S	False	0.308	0.3332	0.2863	0.2863	False	69281	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_003671955.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.741	0.7494	0.732	0.732	False	172894	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_009883635.2	Aquipseudomonas asiatica	Aquipseudomonas putida_W	False	0.693	0.7129	0.6745	0.6745	False	266185	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_013305625.2	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.738	0.7564	0.7203	0.7203	False	261228	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_014169055.1	Aquipseudomonas asiatica	Aquipseudomonas guariconensis	False	0.632	0.6103	0.6549	0.6103	True	112380	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_018141045.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.734	0.7455	0.723	0.723	False	135082	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_024749025.1	Aquipseudomonas asiatica	Aquipseudomonas putida	False	0.732	0.7617	0.704	0.704	False	0	False	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_025905425.1	Aquipseudomonas asiatica	Aquipseudomonas putida_AF	False	0.688	0.7042	0.6727	0.6727	True	130606	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_026183455.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.723	0.754	0.6943	0.6943	False	208143	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_027595085.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.731	0.7619	0.7029	0.7029	False	260738	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_035758525.1	Aquipseudomonas asiatica	Aquipseudomonas putida_Y	False	0.702	0.7399	0.6673	0.6673	False	261094	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_040250365.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.757	0.7605	0.754	0.754	True	172883	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_045277175.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.754	0.7537	0.7535	0.7535	True	261204	True	True	low_coverage	low_coverage
+mixed	GCF_000325725.1	GCF_051941265.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.754	0.7475	0.7613	0.7475	False	261137	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_000495455.2	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.766	0.7439	0.7898	0.7439	True	172958	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_000498395.2	Aquipseudomonas putida	Aquipseudomonas putida_Q	False	0.824	0.8539	0.7962	0.7962	False	429330	True	True	inverted	low_coverage
+mixed	GCF_000412675.1	GCF_000691565.1	Aquipseudomonas putida	Aquipseudomonas asiatica	False	0.666	0.6837	0.6495	0.6495	True	282340	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_001636055.1	Aquipseudomonas putida	Aquipseudomonas machongensis	False	0.588	0.5713	0.6049	0.5713	False	132786	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_001767335.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.762	0.7434	0.7819	0.7434	False	136339	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_002025705.1	Aquipseudomonas putida	Aquipseudomonas putida_J	False	0.684	0.684	0.6846	0.684	False	127142	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_002741075.1	Aquipseudomonas putida	Aquipseudomonas putida_T	False	0.591	0.5738	0.6095	0.5738	True	191947	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_003228315.1	Aquipseudomonas putida	Aquipseudomonas putida_S	False	0.295	0.3116	0.2807	0.2807	True	0	False	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_003671955.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.759	0.7493	0.7682	0.7493	False	182664	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_009883635.2	Aquipseudomonas putida	Aquipseudomonas putida_W	False	0.681	0.6839	0.6791	0.6791	False	215554	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_013305625.2	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.756	0.7558	0.7553	0.7553	False	178078	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_014169055.1	Aquipseudomonas putida	Aquipseudomonas guariconensis	False	0.597	0.5635	0.6344	0.5635	True	297933	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_018141045.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.757	0.7513	0.7636	0.7513	False	243580	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_024749025.1	Aquipseudomonas putida	Aquipseudomonas putida	True	0.851	0.8641	0.8386	0.8386	True	653188	True	True	inverted	inverted
+mixed	GCF_000412675.1	GCF_025905425.1	Aquipseudomonas putida	Aquipseudomonas putida_AF	False	0.711	0.7112	0.7116	0.7112	True	479035	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_026183455.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.738	0.7514	0.726	0.726	False	182537	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_027595085.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.749	0.7615	0.7361	0.7361	False	143108	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_035758525.1	Aquipseudomonas putida	Aquipseudomonas putida_Y	False	0.71	0.7302	0.6899	0.6899	False	122047	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_040250365.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.761	0.7462	0.7765	0.7462	True	174779	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_045277175.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.769	0.7515	0.7879	0.7515	True	179994	True	True	low_coverage	low_coverage
+mixed	GCF_000412675.1	GCF_051941265.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.775	0.75	0.8008	0.75	False	177603	True	True	low_coverage	low_coverage
+mixed	GCF_000495455.2	GCF_000498395.2	Aquipseudomonas alloputida	Aquipseudomonas putida_Q	False	0.743	0.7953	0.6976	0.6976	False	254891	True	True	low_coverage	low_coverage
+mixed	GCF_000495455.2	GCF_000691565.1	Aquipseudomonas alloputida	Aquipseudomonas asiatica	False	0.669	0.7074	0.634	0.634	True	145600	True	True	low_coverage	low_coverage
+mixed	GCF_000495455.2	GCF_001636055.1	Aquipseudomonas alloputida	Aquipseudomonas machongensis	False	0.582	0.5824	0.5811	0.5811	True	71670	True	True	low_coverage	low_coverage
+mixed	GCF_000495455.2	GCF_001767335.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.933	0.9372	0.9297	0.9297	True	0	False	False	collinear	collinear
+mixed	GCF_000495455.2	GCF_002025705.1	Aquipseudomonas alloputida	Aquipseudomonas putida_J	False	0.671	0.6901	0.6526	0.6526	False	257618	True	True	low_coverage	low_coverage
+mixed	GCF_000495455.2	GCF_002741075.1	Aquipseudomonas alloputida	Aquipseudomonas putida_T	False	0.583	0.5831	0.5837	0.5831	False	178044	True	True	low_coverage	low_coverage
+mixed	GCF_000495455.2	GCF_003228315.1	Aquipseudomonas alloputida	Aquipseudomonas putida_S	False	0.284	0.3098	0.2625	0.2625	False	0	False	True	low_coverage	low_coverage
+mixed	GCF_000495455.2	GCF_003671955.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.84	0.8552	0.8261	0.8261	True	121951	True	True	inverted	inverted
+mixed	GCF_000495455.2	GCF_009883635.2	Aquipseudomonas alloputida	Aquipseudomonas putida_W	False	0.668	0.6916	0.6463	0.6463	False	266974	True	True	low_coverage	low_coverage
+mixed	GCF_000495455.2	GCF_013305625.2	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.82	0.8454	0.7955	0.7955	True	97928	True	True	inverted	low_coverage
+mixed	GCF_000495455.2	GCF_014169055.1	Aquipseudomonas alloputida	Aquipseudomonas guariconensis	False	0.603	0.5856	0.6213	0.5856	False	122818	True	True	low_coverage	low_coverage
+mixed	GCF_000495455.2	GCF_018141045.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.822	0.8401	0.8053	0.8053	True	94858	True	True	inverted	inverted
+mixed	GCF_000495455.2	GCF_024749025.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.752	0.7875	0.7203	0.7203	True	229163	True	True	low_coverage	low_coverage
+mixed	GCF_000495455.2	GCF_025905425.1	Aquipseudomonas alloputida	Aquipseudomonas putida_AF	False	0.677	0.6975	0.6582	0.6582	False	251226	True	True	low_coverage	low_coverage
+mixed	GCF_000495455.2	GCF_026183455.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.82	0.8603	0.784	0.784	True	121893	True	True	inverted	low_coverage
+mixed	GCF_000495455.2	GCF_027595085.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.814	0.8534	0.7785	0.7785	True	76655	True	True	inverted	low_coverage
+mixed	GCF_000495455.2	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.762	0.8082	0.721	0.721	True	114610	True	True	low_coverage	low_coverage
+mixed	GCF_000495455.2	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.853	0.8619	0.8445	0.8445	False	251544	True	True	inverted	inverted
+mixed	GCF_000495455.2	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.843	0.8475	0.8384	0.8384	False	95602	True	True	inverted	inverted
+mixed	GCF_000495455.2	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.856	0.8533	0.8595	0.8533	True	95430	True	True	inverted	inverted
+mixed	GCF_000498395.2	GCF_000691565.1	Aquipseudomonas putida_Q	Aquipseudomonas asiatica	False	0.64	0.6334	0.6473	0.6334	True	131343	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_001636055.1	Aquipseudomonas putida_Q	Aquipseudomonas machongensis	False	0.565	0.5305	0.604	0.5305	True	132741	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_001767335.1	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.748	0.7042	0.797	0.7042	True	263662	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_002025705.1	Aquipseudomonas putida_Q	Aquipseudomonas putida_J	False	0.659	0.6351	0.6853	0.6351	True	368071	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_002741075.1	Aquipseudomonas putida_Q	Aquipseudomonas putida_T	False	0.563	0.5283	0.6026	0.5283	True	175312	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_003228315.1	Aquipseudomonas putida_Q	Aquipseudomonas putida_S	False	0.288	0.2926	0.2843	0.2843	True	50973	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_003671955.1	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.736	0.7027	0.7725	0.7027	True	190235	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_009883635.2	Aquipseudomonas putida_Q	Aquipseudomonas putida_W	False	0.662	0.6411	0.6847	0.6411	True	510251	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_013305625.2	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.719	0.6952	0.7452	0.6952	True	197649	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_014169055.1	Aquipseudomonas putida_Q	Aquipseudomonas guariconensis	False	0.567	0.5181	0.6271	0.5181	False	122365	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_018141045.1	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.723	0.693	0.7567	0.693	True	184687	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_024749025.1	Aquipseudomonas putida_Q	Aquipseudomonas putida	False	0.859	0.8416	0.8761	0.8416	True	212040	True	True	inverted	inverted
+mixed	GCF_000498395.2	GCF_025905425.1	Aquipseudomonas putida_Q	Aquipseudomonas putida_AF	False	0.682	0.6577	0.7086	0.6577	False	113163	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_026183455.1	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.71	0.6972	0.7235	0.6972	True	233955	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_027595085.1	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.706	0.6924	0.7197	0.6924	True	205763	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_035758525.1	Aquipseudomonas putida_Q	Aquipseudomonas putida_Y	False	0.671	0.666	0.6757	0.666	True	197519	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_040250365.1	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.744	0.7055	0.7865	0.7055	True	499225	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_045277175.1	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.748	0.7063	0.795	0.7063	False	197461	True	True	low_coverage	low_coverage
+mixed	GCF_000498395.2	GCF_051941265.1	Aquipseudomonas putida_Q	Aquipseudomonas alloputida	False	0.749	0.7015	0.8042	0.7015	True	234607	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_001636055.1	Aquipseudomonas asiatica	Aquipseudomonas machongensis	False	0.519	0.4919	0.5487	0.4919	False	119690	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_001767335.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.666	0.6354	0.7006	0.6354	False	132359	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_002025705.1	Aquipseudomonas asiatica	Aquipseudomonas putida_J	False	0.599	0.5838	0.6157	0.5838	False	336086	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_002741075.1	Aquipseudomonas asiatica	Aquipseudomonas putida_T	False	0.537	0.5084	0.5688	0.5084	False	239944	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_003228315.1	Aquipseudomonas asiatica	Aquipseudomonas putida_S	False	0.266	0.2727	0.259	0.259	False	71269	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_003671955.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.661	0.637	0.6862	0.637	False	203485	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_009883635.2	Aquipseudomonas asiatica	Aquipseudomonas putida_W	False	0.605	0.5921	0.6189	0.5921	False	542522	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_013305625.2	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.659	0.6445	0.6738	0.6445	False	202500	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_014169055.1	Aquipseudomonas asiatica	Aquipseudomonas guariconensis	False	0.545	0.5025	0.5958	0.5025	True	105518	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_018141045.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.655	0.6342	0.6772	0.6342	False	129834	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_024749025.1	Aquipseudomonas asiatica	Aquipseudomonas putida	False	0.654	0.6479	0.6604	0.6479	False	0	False	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_025905425.1	Aquipseudomonas asiatica	Aquipseudomonas putida_AF	False	0.613	0.5972	0.6297	0.5972	True	124806	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_026183455.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.645	0.6405	0.6505	0.6405	False	206976	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_027595085.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.648	0.644	0.6526	0.644	False	111393	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_035758525.1	Aquipseudomonas asiatica	Aquipseudomonas putida_Y	False	0.617	0.6195	0.6149	0.6149	False	134677	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_040250365.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.659	0.6315	0.6902	0.6315	True	201345	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_045277175.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.67	0.6401	0.7023	0.6401	True	154691	True	True	low_coverage	low_coverage
+mixed	GCF_000691565.1	GCF_051941265.1	Aquipseudomonas asiatica	Aquipseudomonas alloputida	False	0.667	0.6315	0.7074	0.6315	False	203837	True	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_001767335.1	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.579	0.5807	0.5774	0.5774	False	70843	True	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_002025705.1	Aquipseudomonas machongensis	Aquipseudomonas putida_J	False	0.594	0.6103	0.5778	0.5778	False	182929	True	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_002741075.1	Aquipseudomonas machongensis	Aquipseudomonas putida_T	False	0.57	0.5687	0.5707	0.5687	False	129326	True	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_003228315.1	Aquipseudomonas machongensis	Aquipseudomonas putida_S	False	0.298	0.3247	0.2762	0.2762	True	0	False	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_003671955.1	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.572	0.5814	0.5629	0.5629	False	70809	True	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_009883635.2	Aquipseudomonas machongensis	Aquipseudomonas putida_W	False	0.6	0.6201	0.5818	0.5818	False	127423	True	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_013305625.2	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.567	0.5839	0.5507	0.5507	False	70806	True	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_014169055.1	Aquipseudomonas machongensis	Aquipseudomonas guariconensis	False	0.585	0.568	0.604	0.568	True	110895	True	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_018141045.1	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.569	0.5812	0.558	0.558	False	89848	True	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_024749025.1	Aquipseudomonas machongensis	Aquipseudomonas putida	False	0.581	0.6075	0.5566	0.5566	False	123069	True	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_025905425.1	Aquipseudomonas machongensis	Aquipseudomonas putida_AF	False	0.58	0.5962	0.5639	0.5639	True	133231	True	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_026183455.1	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.557	0.5833	0.5329	0.5329	False	70777	True	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_027595085.1	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.553	0.5795	0.5297	0.5297	False	89465	True	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_035758525.1	Aquipseudomonas machongensis	Aquipseudomonas putida_Y	False	0.533	0.5653	0.5041	0.5041	False	85197	True	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_040250365.1	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.58	0.5855	0.575	0.575	True	71610	True	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_045277175.1	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.578	0.5807	0.5748	0.5748	True	89326	True	True	low_coverage	low_coverage
+mixed	GCF_001636055.1	GCF_051941265.1	Aquipseudomonas machongensis	Aquipseudomonas alloputida	False	0.586	0.584	0.5885	0.584	False	89686	True	True	low_coverage	low_coverage
+mixed	GCF_001767335.1	GCF_002025705.1	Aquipseudomonas alloputida	Aquipseudomonas putida_J	False	0.669	0.6852	0.653	0.653	True	411336	True	True	low_coverage	low_coverage
+mixed	GCF_001767335.1	GCF_002741075.1	Aquipseudomonas alloputida	Aquipseudomonas putida_T	False	0.582	0.5797	0.5849	0.5797	True	189038	True	True	low_coverage	low_coverage
+mixed	GCF_001767335.1	GCF_003228315.1	Aquipseudomonas alloputida	Aquipseudomonas putida_S	False	0.281	0.3044	0.2601	0.2601	True	0	False	True	low_coverage	low_coverage
+mixed	GCF_001767335.1	GCF_003671955.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.847	0.8582	0.8357	0.8357	False	95492	True	True	inverted	inverted
+mixed	GCF_001767335.1	GCF_009883635.2	Aquipseudomonas alloputida	Aquipseudomonas putida_W	False	0.669	0.6895	0.6495	0.6495	True	270738	True	True	low_coverage	low_coverage
+mixed	GCF_001767335.1	GCF_013305625.2	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.823	0.845	0.802	0.802	False	109461	True	True	inverted	inverted
+mixed	GCF_001767335.1	GCF_014169055.1	Aquipseudomonas alloputida	Aquipseudomonas guariconensis	False	0.602	0.5827	0.6231	0.5827	True	120718	True	True	low_coverage	low_coverage
+mixed	GCF_001767335.1	GCF_018141045.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.826	0.8396	0.8123	0.8123	False	102555	True	True	inverted	inverted
+mixed	GCF_001767335.1	GCF_024749025.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.755	0.7865	0.7259	0.7259	False	230750	True	True	low_coverage	low_coverage
+mixed	GCF_001767335.1	GCF_025905425.1	Aquipseudomonas alloputida	Aquipseudomonas putida_AF	False	0.675	0.692	0.6584	0.6584	True	206537	True	True	low_coverage	low_coverage
+mixed	GCF_001767335.1	GCF_026183455.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.827	0.8626	0.7935	0.7935	False	95388	True	True	inverted	low_coverage
+mixed	GCF_001767335.1	GCF_027595085.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.817	0.8521	0.7841	0.7841	False	93667	True	True	inverted	low_coverage
+mixed	GCF_001767335.1	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.758	0.8006	0.7189	0.7189	False	159711	True	True	low_coverage	low_coverage
+mixed	GCF_001767335.1	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.852	0.8574	0.8476	0.8476	True	251279	True	True	inverted	inverted
+mixed	GCF_001767335.1	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.851	0.8518	0.8496	0.8496	True	103335	True	True	inverted	inverted
+mixed	GCF_001767335.1	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.864	0.8574	0.8701	0.8574	False	103163	True	True	inverted	inverted
+mixed	GCF_002025705.1	GCF_002741075.1	Aquipseudomonas putida_J	Aquipseudomonas putida_T	False	0.586	0.5695	0.6035	0.5695	False	290662	True	True	low_coverage	low_coverage
+mixed	GCF_002025705.1	GCF_003228315.1	Aquipseudomonas putida_J	Aquipseudomonas putida_S	False	0.303	0.3201	0.2877	0.2877	True	0	False	True	low_coverage	low_coverage
+mixed	GCF_002025705.1	GCF_003671955.1	Aquipseudomonas putida_J	Aquipseudomonas alloputida	False	0.665	0.6575	0.6717	0.6575	True	298397	True	True	low_coverage	low_coverage
+mixed	GCF_002025705.1	GCF_009883635.2	Aquipseudomonas putida_J	Aquipseudomonas putida_W	False	0.78	0.7838	0.7754	0.7754	False	94085	True	True	low_coverage	low_coverage
+mixed	GCF_002025705.1	GCF_013305625.2	Aquipseudomonas putida_J	Aquipseudomonas alloputida	False	0.65	0.6517	0.6488	0.6488	True	404645	True	True	low_coverage	low_coverage
+mixed	GCF_002025705.1	GCF_014169055.1	Aquipseudomonas putida_J	Aquipseudomonas guariconensis	False	0.598	0.565	0.6343	0.565	False	256136	True	True	low_coverage	low_coverage
+mixed	GCF_002025705.1	GCF_018141045.1	Aquipseudomonas putida_J	Aquipseudomonas alloputida	False	0.658	0.6535	0.6624	0.6535	True	298858	True	True	low_coverage	low_coverage
+mixed	GCF_002025705.1	GCF_024749025.1	Aquipseudomonas putida_J	Aquipseudomonas putida	False	0.675	0.686	0.6637	0.6637	False	372095	True	True	low_coverage	low_coverage
+mixed	GCF_002025705.1	GCF_025905425.1	Aquipseudomonas putida_J	Aquipseudomonas putida_AF	False	0.652	0.6526	0.652	0.652	True	366217	True	True	low_coverage	low_coverage
+mixed	GCF_002025705.1	GCF_026183455.1	Aquipseudomonas putida_J	Aquipseudomonas alloputida	False	0.645	0.6571	0.6331	0.6331	True	298548	True	True	low_coverage	low_coverage
+mixed	GCF_002025705.1	GCF_027595085.1	Aquipseudomonas putida_J	Aquipseudomonas alloputida	False	0.639	0.6507	0.6276	0.6276	True	296902	True	True	low_coverage	low_coverage
+mixed	GCF_002025705.1	GCF_035758525.1	Aquipseudomonas putida_J	Aquipseudomonas putida_Y	False	0.622	0.6418	0.6041	0.6041	True	151206	True	True	low_coverage	low_coverage
+mixed	GCF_002025705.1	GCF_040250365.1	Aquipseudomonas putida_J	Aquipseudomonas alloputida	False	0.669	0.6571	0.6814	0.6571	False	409319	True	True	low_coverage	low_coverage
+mixed	GCF_002025705.1	GCF_045277175.1	Aquipseudomonas putida_J	Aquipseudomonas alloputida	False	0.668	0.653	0.6828	0.653	False	258255	True	True	low_coverage	low_coverage
+mixed	GCF_002025705.1	GCF_051941265.1	Aquipseudomonas putida_J	Aquipseudomonas alloputida	False	0.67	0.65	0.6918	0.65	True	405506	True	True	low_coverage	low_coverage
+mixed	GCF_002741075.1	GCF_003228315.1	Aquipseudomonas putida_T	Aquipseudomonas putida_S	False	0.29	0.3161	0.268	0.268	False	56700	True	True	low_coverage	low_coverage
+mixed	GCF_002741075.1	GCF_003671955.1	Aquipseudomonas putida_T	Aquipseudomonas alloputida	False	0.571	0.5815	0.5606	0.5606	True	140878	True	True	low_coverage	low_coverage
+mixed	GCF_002741075.1	GCF_009883635.2	Aquipseudomonas putida_T	Aquipseudomonas putida_W	False	0.592	0.6131	0.5729	0.5729	False	183214	True	True	low_coverage	low_coverage
+mixed	GCF_002741075.1	GCF_013305625.2	Aquipseudomonas putida_T	Aquipseudomonas alloputida	False	0.572	0.5906	0.5544	0.5544	True	193150	True	True	low_coverage	low_coverage
+mixed	GCF_002741075.1	GCF_014169055.1	Aquipseudomonas putida_T	Aquipseudomonas guariconensis	False	0.84	0.8168	0.8647	0.8168	False	425296	True	True	inverted	inverted
+mixed	GCF_002741075.1	GCF_018141045.1	Aquipseudomonas putida_T	Aquipseudomonas alloputida	False	0.565	0.5775	0.5526	0.5526	True	141203	True	True	low_coverage	low_coverage
+mixed	GCF_002741075.1	GCF_024749025.1	Aquipseudomonas putida_T	Aquipseudomonas putida	False	0.576	0.603	0.5505	0.5505	False	235055	True	True	low_coverage	low_coverage
+mixed	GCF_002741075.1	GCF_025905425.1	Aquipseudomonas putida_T	Aquipseudomonas putida_AF	False	0.572	0.5891	0.5556	0.5556	True	239766	True	True	low_coverage	low_coverage
+mixed	GCF_002741075.1	GCF_026183455.1	Aquipseudomonas putida_T	Aquipseudomonas alloputida	False	0.565	0.5928	0.5391	0.5391	True	143539	True	True	low_coverage	low_coverage
+mixed	GCF_002741075.1	GCF_027595085.1	Aquipseudomonas putida_T	Aquipseudomonas alloputida	False	0.57	0.5977	0.5443	0.5443	True	141580	True	True	low_coverage	low_coverage
+mixed	GCF_002741075.1	GCF_035758525.1	Aquipseudomonas putida_T	Aquipseudomonas putida_Y	False	0.548	0.5821	0.5186	0.5186	True	139779	True	True	low_coverage	low_coverage
+mixed	GCF_002741075.1	GCF_040250365.1	Aquipseudomonas putida_T	Aquipseudomonas alloputida	False	0.572	0.5777	0.566	0.566	False	193936	True	True	low_coverage	low_coverage
+mixed	GCF_002741075.1	GCF_045277175.1	Aquipseudomonas putida_T	Aquipseudomonas alloputida	False	0.579	0.5825	0.5753	0.5753	False	139264	True	True	low_coverage	low_coverage
+mixed	GCF_002741075.1	GCF_051941265.1	Aquipseudomonas putida_T	Aquipseudomonas alloputida	False	0.579	0.5781	0.5803	0.5781	True	193659	True	True	low_coverage	low_coverage
+mixed	GCF_003228315.1	GCF_003671955.1	Aquipseudomonas putida_S	Aquipseudomonas alloputida	False	0.281	0.2636	0.2999	0.2636	True	0	False	True	low_coverage	low_coverage
+mixed	GCF_003228315.1	GCF_009883635.2	Aquipseudomonas putida_S	Aquipseudomonas putida_W	False	0.308	0.294	0.3242	0.294	True	0	False	True	low_coverage	low_coverage
+mixed	GCF_003228315.1	GCF_013305625.2	Aquipseudomonas putida_S	Aquipseudomonas alloputida	False	0.278	0.2641	0.2928	0.2641	True	0	False	True	low_coverage	low_coverage
+mixed	GCF_003228315.1	GCF_014169055.1	Aquipseudomonas putida_S	Aquipseudomonas guariconensis	False	0.297	0.2674	0.3336	0.2674	False	55256	True	True	low_coverage	low_coverage
+mixed	GCF_003228315.1	GCF_018141045.1	Aquipseudomonas putida_S	Aquipseudomonas alloputida	False	0.276	0.26	0.2937	0.26	True	0	False	True	low_coverage	low_coverage
+mixed	GCF_003228315.1	GCF_024749025.1	Aquipseudomonas putida_S	Aquipseudomonas putida	False	0.298	0.2875	0.3097	0.2875	False	0	False	True	low_coverage	low_coverage
+mixed	GCF_003228315.1	GCF_025905425.1	Aquipseudomonas putida_S	Aquipseudomonas putida_AF	False	0.291	0.2764	0.3078	0.2764	True	68776	True	True	low_coverage	low_coverage
+mixed	GCF_003228315.1	GCF_026183455.1	Aquipseudomonas putida_S	Aquipseudomonas alloputida	False	0.273	0.2636	0.2828	0.2636	True	0	False	True	low_coverage	low_coverage
+mixed	GCF_003228315.1	GCF_027595085.1	Aquipseudomonas putida_S	Aquipseudomonas alloputida	False	0.273	0.2636	0.2835	0.2636	True	0	False	True	low_coverage	low_coverage
+mixed	GCF_003228315.1	GCF_035758525.1	Aquipseudomonas putida_S	Aquipseudomonas putida_Y	False	0.262	0.2559	0.2681	0.2559	True	0	False	True	low_coverage	low_coverage
+mixed	GCF_003228315.1	GCF_040250365.1	Aquipseudomonas putida_S	Aquipseudomonas alloputida	False	0.284	0.2647	0.3056	0.2647	False	0	False	True	low_coverage	low_coverage
+mixed	GCF_003228315.1	GCF_045277175.1	Aquipseudomonas putida_S	Aquipseudomonas alloputida	False	0.285	0.2655	0.3088	0.2655	False	0	False	True	low_coverage	low_coverage
+mixed	GCF_003228315.1	GCF_051941265.1	Aquipseudomonas putida_S	Aquipseudomonas alloputida	False	0.284	0.262	0.3104	0.262	True	0	False	True	low_coverage	low_coverage
+mixed	GCF_003671955.1	GCF_009883635.2	Aquipseudomonas alloputida	Aquipseudomonas putida_W	False	0.662	0.6725	0.651	0.651	True	250263	True	True	low_coverage	low_coverage
+mixed	GCF_003671955.1	GCF_013305625.2	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.859	0.87	0.8474	0.8474	False	0	False	False	collinear	collinear
+mixed	GCF_003671955.1	GCF_014169055.1	Aquipseudomonas alloputida	Aquipseudomonas guariconensis	False	0.584	0.5575	0.613	0.5575	True	123390	True	True	low_coverage	low_coverage
+mixed	GCF_003671955.1	GCF_018141045.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.868	0.8715	0.8648	0.8648	False	0	False	False	collinear	collinear
+mixed	GCF_003671955.1	GCF_024749025.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.748	0.7684	0.7278	0.7278	False	192974	True	True	low_coverage	low_coverage
+mixed	GCF_003671955.1	GCF_025905425.1	Aquipseudomonas alloputida	Aquipseudomonas putida_AF	False	0.673	0.6805	0.6653	0.6653	True	164536	True	True	low_coverage	low_coverage
+mixed	GCF_003671955.1	GCF_026183455.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.906	0.9339	0.8803	0.8803	False	0	False	False	collinear	collinear
+mixed	GCF_003671955.1	GCF_027595085.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.845	0.8697	0.8214	0.8214	False	0	False	False	collinear	collinear
+mixed	GCF_003671955.1	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.772	0.8043	0.7415	0.7415	False	162457	True	True	low_coverage	low_coverage
+mixed	GCF_003671955.1	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.848	0.8427	0.8534	0.8427	True	178781	True	True	inverted	inverted
+mixed	GCF_003671955.1	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.901	0.8909	0.9104	0.8909	True	0	False	False	collinear	collinear
+mixed	GCF_003671955.1	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.895	0.8775	0.9139	0.8775	False	0	False	False	collinear	collinear
+mixed	GCF_009883635.2	GCF_013305625.2	Aquipseudomonas putida_W	Aquipseudomonas alloputida	False	0.661	0.659	0.6627	0.659	True	260968	True	True	low_coverage	low_coverage
+mixed	GCF_009883635.2	GCF_014169055.1	Aquipseudomonas putida_W	Aquipseudomonas guariconensis	False	0.603	0.5673	0.6435	0.5673	False	236308	True	True	low_coverage	low_coverage
+mixed	GCF_009883635.2	GCF_018141045.1	Aquipseudomonas putida_W	Aquipseudomonas alloputida	False	0.656	0.6476	0.664	0.6476	True	154166	True	True	low_coverage	low_coverage
+mixed	GCF_009883635.2	GCF_024749025.1	Aquipseudomonas putida_W	Aquipseudomonas putida	False	0.666	0.6733	0.6593	0.6593	False	341134	True	True	low_coverage	low_coverage
+mixed	GCF_009883635.2	GCF_025905425.1	Aquipseudomonas putida_W	Aquipseudomonas putida_AF	False	0.65	0.647	0.6536	0.647	True	431558	True	True	low_coverage	low_coverage
+mixed	GCF_009883635.2	GCF_026183455.1	Aquipseudomonas putida_W	Aquipseudomonas alloputida	False	0.656	0.6653	0.6475	0.6475	True	170239	True	True	low_coverage	low_coverage
+mixed	GCF_009883635.2	GCF_027595085.1	Aquipseudomonas putida_W	Aquipseudomonas alloputida	False	0.644	0.6525	0.6364	0.6364	True	168547	True	True	low_coverage	low_coverage
+mixed	GCF_009883635.2	GCF_035758525.1	Aquipseudomonas putida_W	Aquipseudomonas putida_Y	False	0.626	0.6415	0.6114	0.6114	True	302605	True	True	low_coverage	low_coverage
+mixed	GCF_009883635.2	GCF_040250365.1	Aquipseudomonas putida_W	Aquipseudomonas alloputida	False	0.676	0.6601	0.6923	0.6601	False	264879	True	True	low_coverage	low_coverage
+mixed	GCF_009883635.2	GCF_045277175.1	Aquipseudomonas putida_W	Aquipseudomonas alloputida	False	0.674	0.6559	0.6922	0.6559	False	305233	True	True	low_coverage	low_coverage
+mixed	GCF_009883635.2	GCF_051941265.1	Aquipseudomonas putida_W	Aquipseudomonas alloputida	False	0.672	0.6482	0.6973	0.6482	True	265067	True	True	low_coverage	low_coverage
+mixed	GCF_013305625.2	GCF_014169055.1	Aquipseudomonas alloputida	Aquipseudomonas guariconensis	False	0.582	0.5489	0.6191	0.5489	True	112356	True	True	low_coverage	low_coverage
+mixed	GCF_013305625.2	GCF_018141045.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.894	0.8851	0.9025	0.8851	False	0	False	False	collinear	collinear
+mixed	GCF_013305625.2	GCF_024749025.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.732	0.7428	0.7213	0.7213	False	191886	True	True	low_coverage	low_coverage
+mixed	GCF_013305625.2	GCF_025905425.1	Aquipseudomonas alloputida	Aquipseudomonas putida_AF	False	0.66	0.6593	0.6611	0.6593	True	250159	True	True	low_coverage	low_coverage
+mixed	GCF_013305625.2	GCF_026183455.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.843	0.8575	0.83	0.83	False	0	False	False	collinear	collinear
+mixed	GCF_013305625.2	GCF_027595085.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.885	0.8985	0.8713	0.8713	False	0	False	True	collinear	collinear
+mixed	GCF_013305625.2	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.768	0.7893	0.7472	0.7472	False	161466	True	True	low_coverage	low_coverage
+mixed	GCF_013305625.2	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.821	0.8051	0.8373	0.8051	True	177312	True	True	inverted	inverted
+mixed	GCF_013305625.2	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.875	0.8547	0.8967	0.8547	True	0	False	False	collinear	collinear
+mixed	GCF_013305625.2	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.883	0.854	0.9136	0.854	False	0	False	False	collinear	collinear
+mixed	GCF_014169055.1	GCF_018141045.1	Aquipseudomonas guariconensis	Aquipseudomonas alloputida	False	0.584	0.6163	0.5554	0.5554	True	125453	True	True	low_coverage	low_coverage
+mixed	GCF_014169055.1	GCF_024749025.1	Aquipseudomonas guariconensis	Aquipseudomonas putida	False	0.582	0.6286	0.5416	0.5416	True	124317	True	True	low_coverage	low_coverage
+mixed	GCF_014169055.1	GCF_025905425.1	Aquipseudomonas guariconensis	Aquipseudomonas putida_AF	False	0.588	0.6246	0.5562	0.5562	False	124579	True	True	low_coverage	low_coverage
+mixed	GCF_014169055.1	GCF_026183455.1	Aquipseudomonas guariconensis	Aquipseudomonas alloputida	False	0.578	0.6253	0.5366	0.5366	True	104316	True	True	low_coverage	low_coverage
+mixed	GCF_014169055.1	GCF_027595085.1	Aquipseudomonas guariconensis	Aquipseudomonas alloputida	False	0.583	0.6313	0.5415	0.5415	True	125636	True	True	low_coverage	low_coverage
+mixed	GCF_014169055.1	GCF_035758525.1	Aquipseudomonas guariconensis	Aquipseudomonas putida_Y	False	0.559	0.6124	0.5139	0.5139	True	111922	True	True	low_coverage	low_coverage
+mixed	GCF_014169055.1	GCF_040250365.1	Aquipseudomonas guariconensis	Aquipseudomonas alloputida	False	0.583	0.6066	0.5605	0.5605	False	104948	True	True	low_coverage	low_coverage
+mixed	GCF_014169055.1	GCF_045277175.1	Aquipseudomonas guariconensis	Aquipseudomonas alloputida	False	0.591	0.6128	0.5698	0.5698	False	112130	True	True	low_coverage	low_coverage
+mixed	GCF_014169055.1	GCF_051941265.1	Aquipseudomonas guariconensis	Aquipseudomonas alloputida	False	0.589	0.6055	0.5736	0.5736	True	124925	True	True	low_coverage	low_coverage
+mixed	GCF_018141045.1	GCF_024749025.1	Aquipseudomonas alloputida	Aquipseudomonas putida	False	0.74	0.7573	0.7238	0.7238	False	191191	True	True	low_coverage	low_coverage
+mixed	GCF_018141045.1	GCF_025905425.1	Aquipseudomonas alloputida	Aquipseudomonas putida_AF	False	0.671	0.6753	0.6663	0.6663	True	163657	True	True	low_coverage	low_coverage
+mixed	GCF_018141045.1	GCF_026183455.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.843	0.8653	0.8218	0.8218	False	0	False	True	collinear	collinear
+mixed	GCF_018141045.1	GCF_027595085.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.889	0.9116	0.8671	0.8671	False	0	False	True	collinear	collinear
+mixed	GCF_018141045.1	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.762	0.791	0.7351	0.7351	False	162325	True	True	low_coverage	low_coverage
+mixed	GCF_018141045.1	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.834	0.8255	0.8428	0.8255	True	150549	True	True	inverted	inverted
+mixed	GCF_018141045.1	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.886	0.8733	0.8996	0.8733	True	0	False	False	collinear	collinear
+mixed	GCF_018141045.1	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.894	0.8724	0.9163	0.8724	False	0	False	False	collinear	collinear
+mixed	GCF_024749025.1	GCF_025905425.1	Aquipseudomonas putida	Aquipseudomonas putida_AF	False	0.708	0.6962	0.7192	0.6962	True	111029	True	True	low_coverage	low_coverage
+mixed	GCF_024749025.1	GCF_026183455.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.726	0.7272	0.7239	0.7239	False	234559	True	True	low_coverage	low_coverage
+mixed	GCF_024749025.1	GCF_027595085.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.721	0.7227	0.72	0.72	False	212386	True	True	low_coverage	low_coverage
+mixed	GCF_024749025.1	GCF_035758525.1	Aquipseudomonas putida	Aquipseudomonas putida_Y	False	0.687	0.696	0.6778	0.6778	False	189300	True	True	low_coverage	low_coverage
+mixed	GCF_024749025.1	GCF_040250365.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.755	0.7302	0.7822	0.7302	True	194158	True	True	low_coverage	low_coverage
+mixed	GCF_024749025.1	GCF_045277175.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.761	0.7329	0.7908	0.7329	True	233914	True	True	low_coverage	low_coverage
+mixed	GCF_024749025.1	GCF_051941265.1	Aquipseudomonas putida	Aquipseudomonas alloputida	False	0.761	0.7263	0.7991	0.7263	False	235333	True	True	low_coverage	low_coverage
+mixed	GCF_025905425.1	GCF_026183455.1	Aquipseudomonas putida_AF	Aquipseudomonas alloputida	False	0.666	0.6786	0.6543	0.6543	True	206395	True	True	low_coverage	low_coverage
+mixed	GCF_025905425.1	GCF_027595085.1	Aquipseudomonas putida_AF	Aquipseudomonas alloputida	False	0.654	0.6656	0.6422	0.6422	True	194078	True	True	low_coverage	low_coverage
+mixed	GCF_025905425.1	GCF_035758525.1	Aquipseudomonas putida_AF	Aquipseudomonas putida_Y	False	0.632	0.6511	0.6147	0.6147	True	268677	True	True	low_coverage	low_coverage
+mixed	GCF_025905425.1	GCF_040250365.1	Aquipseudomonas putida_AF	Aquipseudomonas alloputida	False	0.677	0.6641	0.6896	0.6641	False	175127	True	True	low_coverage	low_coverage
+mixed	GCF_025905425.1	GCF_045277175.1	Aquipseudomonas putida_AF	Aquipseudomonas alloputida	False	0.683	0.6677	0.6984	0.6677	False	194617	True	True	low_coverage	low_coverage
+mixed	GCF_025905425.1	GCF_051941265.1	Aquipseudomonas putida_AF	Aquipseudomonas alloputida	False	0.685	0.6644	0.7077	0.6644	True	206173	True	True	low_coverage	low_coverage
+mixed	GCF_026183455.1	GCF_027595085.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.825	0.8247	0.8256	0.8247	False	0	False	False	collinear	collinear
+mixed	GCF_026183455.1	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.762	0.7705	0.7531	0.7531	False	91497	True	True	low_coverage	low_coverage
+mixed	GCF_026183455.1	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.821	0.7921	0.852	0.7921	True	178748	True	True	inverted	low_coverage
+mixed	GCF_026183455.1	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.863	0.8291	0.8993	0.8291	True	0	False	False	collinear	collinear
+mixed	GCF_026183455.1	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.863	0.8221	0.9072	0.8221	False	0	False	False	collinear	collinear
+mixed	GCF_027595085.1	GCF_035758525.1	Aquipseudomonas alloputida	Aquipseudomonas putida_Y	False	0.756	0.7644	0.7473	0.7473	False	161408	True	True	low_coverage	low_coverage
+mixed	GCF_027595085.1	GCF_040250365.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.813	0.7848	0.8432	0.7848	True	177421	True	True	inverted	low_coverage
+mixed	GCF_027595085.1	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.865	0.8316	0.9019	0.8316	True	0	False	False	collinear	collinear
+mixed	GCF_027595085.1	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.872	0.8305	0.917	0.8305	False	0	False	False	collinear	collinear
+mixed	GCF_035758525.1	GCF_040250365.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.76	0.7252	0.798	0.7252	True	99144	True	True	low_coverage	low_coverage
+mixed	GCF_035758525.1	GCF_045277175.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.768	0.7301	0.81	0.7301	True	169465	True	True	low_coverage	low_coverage
+mixed	GCF_035758525.1	GCF_051941265.1	Aquipseudomonas putida_Y	Aquipseudomonas alloputida	False	0.78	0.7353	0.8305	0.7353	False	171482	True	True	low_coverage	low_coverage
+mixed	GCF_040250365.1	GCF_045277175.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.85	0.8455	0.8538	0.8455	False	175495	True	True	inverted	inverted
+mixed	GCF_040250365.1	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.869	0.8577	0.8816	0.8577	True	180899	True	True	inverted	inverted
+mixed	GCF_045277175.1	GCF_051941265.1	Aquipseudomonas alloputida	Aquipseudomonas alloputida	True	0.907	0.8986	0.9161	0.8986	True	0	False	False	collinear	collinear
