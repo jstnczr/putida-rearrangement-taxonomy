@@ -1,0 +1,35 @@
+mixed: re-call at 80% matches step 6 for 100.0% of pairs
+alloputida: re-call at 80% matches step 6 for 100.0% of pairs
+
+Dose-response: groups of 12 from the mixed pool (12 P. alloputida, 18 other-species genomes), 100 draws per step
+   0 other-species genomes: median 0.333, middle 95% 0.333-0.333
+   1 other-species genomes: median 0.417, middle 95% 0.333-0.417
+   2 other-species genomes: median 0.500, middle 95% 0.333-0.500
+   3 other-species genomes: median 0.583, middle 95% 0.417-0.583
+   4 other-species genomes: median 0.583, middle 95% 0.500-0.667
+   5 other-species genomes: median 0.667, middle 95% 0.583-0.750
+   6 other-species genomes: median 0.750, middle 95% 0.583-0.833
+   7 other-species genomes: median 0.833, middle 95% 0.667-0.917
+   8 other-species genomes: median 0.833, middle 95% 0.750-0.917
+   9 other-species genomes: median 0.917, middle 95% 0.833-1.000
+  10 other-species genomes: median 0.917, middle 95% 0.833-1.000
+  11 other-species genomes: median 1.000, middle 95% 0.917-1.000
+  12 other-species genomes: median 1.000, middle 95% 0.917-1.000
+
+Coverage cutoff sweep (subsets of 20; full-pool score in brackets):
+  mixed      60%: median 0.700, middle 95% 0.550-0.800 [0.633]; pairs under cutoff 23.2%
+  mixed      65%: median 0.700, middle 95% 0.550-0.800 [0.633]; pairs under cutoff 29.7%
+  mixed      70%: median 0.700, middle 95% 0.574-0.800 [0.633]; pairs under cutoff 50.6%
+  mixed      75%: median 0.700, middle 95% 0.600-0.800 [0.667]; pairs under cutoff 67.1%
+  mixed      80%: median 0.750, middle 95% 0.624-0.850 [0.700]; pairs under cutoff 82.8%
+  mixed      85%: median 0.750, middle 95% 0.650-0.900 [0.700]; pairs under cutoff 91.7%
+  mixed      90%: median 0.775, middle 95% 0.650-0.900 [0.733]; pairs under cutoff 99.1%
+  mixed      95%: median 0.800, middle 95% 0.650-0.900 [0.733]; pairs under cutoff 100.0%
+  alloputida 60%: median 0.250, middle 95% 0.200-0.300 [0.200]; pairs under cutoff 0.0%
+  alloputida 65%: median 0.250, middle 95% 0.200-0.300 [0.200]; pairs under cutoff 0.0%
+  alloputida 70%: median 0.250, middle 95% 0.200-0.300 [0.200]; pairs under cutoff 0.0%
+  alloputida 75%: median 0.250, middle 95% 0.200-0.300 [0.200]; pairs under cutoff 0.0%
+  alloputida 80%: median 0.250, middle 95% 0.200-0.300 [0.200]; pairs under cutoff 0.7%
+  alloputida 85%: median 0.300, middle 95% 0.200-0.300 [0.200]; pairs under cutoff 62.1%
+  alloputida 90%: median 0.300, middle 95% 0.200-0.350 [0.200]; pairs under cutoff 92.4%
+  alloputida 95%: median 0.300, middle 95% 0.200-0.350 [0.200]; pairs under cutoff 98.4%

@@ -50,7 +50,32 @@ p2 <- ggplot(sc, aes(pool, score, fill = pool)) +
   coord_cartesian(clip = "off") +
   labs(x = NULL, y = "Genoforms per genome") +
   theme(plot.margin = margin(6, 120, 6, 6))
-save(p2, "fig4_scores", w = 6, h = 4)
+
+# Figure 4b (poster Figure 5b): the same scores at every coverage cutoff (step 12)
+sweep_file <- file.path(res, "cutoff_sweep.csv")
+if (file.exists(sweep_file)) {
+  sw <- read_csv(sweep_file, show_col_types = FALSE) |>
+    group_by(pool, cutoff) |>
+    summarise(med = median(score), lo = quantile(score, 0.025), hi = quantile(score, 0.975),
+              .groups = "drop") |>
+    mutate(pool = factor(pool, c("mixed", "alloputida")))
+  p2b <- ggplot(sw, aes(cutoff, med, colour = pool, fill = pool)) +
+    geom_vline(xintercept = 0.8, linetype = "dashed", colour = "grey55", linewidth = 0.4) +
+    annotate("text", x = 0.8, y = 0.98, label = "survey cutoff", hjust = -0.08, size = 2.7,
+             colour = "grey30") +
+    geom_ribbon(aes(ymin = lo, ymax = hi), alpha = 0.2, colour = NA) +
+    geom_line(linewidth = 0.7) + geom_point(size = 1.6) +
+    scale_colour_manual(values = c(mixed = CORAL, alloputida = TEAL), labels = set_labels) +
+    scale_fill_manual(values = c(mixed = CORAL, alloputida = TEAL), labels = set_labels) +
+    scale_x_continuous(labels = scales::percent, breaks = seq(0.6, 0.95, 0.05)) +
+    scale_y_continuous(limits = c(0, 1), expand = expansion(mult = c(0, 0.02))) +
+    labs(x = "Alignment coverage needed to compare a pair", y = "Genoforms per genome", tag = "b") +
+    theme(legend.position = "bottom", legend.text.align = 0)
+  save_grid(list(p2 + labs(tag = "a"), p2b), list(c(1, 1, 1), c(1, 2, 2)), nrow = 1, ncol = 2,
+            name = "fig4_scores", w = 11.5, h = 4)
+} else {
+  save(p2, "fig4_scores", w = 6, h = 4)
+}
 
 # Figure S1: does mixing in more species raise the score?
 summ <- readLines(file.path(res, "summary.txt"))
@@ -75,7 +100,10 @@ a <- po |> group_by(pool, verdict) |> summarise(n = sum(n), .groups = "drop") |>
   mutate(x = pool, panel = "a   All pairs")
 b <- po |> filter(pool == "mixed") |>
   mutate(x = ifelse(between, "between", "within"), panel = "b   Mixed set only")
-four <- bind_rows(a, select(b, pool, verdict, n, x, panel)) |>
+# (c) only the pairs that could be compared: is the inversion rate different?
+cc <- po |> filter(verdict != "low_coverage") |> group_by(pool, verdict) |>
+  summarise(n = sum(n), .groups = "drop") |> mutate(x = pool, panel = "c   Comparable pairs only")
+four <- bind_rows(a, select(b, pool, verdict, n, x, panel), cc) |>
   group_by(panel, x) |> mutate(share = n / sum(n), total = sum(n)) |> ungroup() |>
   mutate(verdict = factor(verdict_lab[verdict], rev(verdict_lab)),
          x = factor(x, c("mixed", "alloputida", "within", "between")))
@@ -83,6 +111,9 @@ p4 <- ggplot(four, aes(x, share, fill = verdict)) +
   geom_col(width = 0.65, colour = INK, linewidth = 0.3) +
   geom_text(data = distinct(four, panel, x, total), aes(x, 1.05, label = paste0("n = ", total)),
             inherit.aes = FALSE, size = 3) +
+  geom_text(data = filter(four, grepl("^c", panel), verdict == verdict_lab[["inverted"]]),
+            aes(x, 1 - share / 2, label = scales::percent(share, accuracy = 1)),
+            inherit.aes = FALSE, size = 3, colour = "white", fontface = "bold") +
   facet_grid(~panel, scales = "free_x", space = "free_x") +
   scale_fill_manual(values = c("Collinear" = GREY, "Inversion over 50 kb" = PURPLE,
                                "Under 80% aligned" = CORAL),
@@ -94,7 +125,7 @@ p4 <- ggplot(four, aes(x, share, fill = verdict)) +
                      expand = expansion(mult = c(0, 0))) +
   labs(x = NULL, y = "Share of genome pairs") +
   theme(legend.position = "right", panel.spacing = unit(1.2, "cm"))
-save(p4, "fig6_pair_outcomes", w = 7, h = 3.6)
+save(p4, "fig6_pair_outcomes", w = 9.5, h = 3.6)
 
 # Figure 3a: how the two genome lists overlap. Counts come from the CSVs, not hardcoded.
 circle_xy <- function(cx, cy, r, n = 240) {
