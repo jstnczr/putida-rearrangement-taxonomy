@@ -86,10 +86,12 @@ def genoforms(genomes, look, verdict_col="verdict"):
                        key=lambda ab: (ident(*ab), ab))
             if not look[frozenset(best)].inv10:
                 loc.add(j)
-    labels = {}
-    for i, c in enumerate(clusters):
+    labels, k = {}, 0
+    for i, c in enumerate(clusters):            # letters run on past LOC, as in their rleid step
+        lab = "LOC" if i in loc else LETTERS[k]
+        k += i not in loc
         for g in c:
-            labels[g] = "LOC" if i in loc else LETTERS[i]
+            labels[g] = lab
     return len(clusters) - len(loc), len(clusters), labels
 
 
