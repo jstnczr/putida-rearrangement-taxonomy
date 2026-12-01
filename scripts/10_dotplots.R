@@ -41,26 +41,23 @@ read_coords <- function(r) {
 }
 
 panels <- list(
-  list(r = pick_a, title = "a   Collinear: same genoform"),
-  list(r = pick_b, title = "b   Inversion over 50 kb"),
+  list(r = pick_a, title = "a   Collinear"),
+  list(r = pick_b, title = "b   Inversion"),
   list(r = pick_c, title = "c   Different species")
 )
 segs <- bind_rows(lapply(panels, function(p) {
   if (nrow(p$r) == 0) return(NULL)
   co <- read_coords(p$r); if (is.null(co)) return(NULL)
-  mutate(co, panel = p$title, cov = p$r$cov)
+  mutate(co, panel = sprintf("%s\n      %.0f%% aligned", p$title, 100 * p$r$cov))
 }))
-segs$panel <- factor(segs$panel, sapply(panels, `[[`, "title"))
-covs <- segs |> distinct(panel, cov) |>
-  mutate(lab = sprintf("aligned: %.0f%%", 100 * cov))
+segs$panel <- factor(segs$panel, unique(segs$panel))
 
 p7 <- ggplot(segs) +
   geom_segment(aes(x = rs / 1e6, xend = re / 1e6, y = qs / 1e6, yend = qe / 1e6, colour = strand),
                linewidth = 0.8, lineend = "round") +
-  geom_text(data = covs, aes(x = -Inf, y = Inf, label = lab), hjust = -0.1, vjust = 1.6, size = 3) +
   facet_wrap(~panel, nrow = 1, scales = "free") +
-  scale_colour_manual(values = c("+" = "grey25", "-" = PURPLE),
-                      labels = c("+" = "Same orientation", "-" = "Reversed")) +
+  scale_colour_manual(values = c("+" = "grey25", "-" = PURPLE), breaks = c("+", "-"),
+                      labels = c("Same orientation", "Reversed")) +
   labs(x = "Genome 1 position (Mb)", y = "Genome 2 position (Mb)") +
   theme(aspect.ratio = 1, legend.position = "bottom", panel.spacing = unit(0.6, "cm"))
 save(p7, "fig7_dotplots", w = 8, h = 3.6)

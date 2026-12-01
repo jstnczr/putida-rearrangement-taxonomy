@@ -11,7 +11,7 @@ python scripts/04_controls.py
 bash   scripts/05_align.sh          # slowest step (about 20 min on 8 cores). Safe to stop and rerun.
 python scripts/06_call_pairs.py     # stops here if any control fails
 python scripts/07_score.py
-Rscript scripts/08_figures.R        # figures 1 to 5
-Rscript scripts/09_genoform_figure.R # figure 6
+Rscript scripts/08_figures.R        # figures 3, 4, 6, S1
+Rscript scripts/09_genoform_figure.R # figure 5
 Rscript scripts/10_dotplots.R       # figure 7, reads alignments in $WORK/coords
-Rscript scripts/11_qc_figure.R      # figure 8
+Rscript scripts/11_qc_figure.R      # figure S2

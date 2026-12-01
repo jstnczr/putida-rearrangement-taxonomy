@@ -1,4 +1,4 @@
-# Figure 6: every genome in each pool, grouped by the genoform it was clustered into (step 7).
+# Figure 5: every genome in each pool, grouped by the genoform it was clustered into (step 7).
 .args <- commandArgs(trailingOnly = FALSE)
 source(file.path(dirname(normalizePath(sub("--file=", "", .args[grep("--file=", .args)]))), "theme_pub.R"))
 
@@ -36,6 +36,6 @@ p6 <- ggplot(d, aes(x, y, fill = kind)) +
   labs(x = "Genoform, largest to smallest", y = "Genomes") +
   theme(legend.position = "bottom", panel.spacing = unit(0.8, "cm"), strip.clip = "off",
         axis.text.x = element_text(size = 7))
-save(p6, "fig6_genoform_groups", w = 7.5, h = 3.4)
+save(p6, "fig5_genoform_groups", w = 7.5, h = 3.4)
 
-cat("Figure 6 written to", figs, "\n")
+cat("Figure 5 written to", figs, "\n")

@@ -1,4 +1,4 @@
-# Figure 8: data quality checks on the inputs to the analysis.
+# Figure S2: data quality checks on the inputs to the analysis.
 #   a  chromosome size of every downloaded genome, with the 4 to 8 Mb filter used in step 3
 #   b  genomes left after each step, per set
 #   c  alignment coverage of every pair, with the 80% threshold used in step 6
@@ -63,5 +63,5 @@ pc <- ggplot(pairs, aes(cov, fill = pairing)) +
   theme(legend.position = "bottom")
 
 save_grid(list(pa, pb, pc), list(c(1, 1, 1), c(1, 2, 2), c(2, 1, 2)),
-          nrow = 2, ncol = 2, name = "fig8_data_quality", w = 9, h = 6.5, heights = c(1, 1.15))
-cat("Figure 8 written to", figs, "\n")
+          nrow = 2, ncol = 2, name = "figS2_data_quality", w = 9, h = 6.5, heights = c(1, 1.15))
+cat("Figure S2 written to", figs, "\n")

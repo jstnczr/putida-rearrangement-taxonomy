@@ -1,4 +1,5 @@
-# Step 8: figures 1 to 5, made only from the tables in data/lists/ and results/.
+# Step 8: figures 3, 4, 6 and S1, made only from the tables in data/lists/ and results/.
+# Figure numbers follow the poster order; figures 1 and 2 are BioRender schematics.
 .args <- commandArgs(trailingOnly = FALSE)
 source(file.path(dirname(normalizePath(sub("--file=", "", .args[grep("--file=", .args)]))), "theme_pub.R"))
 
@@ -11,7 +12,7 @@ bench <- tibble(
 )
 set_labels <- c(mixed = expression("Mixed NCBI set"), alloputida = expression(italic("P. alloputida")))
 
-# Fig 1: what NCBI calls the genomes GTDB assigns to P. alloputida
+# Figure 3b: what NCBI calls the genomes GTDB assigns to P. alloputida
 gtdb <- read_csv(file.path(lists, "alloputida_gtdb.csv"), show_col_types = FALSE) |>
   filter(`Assembly Level` == "Complete Genome") |>
   mutate(ncbi = sub(".*s__", "", `NCBI Taxonomy`),
@@ -26,13 +27,12 @@ p1 <- ggplot(gtdb, aes(n, ncbi, fill = kind)) +
   scale_fill_manual(values = c("Correct label" = TEAL, "Other species label" = CORAL,
                                "No label" = GREY)) +
   scale_x_continuous(expand = expansion(mult = c(0, 0.12))) +
-  labs(x = "Complete genomes", y = "NCBI species label") +
+  labs(x = "Complete genomes", y = "NCBI species label", tag = "b") +
   scale_y_discrete(labels = function(x) parse(text = ifelse(x == "No species given",
                    "'No species given'", paste0("italic('", x, "')")))) +
   theme(legend.position = c(0.75, 0.25))
-save(p1, "fig1_label_mismatch", w = 6, h = 3.4)
 
-# Fig 2: main result, genoforms per genome in 100 random subsets of 20
+# Figure 4: main result, genoforms per genome in 100 random subsets of 20
 sc <- read_csv(file.path(res, "subsample_scores.csv"), show_col_types = FALSE) |>
   mutate(pool = factor(pool, c("mixed", "alloputida")))
 p2 <- ggplot(sc, aes(pool, score, fill = pool)) +
@@ -50,9 +50,9 @@ p2 <- ggplot(sc, aes(pool, score, fill = pool)) +
   coord_cartesian(clip = "off") +
   labs(x = NULL, y = "Genoforms per genome") +
   theme(plot.margin = margin(6, 120, 6, 6))
-save(p2, "fig2_main_result", w = 6, h = 4)
+save(p2, "fig4_scores", w = 6, h = 4)
 
-# Fig 3: does mixing in more species raise the score?
+# Figure S1: does mixing in more species raise the score?
 summ <- readLines(file.path(res, "summary.txt"))
 rho <- sub(".*= ([-0-9.]+).*", "\\1", grep("Spearman rho", summ, value = TRUE))
 p3 <- sc |> filter(pool == "mixed") |>
@@ -64,9 +64,9 @@ if (length(rho) == 1) {
   p3 <- p3 + annotate("text", x = -Inf, y = Inf, hjust = -0.1, vjust = 1.5, size = 3.3,
                       label = paste0("Spearman rho = ", rho))
 }
-save(p3, "fig3_species_vs_score", w = 4.5, h = 3.5)
+save(p3, "figS1_species_vs_score", w = 4.5, h = 3.5)
 
-# Fig 4: outcome of every pairwise comparison
+# Figure 6: outcome of every pairwise comparison
 # (a) both genome sets  (b) mixed set, pairs within vs between species
 po <- read_csv(file.path(res, "pair_outcomes.csv"), show_col_types = FALSE)
 verdict_lab <- c(collinear = "Collinear", inverted = "Inversion over 50 kb",
@@ -86,7 +86,7 @@ p4 <- ggplot(four, aes(x, share, fill = verdict)) +
   facet_grid(~panel, scales = "free_x", space = "free_x") +
   scale_fill_manual(values = c("Collinear" = GREY, "Inversion over 50 kb" = PURPLE,
                                "Under 80% aligned" = CORAL),
-                    breaks = verdict_lab) +
+                    breaks = unname(verdict_lab)) +
   scale_x_discrete(breaks = c("mixed", "alloputida", "within", "between"),
                    labels = expression("Mixed NCBI set", italic("P. alloputida"),
                                        "Within species", "Between species")) +
@@ -94,9 +94,9 @@ p4 <- ggplot(four, aes(x, share, fill = verdict)) +
                      expand = expansion(mult = c(0, 0))) +
   labs(x = NULL, y = "Share of genome pairs") +
   theme(legend.position = "right", panel.spacing = unit(1.2, "cm"))
-save(p4, "fig4_pair_outcomes", w = 7, h = 3.6)
+save(p4, "fig6_pair_outcomes", w = 7, h = 3.6)
 
-# Fig 5: how the two genome lists overlap. Counts come from the CSVs, not hardcoded.
+# Figure 3a: how the two genome lists overlap. Counts come from the CSVs, not hardcoded.
 circle_xy <- function(cx, cy, r, n = 240) {
   ang <- seq(0, 2 * pi, length.out = n)
   data.frame(x = cx + r * cos(ang), y = cy + r * sin(ang))
@@ -134,7 +134,10 @@ p5 <- ggplot() +
   geom_text(data = notes, aes(x, y, label = lab), size = 2.9, lineheight = 1.05, vjust = 1) +
   geom_text(data = heads, aes(x, y, label = lab), size = 3.2, lineheight = 1.1) +
   scale_fill_manual(values = c("NCBI label" = CORAL, "GTDB species" = TEAL)) +
-  coord_equal(clip = "off") + theme_void() + theme(legend.position = "none")
-save(p5, "fig5_label_overlap", w = 6.5, h = 4)
+  coord_equal(clip = "off") + labs(tag = "a") + theme_void() +
+  theme(legend.position = "none", plot.tag = element_text(face = "bold", size = 12),
+        plot.margin = margin(10, 10, 6, 10))
+save_grid(list(p5, p1), list(c(1, 1, 1), c(1, 2, 2)), nrow = 1, ncol = 2,
+          name = "fig3_label_overlap", w = 12, h = 4.2)
 
-cat("Figures 1 to 5 written to", figs, "\n")
+cat("Figures 3, 4, 6 and S1 written to", figs, "\n")

@@ -1,0 +1,5 @@
+a: GCA_049486195.1 (Aquipseudomonas alloputida) vs GCA_049486205.1 (Aquipseudomonas alloputida), coverage 0.999, longest inverted block 0 bp, verdict collinear
+b: GCA_049486205.1 (Aquipseudomonas alloputida) vs GCF_900636645.1 (Aquipseudomonas alloputida), coverage 0.994, longest inverted block 1434818 bp, verdict inverted
+c: GCF_000019125.1 (Aquipseudomonas putida_P) vs GCF_000691565.1 (Aquipseudomonas asiatica), coverage 0.673, longest inverted block 100055 bp, verdict low_coverage
+
+Between-species low-coverage pairs showing an inverted block over 10 kb (the reason LOC rarely fires): 100% of 358
