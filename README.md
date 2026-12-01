@@ -52,7 +52,11 @@ Alignment takes about 20 min on 8 cores. Finished pairs are skipped on a rerun; 
 | `05_align.sh` | Align every pair with MUMmer (survey settings) |
 | `06_call_pairs.py` | Collinear, inverted or low coverage per pair; check controls |
 | `07_score.py` | Cluster into genoforms; score pools and 100 subsets of 20; species checks |
-| `08_figures.R` | Figures |
+| `08_figures.R` | Figures 1 to 5: label mismatch, scores, species count, pair outcomes, list overlap |
+| `09_genoform_figure.R` | Figure 6: genomes grouped by genoform |
+| `10_dotplots.R` | Figure 7: dot plots from the alignments (example pairs picked by fixed rules) |
+| `11_qc_figure.R` | Figure 8: data quality (chromosome sizes, genomes kept per step, alignment coverage) |
+| `theme_pub.R` | Shared figure style and colour key, used by steps 8 to 11 |
 
 Random seed: 469. Data accessed from GTDB (R11-RS232) and NCBI in November 2026.
 
