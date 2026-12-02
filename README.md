@@ -43,22 +43,49 @@ Alignment takes about 20 min on 8 cores. Finished pairs are skipped on a rerun; 
 
 ## Steps
 
-| Script | Does |
-| --- | --- |
-| `01_lists.py` | Combine GTDB exports into candidate lists |
-| `02_download.sh` | Download genomes from NCBI, keep the chromosome |
-| `03_dedup_pools.py` | Remove near-identical genomes (Mash), draw two pools of 30 |
-| `04_controls.py` | Build test genomes with known answers from KT2440 |
-| `05_align.sh` | Align every pair with MUMmer (survey settings) |
-| `06_call_pairs.py` | Collinear, inverted or low coverage per pair; check controls |
-| `07_score.py` | Cluster into genoforms; score pools and 100 subsets of 20; species checks |
-| `08_figures.R` | Figure 3 (list overlap, NCBI labels), 4 (scores), 6 (pair outcomes), S1 (species count) |
-| `09_genoform_figure.R` | Figure 5: genomes grouped by genoform |
-| `10_dotplots.R` | Figure 7: dot plots from the alignments (example pairs picked by fixed rules) |
-| `11_qc_figure.R` | Figure S2: data quality (chromosome sizes, genomes kept per step, alignment coverage) |
-| `theme_pub.R` | Shared figure style and colour key, used by steps 8 to 11 |
+| Script | Does | Poster figure |
+| --- | --- | --- |
+| `01_lists.py` | Combine GTDB exports into candidate lists | |
+| `02_download.sh` | Download genomes from NCBI, keep the chromosome | |
+| `03_dedup_pools.py` | Remove near-identical genomes (Mash), draw two pools of 30 | |
+| `04_controls.py` | Build test genomes with known answers from KT2440 | |
+| `05_align.sh` | Align every pair with MUMmer (survey settings) | |
+| `06_call_pairs.py` | Collinear, inverted or low coverage per pair; check controls | |
+| `07_score.py` | Cluster into genoforms; score pools and 100 subsets of 20; species checks | |
+| `12_extra_analyses.py` | Dose-response (swap other species in) and coverage cutoff sweep (60 to 95%) | |
+| `08_figures.R` | Label overlap, scores, pair outcomes, species count vs score | Fig. 1, 2, 4; extra |
+| `09_genoform_figure.R` | Genomes grouped by genoform | Fig. 3 |
+| `10_dotplots.R` | Dot plots from the alignments (example pairs picked by fixed rules) | Fig. 5 |
+| `11_qc_figure.R` | Data quality (chromosome sizes, genomes kept per step, alignment coverage) | Fig. S2 |
+| `13_extra_figures.R` | Controls and dose-response | Table 1, Fig. S1 |
+| `14_full_sets.sh` | Optional rerun on all genomes instead of pools of 30 (not part of `run_all.sh`) | |
+| `theme_pub.R` | Shared figure style and colour key | |
 
-Figure numbers match the poster. Figures 1 (inversion schematic) and 2 (workflow) were drawn in BioRender.
+## Figures
+
+File names come from an earlier numbering; the table gives the poster number for each.
+
+| Poster | Shows | File |
+| --- | --- | --- |
+| Fig. 1 | GTDB species behind the NCBI *P. putida* label | [`fig3_label_overlap.png`](figures/fig3_label_overlap.png) |
+| Fig. 2 | Scores of the mixed and *P. alloputida* sets; scores across coverage cutoffs | [`fig4_scores.png`](figures/fig4_scores.png) |
+| Table 1 | KT2440 controls | [`fig_controls.png`](figures/fig_controls.png) |
+| Fig. 3 | One pool of 30 per set, grouped by genoform | [`fig5_genoform_groups.png`](figures/fig5_genoform_groups.png) |
+| Fig. 4 | Pair outcomes, within vs between species | [`fig6_pair_outcomes.png`](figures/fig6_pair_outcomes.png) |
+| Fig. 5 | Example dot plots: collinear, inversion, different species | [`fig7_dotplots.png`](figures/fig7_dotplots.png) |
+| Fig. S1 | Dose-response: score as other-species genomes are swapped in | [`fig_dose_response.png`](figures/fig_dose_response.png) |
+| Fig. S2 | Data quality | [`figS2_data_quality.png`](figures/figS2_data_quality.png) |
+| Extra | Number of species vs score across subsets (Spearman, descriptive) | [`figS1_species_vs_score.png`](figures/figS1_species_vs_score.png) |
+
+### Figure S1: dose-response
+
+![Figure S1. Median score of groups of 12 genomes as P. alloputida genomes are replaced by other-species genomes, 100 groups per step.](figures/fig_dose_response.png)
+
+Groups of 12 genomes, starting with 12 *P. alloputida* and swapping in other-species genomes from the mixed pool one at a time (100 random groups per step). The median score rises from 0.33 with no other species to 1.00 with 11 to 12. Scores here use groups of 12, so compare the trend, not the values, with the survey.
+
+### Figure S2: data quality
+
+![Figure S2. Chromosome sizes, genomes kept per step, and alignment coverage.](figures/figS2_data_quality.png)
 
 Random seed: 469. Data accessed from GTDB (R11-RS232) and NCBI in November 2026.
 

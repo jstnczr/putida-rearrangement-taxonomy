@@ -1,0 +1,12 @@
+Sensitivity check: all de-duplicated genomes (step 14)
+Survey value for P. putida: 0.62 on 50 genomes
+
+mixed full set: 35 genoforms / 79 genomes = 0.443 (3 clusters labelled LOC); strict coverage rule: 0.456
+  pairs: 3081 -> {'low_coverage': 2404, 'inverted': 507, 'collinear': 170}; inverted among comparable pairs 74.9% (507 of 677)
+  low-coverage pairs between species: 2400 of 2404; with an inverted fragment over 10 kb: 2396
+  subsets of 20: median 0.700, middle 95% 0.500-0.850
+  subsets of 50: median 0.520, middle 95% 0.440-0.600
+alloputida full set: 9 genoforms / 50 genomes = 0.180 (0 clusters labelled LOC); strict coverage rule: 0.180
+  pairs: 1225 -> {'inverted': 914, 'collinear': 303, 'low_coverage': 8}; inverted among comparable pairs 75.1% (914 of 1217)
+  low-coverage pairs between species: 0 of 8; with an inverted fragment over 10 kb: 8
+  subsets of 20: median 0.300, middle 95% 0.200-0.400

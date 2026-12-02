@@ -1,12 +1,12 @@
 """Step 12: two follow-up analyses built on the pair calls from step 6.
 
-A. Dose-response (poster Figure 6). Take the 12 P. alloputida genomes and the 18
+A. Dose-response (poster Figure S1). Take the 12 P. alloputida genomes and the 18
    other-species genomes in the mixed pool. For k = 0 to 12, draw groups of 12 genomes:
    k other-species genomes plus (12 - k) P. alloputida genomes, 100 random groups per k.
    Score each group with the survey method (genoforms / genomes). If mixing species is
    what raises the score, the score should climb as k goes up.
 
-B. Coverage cutoff sweep (poster Figure 5b). The survey calls a pair comparable only if
+B. Coverage cutoff sweep (poster Figure 2b). The survey calls a pair comparable only if
    at least 80% of the two genomes align. Re-call every pair at cutoffs from 60% to 95%
    (inversion rule unchanged) and re-score both pools on 100 subsets of 20. This shows
    whether the gap between the two sets depends on the 80% choice.
