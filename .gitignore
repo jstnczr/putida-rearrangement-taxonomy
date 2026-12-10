@@ -14,3 +14,5 @@ __pycache__/
 !data/**/*.tsv
 
 bac120_metadata_*
+results/extension/mash_dist_all.tsv
+results/extension/_*

@@ -202,6 +202,18 @@ def main():
         if not shutil.which(tool):
             sys.exit(f"{tool} not on PATH. Install MUMmer4.")
 
+    # MUMmer4's nucmer multi-threads by default. One worker per pair already
+    # uses the whole machine, so letting each worker spawn its own threads
+    # oversubscribes the CPU and everything slows down several-fold. Pin each
+    # nucmer to a single thread and let the process pool do the parallelism.
+    nucmer_threads_supported = False
+    try:
+        h = subprocess.run(["nucmer", "--help"], capture_output=True,
+                           text=True, timeout=30)
+        nucmer_threads_supported = "--threads" in (h.stdout + h.stderr)
+    except Exception:
+        pass
+
     man = pd.read_csv(args.manifest)
     if "kept_after_dedup" in man.columns:
         man = man[man["kept_after_dedup"].astype(str).str.lower().isin(
@@ -219,6 +231,13 @@ def main():
     lens = {a: fasta_lengths(paths[a])[0] for a in accs}
 
     nucmer_opts = args.nucmer_opts.split() if args.nucmer_opts else []
+    if nucmer_threads_supported and not any(
+            o in ("-t", "--threads") for o in nucmer_opts):
+        nucmer_opts += ["--threads", "1"]
+        print("[nucmer] pinned to 1 thread per worker")
+    elif not nucmer_threads_supported:
+        print("[nucmer] no --threads option (MUMmer 3.x?); "
+              "reduce --threads if the machine thrashes")
     all_pairs = list(itertools.combinations(accs, 2))
 
     if args.time_only:

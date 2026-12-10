@@ -20,3 +20,7 @@ dependencies:
   - r-dplyr
   - r-readr
   - r-tidyr
+  # three-group extension (scripts 15-19)
+  - bioconductor-complexheatmap
+  - r-circlize
+  - r-optparse
