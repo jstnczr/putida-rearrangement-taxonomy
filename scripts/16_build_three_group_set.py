@@ -85,6 +85,7 @@ def load_metadata(path):
         "compl": pick_column(header, r"checkm2?_completeness", required=False),
         "typemat": pick_column(header, r".*type_(designation|material).*",
                                required=False),
+        "level": pick_column(header, r"ncbi_assembly_level", required=False),
     }
     use = [c for c in set(cols.values()) if c]
     df = pd.read_csv(path, sep="\t", usecols=use, dtype=str, low_memory=False)
@@ -92,6 +93,27 @@ def load_metadata(path):
         "^s__", "", regex=True)
     print(f"[meta] {len(df):,} genomes, {df['species'].nunique():,} species")
     return df, cols
+
+
+def filter_assembly_level(df, cols, levels):
+    """Keep only assemblies whose chromosome is actually assembled.
+
+    Gene order cannot be measured in a contig- or scaffold-level assembly:
+    the pieces are there but their order along the chromosome is not, so a
+    fragmented genome aligns poorly for assembly reasons and is scored
+    low-coverage whatever its true arrangement. The survey applies the same
+    filter in its code (RASR_functions.R lines 82 and 97), and the original
+    pools in data/lists/ were built this way.
+    """
+    if not cols.get("level"):
+        print("[level] WARNING no ncbi_assembly_level column; no filter applied")
+        return df
+    before = len(df)
+    keep = df[cols["level"]].isin(levels)
+    df = df[keep].copy()
+    print(f"[level] keeping {', '.join(levels)}: "
+          f"{before:,} -> {len(df):,} genomes")
+    return df
 
 
 def gtdb_to_ncbi(acc):
@@ -197,6 +219,7 @@ def build_manifest(df, cols, groups):
             "type_designation": tm,
             "ncbi_organism_name": org,
             "ncbi_strain_identifiers": strain,
+            "assembly_level": r.get(cols["level"]) if cols.get("level") else "",
             "n50": r.get(cols["n50"]) if cols["n50"] else "",
             "completeness": r.get(cols["compl"]) if cols["compl"] else "",
         })
@@ -404,6 +427,11 @@ def main():
     ap.add_argument("--outdir", default="results/extension")
     ap.add_argument("--genomedir", default="data/extension_genomes")
     ap.add_argument("--skip-download", action="store_true")
+    ap.add_argument("--assembly-levels", default="Complete Genome",
+                    help="comma-separated NCBI assembly levels to keep. "
+                         "Default 'Complete Genome', matching the survey's "
+                         "code and the original pools. Add 'Chromosome' to "
+                         "include chromosome-level assemblies.")
     ap.add_argument("--max-per-species", type=int, default=0,
                     help="cap genomes per GTDB species after dedup "
                          "(0 = no cap). Type strains, KT2440 and GTDB "
@@ -415,6 +443,8 @@ def main():
     gdir = Path(args.genomedir)
 
     df, cols = load_metadata(args.metadata)
+    df = filter_assembly_level(
+        df, cols, [x.strip() for x in args.assembly_levels.split(",") if x.strip()])
     groups = collect_groups(df, cols, args.putida_species,
                             args.alloputida_species, args.ncbi_label_list)
     man = build_manifest(df, cols, groups)
