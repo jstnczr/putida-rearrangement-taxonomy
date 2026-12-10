@@ -1,0 +1,594 @@
+accession,species,genus,gtdb_representative,gtdb_genome_representative,gtdb_type_designation_ncbi_taxa,ncbi_type_material_designation,ncbi_organism_name,ncbi_strain_identifiers
+GB_GCA_001312145.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida JCM 9802,JCM 9802
+GB_GCA_003504465.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp.,UBA10387
+GB_GCA_003504925.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp.,UBA7945
+GB_GCA_014706535.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. CFA,CFA
+GB_GCA_031979985.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas hunanensis,CTOTU46906
+GB_GCA_032064965.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas hunanensis,CTOTU49059
+GB_GCA_033704915.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas hunanensis,Teo1
+GB_GCA_036676135.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas hunanensis,LC048
+GB_GCA_039928875.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. 13.2,13.2
+GB_GCA_044093865.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,EM42
+GB_GCA_049486195.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,P15-L
+GB_GCA_049486205.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,P15
+GB_GCA_049587275.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,MFD04271_ilm_asm_bin20
+GB_GCA_963519015.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,ERR9969090_bin.5_MetaWRAP_v1.3_MAG
+GB_GCA_963676145.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas hunanensis,7c4130d5-e296-482e-aaf2-ca483165042d
+RS_GCF_000007565.2,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida KT2440,KT2440
+RS_GCF_000183645.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida BIRD-1,BIRD-1
+RS_GCF_000226035.2,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida B6-2,B6-2
+RS_GCF_000226475.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida str. Idaho,Idaho
+RS_GCF_000264665.3,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida ND6,ND6
+RS_GCF_000271965.2,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida SJTE-1,SJTE-1
+RS_GCF_000281215.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida DOT-T1E,DOT-T1E
+RS_GCF_000287915.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida S12,S12
+RS_GCF_000294445.2,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida LS46,LS46
+RS_GCF_000367825.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida TRO1,TRO1
+RS_GCF_000495455.2,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida S12,S12
+RS_GCF_000787655.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,YDK221
+RS_GCF_000799625.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PD1
+RS_GCF_001077495.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,H
+RS_GCF_001183585.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,JLR11
+RS_GCF_001282125.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PCL1760
+RS_GCF_001319995.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. GTC 16482,GTC 16482
+RS_GCF_001320085.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. NBRC 111118,NBRC 111118
+RS_GCF_001320165.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. NBRC 111121,NBRC 111121
+RS_GCF_001320295.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. NBRC 111125,NBRC 111125
+RS_GCF_001320745.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. NBRC 111136,NBRC 111136
+RS_GCF_001653615.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,INSali382
+RS_GCF_001655295.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. JY-Q,JY-Q
+RS_GCF_001753855.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. GTC 16473,GTC 16473
+RS_GCF_001753955.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. NBRC 111139,NBRC 111139
+RS_GCF_001767335.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida JB,JB
+RS_GCF_002165665.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,95;UV4
+RS_GCF_002165695.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,UV4
+RS_GCF_002554535.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,FDAARGOS_409
+RS_GCF_002810225.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,CA-3
+RS_GCF_002891885.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,DPA1
+RS_GCF_002901725.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. FW305-E2,FW305-E2
+RS_GCF_002910975.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas hunanensis,P11
+RS_GCF_002948105.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. SWI36,SWI36
+RS_GCF_002953115.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. XWY-1,XWY-1
+RS_GCF_003053335.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KCJK7911
+RS_GCF_003053385.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KCJK7916
+RS_GCF_003184135.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. RW405,RW405
+RS_GCF_003204195.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. SMT-1,SMT-1
+RS_GCF_003586135.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,LD6
+RS_GCF_003671955.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,B4
+RS_GCF_004153435.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. SWI36,SWI36_2
+RS_GCF_004153505.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. SWI36,SWI36_1
+RS_GCF_004519745.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,JR16
+RS_GCF_004614155.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,OR45a
+RS_GCF_005937845.2,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. KBS0802,KBS0802
+RS_GCF_007049805.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,FF4
+RS_GCF_007279645.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,B2017
+RS_GCF_009905395.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,ODNR4SY
+RS_GCF_011750655.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PaW85-2019
+RS_GCF_011750675.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PaW85-d13TA
+RS_GCF_013305625.2,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,NY5709
+RS_GCF_013393285.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas hunanensis,xwS4
+RS_GCF_013425825.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,BS3701
+RS_GCF_014076515.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,T25-27
+RS_GCF_014217705.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,MX-2
+RS_GCF_014883875.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas taiwanensis,WRS8
+RS_GCF_016337225.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PSB00042
+RS_GCF_017350855.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. FW305-E2,FW305-E2
+RS_GCF_017897275.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. PNP,PNP
+RS_GCF_018141045.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,YC-AE1
+RS_GCF_019355435.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,A0_F0_I1
+RS_GCF_019691255.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. USTB-Z,USTB-Z
+RS_GCF_020911845.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. CIP-10,CIP-10
+RS_GCF_021282425.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI5033_13
+RS_GCF_021282465.2,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI5768_13
+RS_GCF_021282505.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI9276_10
+RS_GCF_021282585.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI2441_06
+RS_GCF_021282605.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI891_07
+RS_GCF_021282685.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI579_11
+RS_GCF_021282705.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI1537_10
+RS_GCF_021282725.2,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI2291_10
+RS_GCF_021282805.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI5075_10
+RS_GCF_021282945.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI6396_12
+RS_GCF_021283075.2,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI5594_09
+RS_GCF_021283195.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI733_14
+RS_GCF_021283435.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI3760_14
+RS_GCF_021283485.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI1498_14
+RS_GCF_021283515.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI4481_15
+RS_GCF_021283545.2,Aquipseudomonas alloputida,Aquipseudomonas,t,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI24_14
+RS_GCF_021284645.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI3088_05
+RS_GCF_021284705.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI2153_05
+RS_GCF_021284725.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,NMI2596_03
+RS_GCF_021378985.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. JR33AA,JR33AA
+RS_GCF_021460775.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,MIN-156
+RS_GCF_022354785.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,LWPZF
+RS_GCF_022627995.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,C4B10
+RS_GCF_024125675.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PCL1760
+RS_GCF_024520415.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,T815
+RS_GCF_024520535.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,T901
+RS_GCF_024520555.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,T883
+RS_GCF_024520575.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,T844
+RS_GCF_024520595.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,T84-2
+RS_GCF_024520615.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,T831
+RS_GCF_024520625.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,T113-2
+RS_GCF_024520645.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,T1006
+RS_GCF_024662275.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KT2440;NADPH
+RS_GCF_024662295.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KT2440;pBEC6-C
+RS_GCF_024662315.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KT2440;pnCas9-BEC6-C
+RS_GCF_024662335.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KT2440;pMBEC6
+RS_GCF_024662355.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KT2440;pSEVA631
+RS_GCF_024971855.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. HD6515,HD6515
+RS_GCF_025985505.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PP1
+RS_GCF_026183455.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida DOT-T1E,DOT-T1E
+RS_GCF_026241005.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. DCB_BG,DCB_BG
+RS_GCF_026241035.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. DCB_BZ,DCB_BZ
+RS_GCF_026241055.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. DCB_CB,DCB_CB
+RS_GCF_026241065.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. DCB_E,DCB_E
+RS_GCF_026428315.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PC-578038
+RS_GCF_026586725.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. DCB_Q,DCB_Q
+RS_GCF_027595085.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,NY4811
+RS_GCF_027886605.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PD689_delTT1
+RS_GCF_027886645.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PD584_L3
+RS_GCF_027886665.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PD584
+RS_GCF_028682255.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,55687
+RS_GCF_028682275.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,53902
+RS_GCF_028682295.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,53645
+RS_GCF_028682315.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,49128
+RS_GCF_028682375.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,39213
+RS_GCF_028682425.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,31916
+RS_GCF_028682535.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,23973
+RS_GCF_028682745.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,17421
+RS_GCF_028682795.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,15070
+RS_GCF_029335535.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,GW210007_S55
+RS_GCF_029590515.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,AHSWHJXPP1
+RS_GCF_029840855.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. GD03862,GD03862
+RS_GCF_029841705.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. GD03817,GD03817
+RS_GCF_029842685.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. GD03766,GD03766
+RS_GCF_029843415.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. GD03730,GD03730
+RS_GCF_030418155.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,"Pseudomonas sp. 2,4-D",2;4-D
+RS_GCF_030440385.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KT2440;PCA
+RS_GCF_030450835.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp.,20_S34
+RS_GCF_030450905.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp.,19_S33
+RS_GCF_030717425.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,MRSN365855
+RS_GCF_031119035.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas plecoglossicida,P15
+RS_GCF_031844645.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,L2890
+RS_GCF_032681205.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,mt-2
+RS_GCF_033342275.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. BEA3.1,BEA3.1
+RS_GCF_033396375.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,FELIX_MS682
+RS_GCF_033397055.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,FELIX_MS684
+RS_GCF_033397795.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,FELIX_MS683
+RS_GCF_033546995.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PD689
+RS_GCF_033879595.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,1.8.4
+RS_GCF_034044115.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. BO3-4,BO3-4
+RS_GCF_034555355.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. B188,B188
+RS_GCF_034661275.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,XMS-1
+RS_GCF_035481855.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. A2,A2
+RS_GCF_036668955.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. ESBL2,ESBL2
+RS_GCF_037756035.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,FELIX_MS547
+RS_GCF_037758665.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,FELIX_MS641
+RS_GCF_037860965.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. LP23,LP23
+RS_GCF_038095575.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,UW0SKVC2
+RS_GCF_038378025.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,ESBL58
+RS_GCF_039634515.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,NY11286
+RS_GCF_039673565.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,TWI749
+RS_GCF_039880285.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas kurunegalensis,2024CK-00038
+RS_GCF_040235355.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,Pa_12
+RS_GCF_040250365.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,CRA-04
+RS_GCF_040516005.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KT2440
+RS_GCF_040516015.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida DOT-T1E,DOT-T1E
+RS_GCF_040750335.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,UTDF21-P1F
+RS_GCF_040785825.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,020
+RS_GCF_040790605.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KT2440
+RS_GCF_040811405.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,sample-184-1
+RS_GCF_040811435.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,sample-082
+RS_GCF_040811955.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,sample-028
+RS_GCF_041359545.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,2-AB0-20
+RS_GCF_041530405.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KT2440
+RS_GCF_041879055.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PP2323
+RS_GCF_041879285.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PP506
+RS_GCF_042159195.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida KT2440,KT2440
+RS_GCF_043102025.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. zjy_10,zjy_10
+RS_GCF_043102425.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. zbq_12,zbq_12
+RS_GCF_043102445.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. zbq_10,zbq_10
+RS_GCF_043102465.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. zbq_11,zbq_11
+RS_GCF_043102755.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. zbq_5,zbq_5
+RS_GCF_043102825.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. zbq_3,zbq_3
+RS_GCF_043103245.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. YQ_6,YQ_6
+RS_GCF_043103905.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. yb_2,yb_2
+RS_GCF_043105275.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. TYF_14,TYF_14
+RS_GCF_043105925.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. GLN_3,GLN_3
+RS_GCF_043106005.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. GLN_2,GLN_2
+RS_GCF_044745385.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas hunanensis,NPDC087027
+RS_GCF_044902865.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. M3,M3
+RS_GCF_045037975.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,M12a
+RS_GCF_045164175.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. 10(2024),10(2024)
+RS_GCF_045277175.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida group bacterium ESBL64,ESBL64
+RS_GCF_045571355.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KT2440 Design 1a post-ALE
+RS_GCF_045571365.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KT2440 PP_1378 PP_1755PP_0944 pre-ALE 3
+RS_GCF_045571375.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KT2440
+RS_GCF_045571385.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KT2440 Design 1b post-ALE
+RS_GCF_046230975.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. KCJK9058,KCJK9058
+RS_GCF_046231125.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KCJK9024
+RS_GCF_046231155.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. KCJK9009,KCJK9009
+RS_GCF_046231195.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KCJK8825
+RS_GCF_046231315.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KCJK8744
+RS_GCF_046231335.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. KCJK8806,KCJK8806
+RS_GCF_046231355.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KCJK8701
+RS_GCF_046231515.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KCJK8609
+RS_GCF_046231595.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KCJK9067
+RS_GCF_046231695.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KCJK8770
+RS_GCF_046231755.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KCJK8629
+RS_GCF_046269045.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,LACPHL-BACT-2024-00436
+RS_GCF_047528535.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PS3Manimalfood2
+RS_GCF_047528735.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PS3Tanimalfeces6
+RS_GCF_047978325.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. LFS022,LFS022
+RS_GCF_048065595.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,LACPHL-BACT-2024-00423
+RS_GCF_048065655.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,LACPHL-BACT-2024-00420
+RS_GCF_048595585.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas alloputida,CBMAL1
+RS_GCF_049319605.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,ALE18
+RS_GCF_049486675.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,SEM11
+RS_GCF_050017595.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KT2440
+RS_GCF_050573375.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,J-7-2
+RS_GCF_051246325.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,PSBB026
+RS_GCF_051934435.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,rG-M
+RS_GCF_051934905.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,rG2-E
+RS_GCF_051941265.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,CD
+RS_GCF_052044625.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. 22515,22515
+RS_GCF_052071115.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,MA2
+RS_GCF_052075905.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,S2;27
+RS_GCF_900095365.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,Pseudomonas putida FW305-E2
+RS_GCF_900156185.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,N1R
+RS_GCF_900167985.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,KT2440
+RS_GCF_900183025.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,mt-2
+RS_GCF_900291005.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. Kh14,Pseudomonas sp. Kh14
+RS_GCF_900291035.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. Kh7,Pseudomonas sp. Kh7
+RS_GCF_900636645.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,NCTC13186
+RS_GCF_901482375.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,NCTC13185
+RS_GCF_929606395.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,cpe008
+RS_GCF_929618215.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas putida,cpe006
+RS_GCF_965286995.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. P14-2025,Pseudomonas sp. P14-2025
+RS_GCF_965287005.1,Aquipseudomonas alloputida,Aquipseudomonas,f,RS_GCF_021283545.2,not type material,na,Pseudomonas sp. P15-2025,P15
+GB_GCA_001312165.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida JCM 18452,JCM 18452
+GB_GCA_018371595.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,L2_037_000G1_dasL2_037_000G1_metabat.metabat.126
+GB_GCA_023221695.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,G7
+GB_GCA_027483965.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,C8_MAG_00038
+GB_GCA_037975975.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,OPM-ctrl2
+GB_GCA_048193195.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,MAG3191
+GB_GCA_052094765.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,AOP30_D2_surf _bin _21
+GB_GCA_943913085.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,R4BPb8XLsA_bin.4.MAG
+GB_GCA_963524585.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,ERR9969068_bin.9_MetaWRAP_v1.3_MAG
+RS_GCF_000412675.1,Aquipseudomonas putida,Aquipseudomonas,t,RS_GCF_000412675.1,type strain of species,assembly from type material,Pseudomonas putida NBRC 14164,NBRC 14164
+RS_GCF_000875995.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,KF703
+RS_GCF_001066335.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,791_PPUT
+RS_GCF_001542955.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,Simmons01
+RS_GCF_001630725.2,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,JQ581
+RS_GCF_002094785.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,DZ-C20
+RS_GCF_003350225.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,HAMBI_6
+RS_GCF_009746605.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,BOE100
+RS_GCF_013336785.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,UME3100
+RS_GCF_013337265.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,UMG612
+RS_GCF_013337275.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,UMG622
+RS_GCF_013337325.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,UMG610
+RS_GCF_013337345.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,UMG605
+RS_GCF_013337355.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,UME3145
+RS_GCF_013337385.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,UMG604
+RS_GCF_013337395.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,UME3142
+RS_GCF_013337415.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,UME3119
+RS_GCF_013387005.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,assembly from type material,Pseudomonas putida,IPO3752
+RS_GCF_016008995.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,PSB00025
+RS_GCF_016009055.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,PSB00023
+RS_GCF_016009195.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,PSB00015
+RS_GCF_020892135.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,Z13
+RS_GCF_021282365.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,NMI4533_14
+RS_GCF_021282955.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,NMI5241_13
+RS_GCF_021283035.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,NMI4591_12
+RS_GCF_021602445.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,BML-PP041
+RS_GCF_022627985.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,C4E12
+RS_GCF_024508115.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,type strain of species,assembly from type material,Pseudomonas putida,ATCC 12633
+RS_GCF_024749025.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,B21-029
+RS_GCF_024762065.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,E36
+RS_GCF_026586645.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas sp. DCB_PUT,DCB_PUT
+RS_GCF_028682095.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,12633
+RS_GCF_028682195.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,700097
+RS_GCF_028682675.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,17485
+RS_GCF_029335415.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,GW210012_S60
+RS_GCF_029335435.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,GW210011_S59
+RS_GCF_029836875.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,GD04056
+RS_GCF_029873135.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas sp. BN605,BN605
+RS_GCF_029873175.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas sp. BN505,BN505
+RS_GCF_030159475.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,JCM 13061
+RS_GCF_030159495.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,JCM 20005
+RS_GCF_030159555.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,JCM 21368
+RS_GCF_030505095.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,CGMCC 1.3136
+RS_GCF_030505105.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,CGMCC 1.6309
+RS_GCF_030851925.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,LACPHL-BACT-2023-00015
+RS_GCF_034424745.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,HAMBI_0006
+RS_GCF_034506495.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas sp. SDS3-8,SDS3-8
+RS_GCF_037993085.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas sp. YNh,YNh
+RS_GCF_038383825.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas sp. LPB4.O,LPB4.O
+RS_GCF_040409745.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,IRS13
+RS_GCF_040411915.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas sp. LPD2,LPD2
+RS_GCF_043422095.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,HQB-107
+RS_GCF_043642245.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,HQB-107
+RS_GCF_046534675.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas sp. SIMBA_067,SIMBA_067
+RS_GCF_046534705.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas sp. SIMBA_068,SIMBA_068
+RS_GCF_049801215.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,assembly from type material,Pseudomonas putida,ATCC 12633 adapted DEF2 recombinant strain
+RS_GCF_049801235.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,assembly from type material,Pseudomonas putida,ATCC 12633 unadapted DEF2 recombinant strain
+RS_GCF_049801255.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,assembly from type material,Pseudomonas putida,ATCC 12633 adapted DEF1 recombinant strain
+RS_GCF_049801275.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,assembly from type material,Pseudomonas putida,ATCC 12633 unadapted DEF1 recombinant strain
+RS_GCF_050192075.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,not type material,na,Pseudomonas putida,A31136
+RS_GCF_900455645.1,Aquipseudomonas putida,Aquipseudomonas,f,RS_GCF_000412675.1,type strain of species,assembly from type material,Pseudomonas putida,NCTC10936
+RS_GCF_000514195.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. URIL14HWK12:I6,URIL14HWK12:I6
+RS_GCF_002407625.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas fluorescens,CH229
+RS_GCF_002588485.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas putida,FDAARGOS_376
+RS_GCF_002901465.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. FW305-3-2-15-E-TSA4,FW305-3-2-15-E-TSA4
+RS_GCF_002901605.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. FW305-3-2-15-E-TSA2,FW305-3-2-15-E-TSA2
+RS_GCF_003732345.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas fluorescens,36F3
+RS_GCF_004526365.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. S150,S150
+RS_GCF_004683905.1,Aquipseudomonas putida_A,Aquipseudomonas,t,RS_GCF_004683905.1,not type material,na,Pseudomonas fluorescens,LBUM677
+RS_GCF_006151795.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas jessenii,EC-S101
+RS_GCF_008693205.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas koreensis,UASWS1668
+RS_GCF_014200835.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. JAI115,JAI115
+RS_GCF_016756945.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. MWU318,MWU318
+RS_GCF_017351195.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. FW305-3-2-15-E-TSA2,FW305-3-2-15-E-TSA2
+RS_GCF_017947285.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. MWU354,MWU354
+RS_GCF_017947305.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. MWU347,MWU347
+RS_GCF_019891575.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. MIS38,MIS38
+RS_GCF_020172705.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas putida,PgBE89
+RS_GCF_023063025.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. YL2,YL2
+RS_GCF_023100615.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. MWU12-3103b,MWU12-3103b
+RS_GCF_024748795.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. B21-051,B21-051
+RS_GCF_026314355.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas koreensis,FP1691
+RS_GCF_029960145.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. PS01299,PS01299
+RS_GCF_030209055.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. lyk4-TYG-107,lyk4-TYG-107
+RS_GCF_036346455.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. AM14(2022),AM14(2022)
+RS_GCF_036861315.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. S3(2024),S3
+RS_GCF_037137135.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas koreensis,B17-12
+RS_GCF_039675585.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas koreensis,Pk21-22
+RS_GCF_039698025.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas koreensis,BM06
+RS_GCF_900215165.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. LAMO17WK12:I5,LAMO17WK12:I5
+RS_GCF_900215225.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. LAMO17WK12:I6,LAMO17WK12:I6
+RS_GCF_949767635.1,Aquipseudomonas putida_A,Aquipseudomonas,f,RS_GCF_004683905.1,not type material,na,Pseudomonas sp. IT-93MI4,IT-93MI4
+RS_GCF_028682455.1,Aquipseudomonas putida_AA,Aquipseudomonas,t,RS_GCF_028682455.1,not type material,na,Pseudomonas putida,31753
+RS_GCF_029840985.1,Aquipseudomonas putida_AA,Aquipseudomonas,f,RS_GCF_028682455.1,not type material,na,Pseudomonas sp. GD03860,GD03860
+RS_GCF_937872885.1,Aquipseudomonas putida_AA,Aquipseudomonas,f,RS_GCF_028682455.1,not type material,na,uncultured Pseudomonas sp.,SRR7110452_bin.27_CONCOCT_v1.1_MAG
+GB_GCA_030150845.1,Aquipseudomonas putida_AB,Aquipseudomonas,f,RS_GCF_028682395.1,not type material,na,Pseudomonas sp.,SHSU.bins.264
+RS_GCF_028682395.1,Aquipseudomonas putida_AB,Aquipseudomonas,t,RS_GCF_028682395.1,not type material,na,Pseudomonas putida,31800
+RS_GCF_030159515.1,Aquipseudomonas putida_AC,Aquipseudomonas,f,RS_GCF_030159595.1,not type material,na,Pseudomonas putida,JCM 20028
+RS_GCF_030159595.1,Aquipseudomonas putida_AC,Aquipseudomonas,t,RS_GCF_030159595.1,not type material,na,Pseudomonas putida,NBRC 14671
+RS_GCF_028682175.1,Aquipseudomonas putida_AD,Aquipseudomonas,t,RS_GCF_028682175.1,not type material,na,Pseudomonas putida,700447
+RS_GCF_044746765.1,Aquipseudomonas putida_AD,Aquipseudomonas,f,RS_GCF_028682175.1,not type material,na,Pseudomonas sp. NPDC090203,NPDC090203
+RS_GCF_044746825.1,Aquipseudomonas putida_AD,Aquipseudomonas,f,RS_GCF_028682175.1,not type material,na,Pseudomonas sp. NPDC090201,NPDC090201
+GB_GCA_965143085.1,Aquipseudomonas putida_AE,Aquipseudomonas,f,RS_GCF_046042685.1,not type material,na,uncultured Pseudomonas sp.,SRR20550207_binner123_Refined_52
+RS_GCF_028682635.1,Aquipseudomonas putida_AE,Aquipseudomonas,f,RS_GCF_046042685.1,not type material,na,Pseudomonas putida,17522
+RS_GCF_035064975.1,Aquipseudomonas putida_AE,Aquipseudomonas,f,RS_GCF_046042685.1,not type material,na,Pseudomonas sp. YuFO20,YuFO20
+RS_GCF_035065025.1,Aquipseudomonas putida_AE,Aquipseudomonas,f,RS_GCF_046042685.1,not type material,na,Pseudomonas sp. YuFO8,YuFO8
+RS_GCF_045257775.1,Aquipseudomonas putida_AE,Aquipseudomonas,f,RS_GCF_046042685.1,not type material,na,Pseudomonas neuropathica,Z 8.8
+RS_GCF_046042685.1,Aquipseudomonas putida_AE,Aquipseudomonas,t,RS_GCF_046042685.1,not type material,na,Pseudomonas sp. PLMAX,PLMAX
+RS_GCF_949767605.1,Aquipseudomonas putida_AE,Aquipseudomonas,f,RS_GCF_046042685.1,not type material,na,Pseudomonas sp. IT-P218,IT-P218
+GB_GCA_050281985.1,Aquipseudomonas putida_AF,Aquipseudomonas,f,RS_GCF_025905425.1,not type material,na,Pseudomonas putida,V22_GT2BC2b
+RS_GCF_025905425.1,Aquipseudomonas putida_AF,Aquipseudomonas,t,RS_GCF_025905425.1,not type material,na,Pseudomonas putida,SEH01
+RS_GCF_028682475.1,Aquipseudomonas putida_AG,Aquipseudomonas,t,RS_GCF_028682475.1,not type material,na,Pseudomonas putida,31303
+RS_GCF_050990305.1,Aquipseudomonas putida_AH,Aquipseudomonas,t,RS_GCF_050990305.1,not type material,na,Pseudomonas putida,PSE7
+RS_GCF_050989985.1,Aquipseudomonas putida_AI,Aquipseudomonas,t,RS_GCF_050989985.1,not type material,na,Pseudomonas putida,PSE9
+GB_GCA_000802565.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas putida,SQ1
+GB_GCA_015832345.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Priestia aryabhattai,GW320
+RS_GCF_001005285.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas putida,ATH-43
+RS_GCF_003936645.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas sp. p106,p106
+RS_GCF_009933855.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas sp. SG-MS2,SG-MS2
+RS_GCF_013314935.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas putida,USM4
+RS_GCF_013386405.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas putida,P7765
+RS_GCF_015751845.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas sp. M2,M2
+RS_GCF_016406145.1,Aquipseudomonas putida_E,Aquipseudomonas,t,RS_GCF_016406145.1,not type material,na,Pseudomonas putida,BR-PH17
+RS_GCF_016907075.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas sp. M5,M5
+RS_GCF_022014475.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas sp. PGPR81,PGPR81
+RS_GCF_024266625.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas putida,HSM-C2
+RS_GCF_027924805.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas sp. BR1R-5,BR1R-5
+RS_GCF_029843065.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas sp. GD03746,GD03746
+RS_GCF_035066245.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas putida,62790_sr
+RS_GCF_039673665.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas sp. TWI698,TWI698
+RS_GCF_039673725.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas sp. TWI672,TWI672
+RS_GCF_040829965.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas putida,005
+RS_GCF_044143025.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas sp. TR47,TR47
+RS_GCF_044900685.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas putida,NPDC088438
+RS_GCF_047456105.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas sp. BNK-15,BNK-15
+RS_GCF_047456185.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas sp. BNK-30,BNK-30
+RS_GCF_900455695.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas putida,NCTC7914
+RS_GCF_943737035.1,Aquipseudomonas putida_E,Aquipseudomonas,f,RS_GCF_016406145.1,not type material,na,Pseudomonas sp. Marseille-Q5299,Marseille-Q5299
+RS_GCF_000800615.1,Aquipseudomonas putida_F,Aquipseudomonas,f,RS_GCF_902497775.2,not type material,na,Pseudomonas putida,PA14H7
+RS_GCF_900187625.1,Aquipseudomonas putida_F,Aquipseudomonas,f,RS_GCF_902497775.2,not type material,na,Pseudomonas sp. Irchel 3F5,Pseudomonas sp. Irchel 3F5
+RS_GCF_902497775.2,Aquipseudomonas putida_F,Aquipseudomonas,t,RS_GCF_902497775.2,not type material,na,Pseudomonas fluorescens,PS652
+GB_GCA_032114855.1,Aquipseudomonas putida_J,Aquipseudomonas,f,RS_GCF_002025705.1,not type material,na,Pseudomonas putida,CTOTU50031
+GB_GCA_965726985.1,Aquipseudomonas putida_J,Aquipseudomonas,f,RS_GCF_002025705.1,not type material,na,uncultured Pseudomonas sp.,SRR25996609_metabat2_8
+RS_GCF_000620365.1,Aquipseudomonas putida_J,Aquipseudomonas,f,RS_GCF_002025705.1,not type material,na,Pseudomonas sp. URMO17WK12:I8,URMO17WK12:I8
+RS_GCF_001320205.1,Aquipseudomonas putida_J,Aquipseudomonas,f,RS_GCF_002025705.1,not type material,na,Pseudomonas sp. NBRC 111123,NBRC 111123
+RS_GCF_002025705.1,Aquipseudomonas putida_J,Aquipseudomonas,t,RS_GCF_002025705.1,not type material,na,Pseudomonas putida,AA7
+RS_GCF_003269045.1,Aquipseudomonas putida_J,Aquipseudomonas,f,RS_GCF_002025705.1,not type material,na,Pseudomonas sp. URMO17WK12:I7,URMO17WK12:I7
+RS_GCF_028682805.1,Aquipseudomonas putida_J,Aquipseudomonas,f,RS_GCF_002025705.1,not type material,na,Pseudomonas putida,12842
+RS_GCF_900177525.1,Aquipseudomonas putida_J,Aquipseudomonas,f,RS_GCF_002025705.1,not type material,na,Pseudomonas sp. URMO17WK12:I5,URMO17WK12:I5
+RS_GCF_002094795.1,Aquipseudomonas putida_K,Aquipseudomonas,f,RS_GCF_020151015.1,not type material,na,Pseudomonas putida,DZ-C18
+RS_GCF_020151015.1,Aquipseudomonas putida_K,Aquipseudomonas,t,RS_GCF_020151015.1,not type material,na,Pseudomonas sp. p1(2021b),p1(2021b)
+RS_GCF_035615335.1,Aquipseudomonas putida_K,Aquipseudomonas,f,RS_GCF_020151015.1,not type material,na,Pseudomonas putida,PA1
+RS_GCF_040984105.1,Aquipseudomonas putida_K,Aquipseudomonas,f,RS_GCF_020151015.1,not type material,na,Pseudomonas juntendi,H4
+RS_GCF_048068175.1,Aquipseudomonas putida_K,Aquipseudomonas,f,RS_GCF_020151015.1,not type material,na,Pseudomonas sp. NY15356,NY15356
+RS_GCF_050497545.1,Aquipseudomonas putida_K,Aquipseudomonas,f,RS_GCF_020151015.1,not type material,na,Pseudomonas sp. p1(2021b),DC472
+GB_GCA_963517685.1,Aquipseudomonas putida_L,Aquipseudomonas,f,RS_GCF_001941965.1,not type material,na,Pseudomonas putida,ERR9968835_bin.25_MetaWRAP_v1.3_MAG
+RS_GCF_001941965.1,Aquipseudomonas putida_L,Aquipseudomonas,t,RS_GCF_001941965.1,not type material,na,Pseudomonas putida,GM4FR
+RS_GCF_002906835.1,Aquipseudomonas putida_N,Aquipseudomonas,f,RS_GCF_002906855.1,not type material,na,Pseudomonas putida,KH-21-114
+RS_GCF_002906855.1,Aquipseudomonas putida_N,Aquipseudomonas,t,RS_GCF_002906855.1,not type material,na,Pseudomonas putida,KH-21-134
+RS_GCF_049325675.1,Aquipseudomonas putida_N,Aquipseudomonas,f,RS_GCF_002906855.1,not type material,na,Pseudomonas sp. HS6-2,HS6-2
+GB_GCA_041071465.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas putida,J06
+GB_GCA_963517475.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas putida,ERR9968928_bin.6_MetaWRAP_v1.3_MAG
+GB_GCA_963529605.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas putida,ERR9969143_bin.11_MetaWRAP_v1.3_MAG
+GB_GCA_963989665.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,uncultured Pseudomonas sp.,SRR5788272_metabat2_7
+RS_GCF_000019125.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas putida GB-1,GB-1
+RS_GCF_001320565.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas sp. NBRC 111132,NBRC 111132
+RS_GCF_001320885.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas sp. NBRC 111140,NBRC 111140
+RS_GCF_001750465.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas putida,IAC-RBcr5
+RS_GCF_001886975.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas putida,PP112420
+RS_GCF_003721325.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas putida,142223
+RS_GCF_009012945.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas putida,TUM15504
+RS_GCF_013112475.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas sp. SbB1,SbB1
+RS_GCF_013393325.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas hunanensis,xwS6
+RS_GCF_017815145.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas sp. T34,T34
+RS_GCF_021283105.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas sp. NMI1173_11,NMI1173_11
+RS_GCF_022134665.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas putida,LMG 2321
+RS_GCF_023094205.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas sp. MB04B,MB04B
+RS_GCF_025905485.1,Aquipseudomonas putida_P,Aquipseudomonas,t,RS_GCF_025905485.1,not type material,na,Pseudomonas putida,QH1
+RS_GCF_028682565.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas putida,23486
+RS_GCF_028682595.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas putida,23483
+RS_GCF_041355485.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas putida,B18
+RS_GCF_041867535.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas putida,2024EL-00550
+RS_GCF_044440665.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas putida,MnW5
+RS_GCF_044745365.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas putida,NPDC087024
+RS_GCF_044745485.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas putida,NPDC087009
+RS_GCF_045001805.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas sp. NY8938,NY8938
+RS_GCF_047978165.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas sp. LFS074,LFS074
+RS_GCF_048067995.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas sp. NY11226,NY11226
+RS_GCF_051027635.1,Aquipseudomonas putida_P,Aquipseudomonas,f,RS_GCF_025905485.1,not type material,na,Pseudomonas hunanensis,xwS6
+GB_GCA_031975395.1,Aquipseudomonas putida_Q,Aquipseudomonas,f,RS_GCF_000498395.2,not type material,na,Pseudomonas putida,CTOTU46728
+RS_GCF_000292285.1,Aquipseudomonas putida_Q,Aquipseudomonas,f,RS_GCF_000498395.2,not type material,na,Pseudomonas sp. S13.1.2,S13.1.2
+RS_GCF_000498395.2,Aquipseudomonas putida_Q,Aquipseudomonas,t,RS_GCF_000498395.2,not type material,na,Pseudomonas putida S13.1.2,S13.1.2
+RS_GCF_004345845.1,Aquipseudomonas putida_Q,Aquipseudomonas,f,RS_GCF_000498395.2,not type material,na,Pseudomonas putida,JUb85
+RS_GCF_005930545.1,Aquipseudomonas putida_Q,Aquipseudomonas,f,RS_GCF_000498395.2,not type material,na,Pseudomonas putida,NRRL B-252
+RS_GCF_005930605.1,Aquipseudomonas putida_Q,Aquipseudomonas,f,RS_GCF_000498395.2,not type material,na,Pseudomonas putida,NRRL B-251
+RS_GCF_022760795.1,Aquipseudomonas putida_Q,Aquipseudomonas,f,RS_GCF_000498395.2,not type material,na,Pseudomonas sp. BP01,BP01
+RS_GCF_024807695.1,Aquipseudomonas putida_Q,Aquipseudomonas,f,RS_GCF_000498395.2,not type material,na,Pseudomonas putida,BIGb0470
+RS_GCF_028682215.1,Aquipseudomonas putida_Q,Aquipseudomonas,f,RS_GCF_000498395.2,not type material,na,Pseudomonas putida,598
+RS_GCF_037100255.1,Aquipseudomonas putida_Q,Aquipseudomonas,f,RS_GCF_000498395.2,not type material,na,Pseudomonas putida,WBB028
+RS_GCF_041008665.1,Aquipseudomonas putida_Q,Aquipseudomonas,f,RS_GCF_000498395.2,not type material,na,Pseudomonas putida,Phyllo_216
+RS_GCF_044759085.1,Aquipseudomonas putida_Q,Aquipseudomonas,f,RS_GCF_000498395.2,not type material,na,Pseudomonas putida,NPDC091648
+RS_GCF_052112345.1,Aquipseudomonas putida_Q,Aquipseudomonas,f,RS_GCF_000498395.2,not type material,na,Pseudomonas sp. SAS7,SAS7
+GB_GCA_021401065.1,Aquipseudomonas putida_R,Aquipseudomonas,f,RS_GCF_050058005.1,not type material,na,Pseudomonas putida,25E1
+RS_GCF_000708715.2,Aquipseudomonas putida_R,Aquipseudomonas,f,RS_GCF_050058005.1,not type material,na,Pseudomonas putida W15Oct28,W15Oct28
+RS_GCF_002157515.1,Aquipseudomonas putida_R,Aquipseudomonas,f,RS_GCF_050058005.1,not type material,na,Pseudomonas putida,1312
+RS_GCF_050058005.1,Aquipseudomonas putida_R,Aquipseudomonas,t,RS_GCF_050058005.1,not type material,na,Pseudomonas sp. WOUb67,WOUb67
+RS_GCF_003228315.1,Aquipseudomonas putida_S,Aquipseudomonas,t,RS_GCF_003228315.1,not type material,na,Pseudomonas putida,JBC17
+RS_GCF_001753835.1,Aquipseudomonas putida_T,Aquipseudomonas,f,RS_GCF_002741075.1,not type material,na,Pseudomonas monteilii,GTC 10899
+RS_GCF_002741075.1,Aquipseudomonas putida_T,Aquipseudomonas,t,RS_GCF_002741075.1,not type material,na,Pseudomonas putida,IEC33019
+RS_GCF_019038355.1,Aquipseudomonas putida_T,Aquipseudomonas,f,RS_GCF_002741075.1,not type material,na,Pseudomonas putida,A29
+RS_GCF_023572415.1,Aquipseudomonas putida_T,Aquipseudomonas,f,RS_GCF_002741075.1,not type material,na,Pseudomonas putida,CCBH28608
+RS_GCF_024520695.1,Aquipseudomonas putida_T,Aquipseudomonas,f,RS_GCF_002741075.1,not type material,na,Pseudomonas guariconensis,T305
+RS_GCF_024520715.1,Aquipseudomonas putida_T,Aquipseudomonas,f,RS_GCF_002741075.1,not type material,na,Pseudomonas putida,T1647
+RS_GCF_034724015.1,Aquipseudomonas putida_T,Aquipseudomonas,f,RS_GCF_002741075.1,not type material,na,Pseudomonas guariconensis,HY1196
+GB_GCA_046940295.1,Aquipseudomonas putida_U,Aquipseudomonas,f,RS_GCF_004357765.1,not type material,na,Enterobacterales bacterium BD_CKDN230030183-1A_HGKHYDSX7,BD_CKDN230030183-1A_HGKHYDSX7
+RS_GCF_004357765.1,Aquipseudomonas putida_U,Aquipseudomonas,t,RS_GCF_004357765.1,not type material,na,Pseudomonas putida,II-2
+RS_GCF_015680365.1,Aquipseudomonas putida_U,Aquipseudomonas,f,RS_GCF_004357765.1,not type material,na,Pseudomonas monteilii,20-MO00626-0
+RS_GCF_025377045.1,Aquipseudomonas putida_U,Aquipseudomonas,f,RS_GCF_004357765.1,not type material,na,Pseudomonas sp. HD6421,HD6421
+RS_GCF_025377065.1,Aquipseudomonas putida_U,Aquipseudomonas,f,RS_GCF_004357765.1,not type material,na,Pseudomonas sp. HD6422,HD6422
+RS_GCF_044542775.1,Aquipseudomonas putida_U,Aquipseudomonas,f,RS_GCF_004357765.1,not type material,na,Pseudomonas putida,NPDC077713
+RS_GCF_050280845.1,Aquipseudomonas putida_U,Aquipseudomonas,f,RS_GCF_004357765.1,not type material,na,Pseudomonas putida,NPDC086585
+GB_GCA_031983105.1,Aquipseudomonas putida_V,Aquipseudomonas,f,RS_GCF_005080685.1,not type material,na,Pseudomonas putida,CTOTU47149
+GB_GCA_032085835.1,Aquipseudomonas putida_V,Aquipseudomonas,f,RS_GCF_005080685.1,not type material,na,Pseudomonas putida,CTOTU50156
+RS_GCF_005080685.1,Aquipseudomonas putida_V,Aquipseudomonas,t,RS_GCF_005080685.1,not type material,na,Pseudomonas putida,1290
+RS_GCF_009883635.2,Aquipseudomonas putida_W,Aquipseudomonas,t,RS_GCF_009883635.2,not type material,na,Pseudomonas putida,W5
+RS_GCF_022627325.1,Aquipseudomonas putida_X,Aquipseudomonas,f,RS_GCF_026625125.1,not type material,na,Pseudomonas putida,HAI-2
+RS_GCF_026625125.1,Aquipseudomonas putida_X,Aquipseudomonas,t,RS_GCF_026625125.1,not type material,na,Pseudomonas putida,WYTS.T61
+RS_GCF_040224055.2,Aquipseudomonas putida_X,Aquipseudomonas,f,RS_GCF_026625125.1,not type material,na,Pseudomonas sp. WHRI 8519,WHRI 8519
+RS_GCF_044748705.1,Aquipseudomonas putida_X,Aquipseudomonas,f,RS_GCF_026625125.1,not type material,na,Pseudomonas sp. NPDC089758,NPDC089758
+RS_GCF_044748785.1,Aquipseudomonas putida_X,Aquipseudomonas,f,RS_GCF_026625125.1,not type material,na,Pseudomonas sp. NPDC089743,NPDC089743
+GB_GCA_003813925.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas monteilii,CY06
+GB_GCA_016845885.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,R51
+GB_GCA_030012805.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. Ap32,Ap32
+GB_GCA_041919815.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas hunanensis,NJ_NJASGE1bin.28
+GB_GCA_049590795.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas alloputida,MFD05599_ilm_asm_bin7
+GB_GCA_963970565.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas hunanensis,PseudoSSchier:66
+GB_GCA_963970685.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas hunanensis,PseudoSSchier:R44
+GB_GCA_963970825.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas hunanensis,PseudoSSchier:P33
+GB_GCA_966250855.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,SRR16817054_binner23_Refined_29
+RS_GCF_000390005.2,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida LF54,Pseudomonas
+RS_GCF_000633915.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas monteilii,IOFA19
+RS_GCF_001293025.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,IOFA1
+RS_GCF_002094775.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,DZ-F23
+RS_GCF_002835905.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas monteilii,CY06
+RS_GCF_002906755.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,KT-90
+RS_GCF_002906795.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,KH-20-11
+RS_GCF_002906815.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,KH-18-2
+RS_GCF_004614175.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,KB3
+RS_GCF_013376655.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,TT321
+RS_GCF_013376675.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,TT322
+RS_GCF_017875875.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. BP7,BP7
+RS_GCF_017875935.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. BP6,BP6
+RS_GCF_022097175.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,KB2
+RS_GCF_023896995.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,DS2
+RS_GCF_028682335.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,43142
+RS_GCF_028682345.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,49688
+RS_GCF_028682545.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,23974
+RS_GCF_029269255.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. ER28,ER28
+RS_GCF_029844065.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. GD03696,GD03696
+RS_GCF_033792385.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp.,MAG14_BQ5
+RS_GCF_034203315.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas hunanensis,Teo2
+RS_GCF_035066265.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,62791_sr
+RS_GCF_035758525.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,WBC-3
+RS_GCF_036347735.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,MT178
+RS_GCF_036421835.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,1C3
+RS_GCF_036630035.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. LTR0,LTR0
+RS_GCF_040750155.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,UTDF22-12-49
+RS_GCF_041879295.1,Aquipseudomonas putida_Y,Aquipseudomonas,t,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,PP27
+RS_GCF_043101855.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. zjy_14,zjy_14
+RS_GCF_043101865.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. zjy_15,zjy_15
+RS_GCF_043102035.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. zjy_13,zjy_13
+RS_GCF_043102065.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. zjy_11,zjy_11
+RS_GCF_043103045.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. YQ_13,YQ_13
+RS_GCF_043103255.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,YQ_7
+RS_GCF_043103305.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. YQ_5,YQ_5
+RS_GCF_043103725.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,yb_6
+RS_GCF_043103865.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. yb_5,yb_5
+RS_GCF_043103915.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. yb_1,yb_1
+RS_GCF_043105035.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. TYF_15,TYF_15
+RS_GCF_043106315.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. FYR_5,FYR_5
+RS_GCF_043106525.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. CJQ_13,CJQ_13
+RS_GCF_043106785.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. CJQ_7,CJQ_7
+RS_GCF_043106795.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. CJQ_8,CJQ_8
+RS_GCF_044748805.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas hunanensis,NPDC089744
+RS_GCF_044904505.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. 3HC3,3HC3
+RS_GCF_046523955.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. DCA-1,DCA-1
+RS_GCF_047528695.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas putida,PS3Tanimalfeces1
+RS_GCF_047978185.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. LFS073,LFS073
+RS_GCF_047978205.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. LFS097,LFS097
+RS_GCF_050269895.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas hunanensis,NPDC076889
+RS_GCF_050269915.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas hunanensis,NPDC076887
+RS_GCF_050269935.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas hunanensis,NPDC076888
+RS_GCF_051450025.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. ER28,ER28
+RS_GCF_052045145.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas sp. 22373,22373
+RS_GCF_963970405.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas hunanensis,PseudoSSchier:P49
+RS_GCF_963970795.1,Aquipseudomonas putida_Y,Aquipseudomonas,f,RS_GCF_041879295.1,not type material,na,Pseudomonas hunanensis,PseudoSSchier:P48
+GB_GCA_030159655.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas putida,NBRC 110474
+GB_GCA_032003235.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas asiatica,CTOTU48161
+GB_GCA_032113295.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas asiatica,CTOTU50072
+GB_GCA_036323905.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas inefficax,85P
+GB_GCA_036323985.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas inefficax,78P
+GB_GCA_036324145.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas inefficax,87P
+GB_GCA_036806405.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonadaceae bacterium,CTOTU9901
+RS_GCF_000511325.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas sp. FGI182,FGI182
+RS_GCF_001908395.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas putida,DRA525
+RS_GCF_002112825.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas sp. B5(2017),B5(2017)
+RS_GCF_002113085.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas sp. B24(2017),B24(2017)
+RS_GCF_002113245.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas sp. B13(2017),B13(2017)
+RS_GCF_002113255.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas sp. B14(2017),B14(2017)
+RS_GCF_002113565.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas sp. B4(2017),B4(2017)
+RS_GCF_002113575.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas sp. B8(2017),B8(2017)
+RS_GCF_002113725.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas sp. B23(2017),B23(2017)
+RS_GCF_002113785.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas sp. B12(2017),B12(2017)
+RS_GCF_002453565.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas sp. UBA6753,UBA6753
+RS_GCF_005223225.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas asiatica,MY601
+RS_GCF_015680535.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas putida,20-MO00636-0
+RS_GCF_015680575.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas putida,20-MO00637-0
+RS_GCF_022049085.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas shirazica,CA-1
+RS_GCF_028682645.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas asiatica,17633
+RS_GCF_028682685.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas asiatica,17514
+RS_GCF_030291675.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas asiatica,RYYT.1b
+RS_GCF_030374085.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas asiatica,RA-6B
+RS_GCF_032971465.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas sp. LSJ-87,LSJ-87
+RS_GCF_040214835.1,Aquipseudomonas putida_Z,Aquipseudomonas,t,RS_GCF_040214835.1,not type material,na,Pseudomonas asiatica,C-B8A
+RS_GCF_040546075.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas sp. UYEF15,UYEF15
+RS_GCF_040546105.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas sp. UYEF16,UYEF16
+RS_GCF_040546125.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas sp. UYEF17,UYEF17
+RS_GCF_040784925.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas sp. X4,X4
+RS_GCF_043658375.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas sp. PsB,PsB
+RS_GCF_044762565.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas asiatica,NPDC096924
+RS_GCF_044769085.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas asiatica,NPDC090593
+RS_GCF_044772325.1,Aquipseudomonas putida_Z,Aquipseudomonas,f,RS_GCF_040214835.1,not type material,na,Pseudomonas asiatica,NPDC090234
+RS_GCF_042665195.1,Laceyella putida,Laceyella,t,RS_GCF_042665195.1,not type material,na,Laceyella putida,CCUG 54950
+RS_GCF_042679805.1,Laceyella putida,Laceyella,f,RS_GCF_042665195.1,not type material,na,Laceyella putida,CCUG 54950
+GB_GCA_048266725.1,Mesonia putida,Mesonia,f,RS_GCF_006546625.1,not type material,na,Mesonia sp.,EC01-06
+RS_GCF_006546625.1,Mesonia putida,Mesonia,t,RS_GCF_006546625.1,type strain of species,assembly from type material,Haloflavibacter putidus,PLHSN227
+RS_GCF_001941825.1,Telluria putida,Telluria,t,RS_GCF_001941825.1,type strain of species,assembly from type material,Massilia putida,6NM-7

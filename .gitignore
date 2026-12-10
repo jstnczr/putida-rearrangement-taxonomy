@@ -8,3 +8,9 @@ work/
 .Rhistory
 .RData
 __pycache__/
+
+# GTDB metadata table (276 MB) and other large tables
+*.tsv.gz
+!data/**/*.tsv
+
+bac120_metadata_*
