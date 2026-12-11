@@ -37,7 +37,10 @@ opt <- parse_args(OptionParser(option_list = list(
               dest = "min_cov"),
   make_option("--min-inv", type = "double", default = 50000,
               dest = "min_inv"),
-  make_option("--outdir", type = "character", default = NULL),
+  make_option("--outdir", type = "character", default = NULL,
+              help = "where the data outputs go; default beside the manifest"),
+  make_option("--figdir", type = "character", default = "figures",
+              help = "where the figure files go, matching the rest of the repo"),
   make_option("--label-cutoff", type = "integer", default = 60,
               dest = "label_cutoff",
               help = "hide genome names above this many genomes")
@@ -49,6 +52,8 @@ pairs_f <- if (is.null(opt$pairs)) file.path(dir_of, "pair_metrics.tsv") else op
 dist_f  <- if (is.null(opt$distances)) file.path(dir_of, "mash_distance_matrix.tsv") else opt$distances
 outdir  <- if (is.null(opt$outdir)) dir_of else opt$outdir
 dir.create(outdir, showWarnings = FALSE, recursive = TRUE)
+figdir  <- opt$figdir
+dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
 
 man <- read.csv(opt$manifest, stringsAsFactors = FALSE)
 if ("kept_after_dedup" %in% names(man))
@@ -177,7 +182,7 @@ h2 <- mk(INVm, "B  Largest inverted block (Mb), comparable pairs only",
 side <- sprintf("Ordering: %s. n = %d genomes, %d pairs.", tree_kind, n, nrow(pr))
 
 for (dev in c("pdf", "png")) {
-  f <- file.path(outdir, paste0("fig_heatmap_three_groups.", dev))
+  f <- file.path(figdir, paste0("fig_heatmap_three_groups.", dev))
   w <- 9; h <- 8.5
   if (dev == "pdf") pdf(f, width = w, height = h)
   else png(f, width = w, height = h, units = "in", res = 300)
@@ -193,7 +198,7 @@ for (dev in c("pdf", "png")) {
   cat(sprintf("[wrote] %s\n", f))
 }
 
-f <- file.path(outdir, "fig_heatmap_panelB.png")
+f <- file.path(figdir, "fig_heatmap_panelB.png")
 png(f, width = 9, height = 8.5, units = "in", res = 300)
 draw(h2, heatmap_legend_side = "right", annotation_legend_side = "right")
 grid.text(side, x = 0.01, y = 0.012, just = "left", gp = gpar(fontsize = 7))
