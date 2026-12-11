@@ -54,7 +54,14 @@ man <- read.csv(opt$manifest, stringsAsFactors = FALSE)
 if ("kept_after_dedup" %in% names(man))
   man <- man[tolower(as.character(man$kept_after_dedup)) %in% c("true","1","yes"), ]
 pr <- read.delim(pairs_f, stringsAsFactors = FALSE)
-cat(sprintf("[in] %d genomes, %d pairs\n", nrow(man), nrow(pr)))
+n_raw <- nrow(pr)
+# pair_metrics.tsv accumulates across runs and is never rewritten, so it can
+# hold pairs for genomes that a later manifest no longer contains. Keep only
+# pairs where both genomes are in the current set.
+keep_pr <- pr$ref %in% man$ncbi_accession & pr$qry %in% man$ncbi_accession
+pr <- pr[keep_pr, ]
+cat(sprintf("[in] %d genomes, %d pairs (%d superseded pairs ignored)\n",
+            nrow(man), nrow(pr), n_raw - nrow(pr)))
 
 accs <- sort(unique(c(pr$ref, pr$qry)))
 accs <- accs[accs %in% man$ncbi_accession]
@@ -151,14 +158,19 @@ mk <- function(M, title, col_fun, legend_title) {
                                       labels_gp = gpar(fontsize = 7)))
 }
 
-col_cov <- colorRamp2(c(opt$min_cov, (opt$min_cov + 100) / 2, 100),
-                      c("#F7F4E9", "#7FB3A5", "#1F4E5F"))
+# Panel A shows the full 0-100% range: it IS percent aligned, so nothing
+# needs hiding, and a pair at 78% is not the same as one at 12%. The colour
+# steps noticeably at the comparability threshold so the reader can still see
+# where gene order becomes judgeable.
+col_cov <- colorRamp2(c(0, opt$min_cov * 0.5, opt$min_cov,
+                        (opt$min_cov + 100) / 2, 100),
+                      c("#FBF8F0", "#EFE6D0", "#BFD8C9", "#7FB3A5", "#1F4E5F"))
 inv_max <- max(INVm, na.rm = TRUE)
 col_inv <- colorRamp2(c(0, max(inv_max, 0.05) / 2, max(inv_max, 0.1)),
                       c("#F7F4E9", "#E0A458", "#8C2F39"))
 
-h1 <- mk(COVm, sprintf("A  Percent aligned (grey = below %.0f%%, not comparable)",
-                       opt$min_cov), col_cov, "% aligned")
+h1 <- mk(COV, sprintf("A  Percent aligned (gene order judgeable above %.0f%%)",
+                      opt$min_cov), col_cov, "% aligned")
 h2 <- mk(INVm, "B  Largest inverted block (Mb), comparable pairs only",
          col_inv, "Mb")
 
@@ -200,11 +212,17 @@ cat("\ncall rule using cov_ref instead of cov_mean:\n")
 print(table(pr$rel, pr$call_ref))
 cat(sprintf("\ncomparable pairs (>= %.0f%% aligned) that are inverted:\n", opt$min_cov))
 cmp <- pr[pr$cov_mean >= opt$min_cov, ]
-for (r in unique(cmp$rel)) {
-  s <- cmp[cmp$rel == r, ]
+for (r in sort(unique(cmp$rel[!is.na(cmp$rel)]))) {
+  s <- cmp[!is.na(cmp$rel) & cmp$rel == r, ]
   cat(sprintf("  %-16s %d / %d = %.0f%%\n", r,
               sum(s$max_inv_bp >= opt$min_inv), nrow(s),
               100 * mean(s$max_inv_bp >= opt$min_inv)))
 }
+cat("\nlow-coverage share, the headline comparison:\n")
+for (r in rownames(tb)) {
+  n_tot <- sum(tb[r, ]); n_lc <- tb[r, "low_coverage"]
+  cat(sprintf("  %-16s %d / %d = %.1f%% low coverage\n", r, n_lc, n_tot,
+              100 * n_lc / n_tot))
+}
 cat("\nIf the two call rules disagree, report both. That disagreement is your\n")
-cat("point about the survey's method, not a problem with this analysis.\n")
+cat("point about the survey\'s method, not a problem with this analysis.\n")
