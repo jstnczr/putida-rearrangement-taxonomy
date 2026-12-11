@@ -13,7 +13,8 @@ What it does
    genome GTDB marks as type material.
 4. Looks for the strain identifiers that decide which cluster is
    P. putida sensu stricto, and reports where KT2440 falls.
-5. Prints a decision line using the 25 / 10-24 / under-10 gate, and writes
+5. Prints a decision line gated on COMPLETE genomes (the count the survey
+   filters on), not on total deposits, and writes
    two CSVs for the next step.
 
 It asserts nothing about which strain is the type strain. It shows you where
@@ -124,7 +125,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--metadata", default=None)
     ap.add_argument("--download", action="store_true")
-    ap.add_argument("--outdir", default="results")
+    ap.add_argument("--outdir", default="results/extension")
     args = ap.parse_args()
 
     path = find_metadata(args.metadata, args.download)
@@ -139,9 +140,11 @@ def main():
     col_org = pick_column(header, r"ncbi_organism_name", required=False)
     col_strain = pick_column(header, r"ncbi_strain_identifiers", required=False)
     col_ntax = pick_column(header, r"ncbi_taxonomy$", required=False)
+    col_lvl = pick_column(header, r"ncbi_assembly_level", required=False)
 
     usecols = [c for c in {col_acc, col_tax, col_rep, col_repof, col_type,
-                           col_mat, col_org, col_strain, col_ntax} if c]
+                           col_mat, col_org, col_strain, col_ntax,
+                           col_lvl} if c]
     print(f"[columns] using: {', '.join(sorted(usecols))}")
 
     df = pd.read_csv(path, sep="\t", usecols=usecols, dtype=str,
@@ -182,10 +185,16 @@ def main():
                 n_type += len(hit)
                 if col_strain:
                     type_names += hit[col_strain].dropna().tolist()
+        n_complete = (
+            int(grp[col_lvl].fillna("").str.strip().str.lower()
+                .eq("complete genome").sum())
+            if col_lvl else -1
+        )
         rows.append({
             "species": sp,
             "genus": grp["genus"].mode().iat[0] if not grp["genus"].isna().all() else "",
             "n_genomes": len(grp),
+            "n_complete": n_complete,
             "representative": rep,
             "n_type_material": n_type,
             "type_strain_ids": "; ".join(sorted(set(type_names))[:5]),
@@ -222,16 +231,22 @@ def main():
     print("DECISION")
     print("=" * 72)
     print("Pick the cluster that holds the confirmed P. putida type strain.")
-    print("A _P or similar suffix marks a split-off cluster, not the named species.\n")
+    print("A _P or similar suffix marks a split-off cluster, not the named species.")
+    print("The survey's >=10 threshold counts COMPLETE genomes, not deposits: its")
+    print("pipeline filters to assembly_level == 'Complete Genome' before counting")
+    print("(RASR_functions.R lines 82 and 97), and no row of its published")
+    print("results_summary.csv has fewer than 10 complete genomes.\n")
     for _, r in summary.iterrows():
-        n = r["n_genomes"]
-        if n >= 25:
-            verdict = "score row + heatmap, n comparable to your 30"
-        elif n >= 10:
-            verdict = "score row with its own n stated + heatmap"
+        nc, nt = r["n_complete"], r["n_genomes"]
+        if nc < 0:
+            verdict = "no assembly-level column; cannot judge eligibility"
+        elif nc >= 25:
+            verdict = "scoreable; n comparable to the pools of 30 used here"
+        elif nc >= 10:
+            verdict = "scoreable, but state its own n"
         else:
-            verdict = "heatmap only; below the survey's own 10-genome threshold"
-        print(f"  s__{r['species']:<32} n={n:<5} -> {verdict}")
+            verdict = "NOT eligible for the survey (<10 complete); heatmap only"
+        print(f"  s__{r['species']:<30} complete={nc:<4} total={nt:<5} -> {verdict}")
 
     # Write outputs.
     out = Path(args.outdir)
@@ -240,7 +255,8 @@ def main():
     f2 = out / "gtdb_putida_cluster_genomes.csv"
     summary.to_csv(f1, index=False)
     keep = [c for c in (col_acc, "species", "genus", col_rep, col_repof,
-                        col_type, col_mat, col_org, col_strain) if c]
+                        col_type, col_mat, col_org, col_strain,
+                        col_lvl) if c]
     cand[keep].sort_values(["species", col_acc]).to_csv(f2, index=False)
     print(f"\n[wrote] {f1}")
     print(f"[wrote] {f2}")
