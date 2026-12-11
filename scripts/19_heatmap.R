@@ -124,6 +124,10 @@ if (length(sp_lev) > 8) {
   sp <- ifelse(sp %in% keep_lev, sp, "other species")
   sp_lev <- c(keep_lev, "other species")
 }
+# Abbreviate the genus for display only. The full name is 15 characters of
+# every legend entry and pushes the labels off the canvas.
+abbrev <- function(x) sub("^Aquipseudomonas ", "A. ", x)
+sp <- abbrev(sp); sp_lev <- abbrev(sp_lev)
 pal <- structure(
   c("#3B6FB6", "#D1762F", "#4F9D69", "#B5485D", "#7B61A8",
     "#8A6F4E", "#C2A83E", "#5B8DA8", "#9E9E9E")[seq_along(sp_lev)],
@@ -136,13 +140,13 @@ collinear_n <- sapply(accs, function(a) {
 
 ann <- HeatmapAnnotation(
   `GTDB species` = factor(sp, levels = sp_lev),
-  `NCBI name "P. putida"` = ifelse(m$in_ncbi_label, "yes", "no"),
+  `NCBI "P. putida"` = ifelse(m$in_ncbi_label, "yes", "no"),
   `KT2440` = ifelse(m$is_kt2440 %in% c(TRUE, "True", "true"), "yes", "no"),
   `collinear partners` = anno_barplot(collinear_n, bar_width = 0.9,
                                       gp = gpar(fill = "grey35", col = NA),
                                       height = unit(12, "mm")),
   col = list(`GTDB species` = pal,
-             `NCBI name "P. putida"` = c(yes = "#222222", no = "#E8E8E8"),
+             `NCBI "P. putida"` = c(yes = "#222222", no = "#E8E8E8"),
              `KT2440` = c(yes = "#D1262F", no = "#F2F2F2")),
   annotation_name_gp = gpar(fontsize = 8),
   simple_anno_size = unit(4, "mm"),
@@ -167,9 +171,13 @@ mk <- function(M, title, col_fun, legend_title) {
 # needs hiding, and a pair at 78% is not the same as one at 12%. The colour
 # steps noticeably at the comparability threshold so the reader can still see
 # where gene order becomes judgeable.
-col_cov <- colorRamp2(c(0, opt$min_cov * 0.5, opt$min_cov,
-                        (opt$min_cov + 100) / 2, 100),
-                      c("#FBF8F0", "#EFE6D0", "#BFD8C9", "#7FB3A5", "#1F4E5F"))
+# Nothing interesting happens below ~60% aligned: those are simply different
+# species. The ramp therefore stays flat and pale there and spends most of its
+# range between the comparability threshold and 100%, where the within-species
+# structure actually varies.
+col_cov <- colorRamp2(c(0, 50, 65, opt$min_cov, 88, 94, 100),
+                      c("#FDFBF7", "#F6EFE1", "#E4EADB", "#A8CDBE",
+                        "#5BA891", "#2A7A6B", "#0E3B4A"))
 inv_max <- max(INVm, na.rm = TRUE)
 col_inv <- colorRamp2(c(0, max(inv_max, 0.05) / 2, max(inv_max, 0.1)),
                       c("#F7F4E9", "#E0A458", "#8C2F39"))
@@ -183,15 +191,17 @@ side <- sprintf("Ordering: %s. n = %d genomes, %d pairs.", tree_kind, n, nrow(pr
 
 for (dev in c("pdf", "png")) {
   f <- file.path(figdir, paste0("fig_heatmap_three_groups.", dev))
-  w <- 9; h <- 8.5
+  w <- 11.5; h <- 8.5
   if (dev == "pdf") pdf(f, width = w, height = h)
   else png(f, width = w, height = h, units = "in", res = 300)
   draw(h1, heatmap_legend_side = "right", annotation_legend_side = "right",
+       padding = unit(c(2, 2, 2, 8), "mm"),
        column_title = "Pairwise genome comparison across three species groups",
        column_title_gp = gpar(fontsize = 12, fontface = "bold"))
   grid.text(side, x = 0.01, y = 0.012, just = "left", gp = gpar(fontsize = 7))
   if (dev == "pdf") {
-    draw(h2, heatmap_legend_side = "right", annotation_legend_side = "right")
+    draw(h2, heatmap_legend_side = "right", annotation_legend_side = "right",
+         padding = unit(c(2, 2, 2, 8), "mm"))
     grid.text(side, x = 0.01, y = 0.012, just = "left", gp = gpar(fontsize = 7))
   }
   dev.off()
@@ -199,8 +209,9 @@ for (dev in c("pdf", "png")) {
 }
 
 f <- file.path(figdir, "fig_heatmap_panelB.png")
-png(f, width = 9, height = 8.5, units = "in", res = 300)
-draw(h2, heatmap_legend_side = "right", annotation_legend_side = "right")
+png(f, width = 11.5, height = 8.5, units = "in", res = 300)
+draw(h2, heatmap_legend_side = "right", annotation_legend_side = "right",
+     padding = unit(c(2, 2, 2, 8), "mm"))
 grid.text(side, x = 0.01, y = 0.012, just = "left", gp = gpar(fontsize = 7))
 dev.off()
 cat(sprintf("[wrote] %s\n", f))
